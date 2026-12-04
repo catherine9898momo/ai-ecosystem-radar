@@ -1,17 +1,6 @@
-# AI 岗位趋势 - 2026-12-03
+# AI 岗位趋势 - 2026-12-04
 
-岗位覆盖：8/5（达标）
-
-### [Software Engineer](https://remoteOK.com/remote-jobs/remote-software-engineer-claims-1137685)
-- 公司：Claims
-- 地区：未知
-- 来源：RemoteOK AI Jobs
-- 匹配范围：Global Remote
-- 标签：智能体、评测与可观测性、LLMOps、远程岗位
-- 技能点：Python、TypeScript、JavaScript、Agents、评测、可观测性、Docker、FastAPI、SQL
-- 关注点：该岗位信号与智能体、评测与可观测性、LLMOps、远程岗位 相关，显示 Claims 在 未标明地区 对相关 AI 能力有招聘需求。
-- JD 原文摘录：🚀 Build the data layer AI needs to do science Application deadline: 16 Nov 2026 23:59 CET About Claims AI ate the Internet, but it can't digest science yet. A paper is thousands of words of prose written for humans, but an AI agent doing research needs to know what was claimed, what evidence supports it, and how far to trust it. Claims turns the scientific literature into exactly that: every claim, tied to its...
-- JD 中文解读：该岗位要求的核心技能包括 Python、TypeScript、JavaScript、Agents、评测、可观测性、Docker、FastAPI；岗位范围为 Global Remote；发布方为 Claims。
+岗位覆盖：6/5（达标）
 
 ### [Tech Lead Full-Stack Rails Engineer](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746)
 - 公司：Mitre Media
@@ -78,14 +67,3 @@
 - 关注点：该岗位信号与LLMOps、远程岗位 相关，显示 CertiK 在 未标明地区 对相关 AI 能力有招聘需求。
 - JD 原文摘录：About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions...
 - JD 中文解读：该岗位要求的核心技能包括 可观测性；岗位范围为 Global Remote；发布方为 CertiK。
-
-### [AI ML Engineer](https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-docusketch-1137619)
-- 公司：Docusketch
-- 地区：未知
-- 来源：RemoteOK AI Jobs
-- 匹配范围：Global Remote
-- 标签：多模态、远程岗位
-- 技能点：Python、PyTorch
-- 关注点：该岗位信号与多模态、远程岗位 相关，显示 Docusketch 在 未标明地区 对相关 AI 能力有招聘需求。
-- JD 原文摘录：The fastest-growing European SaaS company is searching for an AI/ML Engineer ! You can be our perfect match! About DocuSketch: DocuSketch, with its European Headquarters in Potsdam, Germany, is a leading European software technology provider for the digital real estate economy. With our product brands Immoviewer and DocuSketch, we have become one of the most successful and fastest-growing software vendors in the...
-- JD 中文解读：该岗位要求的核心技能包括 Python、PyTorch；岗位范围为 Global Remote；发布方为 Docusketch。

@@ -1,50 +1,50 @@
-# AI Ecosystem Radar - 2026-12-03
+# AI Ecosystem Radar - 2026-12-04
 
 ## 今日摘要
 
-- agents 在 21 条记录中出现，中文主题可理解为：智能体。
-- ai 在 10 条记录中出现，中文主题可理解为：ai。
+- agents 在 20 条记录中出现，中文主题可理解为：智能体。
 - ai_coding 在 10 条记录中出现，中文主题可理解为：AI 编程。
-- llm 在 10 条记录中出现，中文主题可理解为：大模型。
-- llmops 在 7 条记录中出现，中文主题可理解为：LLMOps。
+- llm 在 9 条记录中出现，中文主题可理解为：大模型。
+- mcp 在 9 条记录中出现，中文主题可理解为：MCP。
+- rag 在 7 条记录中出现，中文主题可理解为：RAG。
 
 ## 分报告
 
-- [AI 岗位趋势](./2026-12-03-jobs-report.zh.md)
-- [AI 新闻动态](./2026-12-03-news-report.zh.md)
-- [GitHub 热门项目](./2026-12-03-github-report.zh.md)
+- [AI 岗位趋势](./2026-12-04-jobs-report.zh.md)
+- [AI 新闻动态](./2026-12-04-news-report.zh.md)
+- [GitHub 热门项目](./2026-12-04-github-report.zh.md)
 
 ## 知识框架与趋势
 
 ### Agentic workflows
 - 状态：今日有直接证据
-- 证据数量：27
+- 证据数量：25
 - 说明：智能体工作流关注模型如何规划任务、调用工具并完成多步骤工作。
-- 证据：Software Engineer；Senior Data Engineer；Senior React Full-stack Developer
+- 证据：Senior Data Engineer；Senior React Full-stack Developer；Operations Expert with Python for AI Supply Chain Task Design
 
 ### AI coding workflows
 - 状态：今日有直接证据
-- 证据数量：18
+- 证据数量：14
 - 说明：AI 编程工作流关注 IDE、CLI、代码审查和自动化开发中的模型协作方式。
-- 证据：Software Engineer；Tech Lead Full-Stack Rails Engineer；Web3 Business Development
+- 证据：Tech Lead Full-Stack Rails Engineer；Web3 Business Development；Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC
 
 ### Retrieval-Augmented Generation
 - 状态：今日有直接证据
-- 证据数量：7
+- 证据数量：10
 - 说明：RAG 关注如何把外部知识检索、向量库和引用证据接入大模型应用。
-- 证据：Tech Lead Full-Stack Rails Engineer；Full-Stack Developer；LibreChat-AI/LibreChat
+- 证据：Tech Lead Full-Stack Rails Engineer；Full-Stack Developer；labsai/EDDI
 
 ### Model Context Protocol
 - 状态：今日有直接证据
-- 证据数量：5
+- 证据数量：9
 - 说明：MCP 关注 AI 应用如何用标准化方式连接工具、数据源和外部系统。
-- 证据：LibreChat-AI/LibreChat；headroomlabs-ai/headroom；langgenius/dify
+- 证据：Vercel MCP Adds AI Gateway Models for Coding Agents - App Developer Magazine；AWS Warns Hackers Are Targeting MCP Servers With AI Agents - Forbes；labsai/EDDI
 
 ### LLM evaluation and observability
 - 状态：今日有直接证据
-- 证据数量：5
+- 证据数量：6
 - 说明：评测与可观测性关注如何测试、追踪和监控生产环境中的大模型行为。
-- 证据：Software Engineer；Full-Stack Developer；Operations Expert with Python for AI Supply Chain Task Design
+- 证据：Full-Stack Developer；Operations Expert with Python for AI Supply Chain Task Design；jackulau/coding.sh
 
 ## 交叉信号
 
@@ -56,7 +56,7 @@
 
 ## 数据覆盖情况
 
-- 岗位: 8/5（达标）
+- 岗位: 6/5（达标）
 - 新闻: 10/5（达标）
 - GitHub 项目: 10/5（达标）
 - 知识趋势: 5/5（达标）
