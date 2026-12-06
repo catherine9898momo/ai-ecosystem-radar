@@ -1,4 +1,4 @@
-# AI 新闻动态 - 2026-12-05
+# AI 新闻动态 - 2026-12-06
 
 新闻覆盖：10/5（达标）
 
@@ -14,27 +14,15 @@
 - 标签：LLMOps、AI 基础设施、模型发布
 - 摘要：这条动态与LLMOps、AI 基础设施、模型发布相关，可能反映相关产品、技术或监管方向的新变化。
 
-### [Vercel MCP Adds AI Gateway Models for Coding Agents - App Developer Magazine](https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dldWFDUUtWTkNQanJwSHJrcE8wTDZrMm9yVjdzU2I0LU40V01sTUhZTTNqQnZaeTI4LTJoLUZ4dTdIWUdUekRBY2d6SWVleDhlYzFwMDJnSVRqRGlPejBrZ0xqamRTTzFwRWdqdUJxQkxEYnhTeGw2dTgtY29uZ2ZqLVBCdi1zMENNSW1B?oc=5)
+### [11 best no-code AI agent builders to automate your workflows - Hostinger](https://news.google.com/rss/articles/CBMickFVX3lxTE83MnhxbmpGclQ5ZnVQWGFkUkd4WUJtUWdjcWtrWXI3S2dlV1JFWGphc3ZURno4UE9Bd256UmJ0UmJkbWdmQnB1aFpFY29YdVdvQWJ5czBjZVBaZ1hScnpJZGo2eUZxQmlXS2poV2JRZnBodw?oc=5)
 - 来源：AI Coding Tools News
-- 发布时间：2026-12-03T23:30:30+00:00
-- 标签：MCP、AI 编程
-- 摘要：这条动态与MCP、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [DX Launches Agent Effectiveness to Optimize AI-Assisted Software Development - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGVkTTVNOS1BeTY0aDJrMkt3R01YZjlBTHlfQWtJU0dpZV9kVTNBdWE3S19KbFhNMEY3WlBSay00WjRuYUNQejR5MWdTOTlZZ3BqX2VsRVJDajZWRm9qZHdpSVBScUZLQUh3RUY2a1lhbGxzd2phNmlmTGNsRmtFSlFZdk1ycVd5Um1CdU5QTThHajA?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-03T21:05:00+00:00
+- 发布时间：2026-12-04T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
 ### [Grok Build adds OpenAI’s GPT-6 models to its AI coding agent - Crypto Briefing](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWlEza01FaTV3ODF5RkxJTFh3X1piVUF4M05SNHFYX2gyblFrYXcyNWxmcUcxbF9tTk01WXpyZ2ZIcmJQNHRHLTJvb0ZzM1lOcnBGNUxFZF93X3JkRU1RbW83SnhXZXVpLTBLUWFVeGU?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-02T23:50:20+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [11 best no-code AI agent builders to automate your workflows - Hostinger](https://news.google.com/rss/articles/CBMickFVX3lxTE83MnhxbmpGclQ5ZnVQWGFkUkd4WUJtUWdjcWtrWXI3S2dlV1JFWGphc3ZURno4UE9Bd256UmJ0UmJkbWdmQnB1aFpFY29YdVdvQWJ5czBjZVBaZ1hScnpJZGo2eUZxQmlXS2poV2JRZnBodw?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-11-27T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
@@ -56,8 +44,20 @@
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
+### [Meta Acquires Conductor to Support Multi-Agent AI Coding - DevOps.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxQclVLTUIxVFZjc2oyUzJyenNzWkJjUFlib2QwZmxlV3E3bVdGdUFLUUhjalkyenRTV3JOQVU4a1FjQTZocktyX051ekEtVExOREFDYkRNMkpPSTI3LS00N014MnRuLTMzWFdKX01XczlBREVEdDZZc3NWOHJ2WUE1TA?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-11-05T08:00:00+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
 ### [Meta acquires Conductor as AI coding shifts toward multi-agent development - InfoWorld](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2F1YXA0MWRNeWxFOVR1bkUxa2MwYVFwTG4zZ2hhNUhKRVdaWFlUR1pSVUpoZ3p2MHpxa3Z4VUdMMG13VjR0WktFYk1JVWRSeGQ2QWwzMkNzNkpHb3lMTXNVSXh5d19nWmxFSWxPcUlBQnhqaWMza0tLZEhhOWlKaE1LcXFPdy00S1AwVllkNzFiZmxxNHlGdjVZN3FsOWVnQ3N5V1lFbWVCVDZZdXFFcUowVFF4UzlOVkFJMUZB?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-11-05T08:00:00+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Meta Acquires AI Coding Startup Conductor, Securing Development Environment for 'Agent Legions' - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFA3d1I1NXlmLVNaM2FXbzhKTUxOZHZ0blljR0Z2WHFvdjV0MHpCQ3RrQndJNmRBNWpoLUdhai1oTnp4OUJfRVNtSUlIZ2VXUzV6bXFnX2ZVelE0NDhMU3o4NHRjdzBxUWFfSTJ4bnphYlZKMGFjd0E?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-11-04T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
