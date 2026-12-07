@@ -1,6 +1,6 @@
-# AI 岗位趋势 - 2026-12-06
+# AI 岗位趋势 - 2026-12-07
 
-岗位覆盖：6/5（达标）
+岗位覆盖：5/5（达标）
 
 ### [Tech Lead Full-Stack Rails Engineer](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746)
 - 公司：Mitre Media
@@ -45,17 +45,6 @@
 - 关注点：该岗位信号与智能体、远程岗位 相关，显示 Lemon.io 在 LATAM, Europe, USA, Canada, APAC 对相关 AI 能力有招聘需求。
 - JD 原文摘录：Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You...
 - JD 中文解读：该岗位要求的核心技能包括 Python、TypeScript、JavaScript、Agents；岗位范围为 Global Remote；发布方为 Lemon.io。
-
-### [Operations Expert with Python for AI Supply Chain Task Design](https://remoteOK.com/remote-jobs/remote-operations-expert-with-python-for-ai-supply-chain-task-design-toptal-1137690)
-- 公司：Toptal
-- 地区：Anywhere in the World
-- 来源：RemoteOK AI Jobs
-- 匹配范围：Global Remote
-- 标签：智能体、评测与可观测性、远程岗位
-- 技能点：Python、Agents、评测、Docker、SQL
-- 关注点：该岗位信号与智能体、评测与可观测性、远程岗位 相关，显示 Toptal 在 Anywhere in the World 对相关 AI 能力有招聘需求。
-- JD 原文摘录：Overview A fast-growing AI data company is hiring supply chain practitioners to design expert-level Terminal-Bench tasks for evaluating AI agents. You will turn real planning work into end-to-end challenges, each with files, a working solution and an automated correctness check. The goal is to build a benchmark grounded in real operations work. ***THIS IS A TASK BASED COMPENSATION MODEL. PLEASE CHECK THE...
-- JD 中文解读：该岗位要求的核心技能包括 Python、Agents、评测、Docker、SQL；岗位范围为 Global Remote；发布方为 Toptal。
 
 ### [Web3 Business Development](https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707)
 - 公司：CertiK
