@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T10:22:51.755624+00:00",
+  "generated_at": "2026-12-09T10:28:22.752679+00:00",
   "coverage": {
     "jobs": {
       "count": 5,
@@ -27,8 +27,8 @@
   "summary": [
     "agents 在 20 条记录中出现，中文主题可理解为：智能体。",
     "llm 在 10 条记录中出现，中文主题可理解为：大模型。",
-    "mcp 在 10 条记录中出现，中文主题可理解为：MCP。",
     "rag 在 9 条记录中出现，中文主题可理解为：RAG。",
+    "ai_coding 在 8 条记录中出现，中文主题可理解为：AI 编程。",
     "llmops 在 7 条记录中出现，中文主题可理解为：LLMOps。"
   ],
   "jobs": [
@@ -170,7 +170,7 @@
       "relevance_score": 8,
       "company": "CertiK",
       "location": "",
-      "jd": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem. Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed international team spanning North America, Asia, and Europe. The company is backed by leading investors including Coatue, Goldman Sachs, Insight Partners, and Sequoia Capital, and has been recognized by organizations such as the World Economic Forum and CB Insights for its contributions to blockchain security innovation. About This Role Weâre looking for a passionate and proactive Business Development professional to help expand CertiKâs presence in the Web3 ecosystem. Youâll connect with founders and decision makers, identify new business opportunities, build lasting relationships, and drive deals from initial conversations to closing. We value people who take initiative, stay curious, and are eager to learn and grow alongside our global team. \\n Responsibilities Research and open new Web3 projects across DeFi, infrastructure, L1/L2 ecosystems and exchanges. Reach decision makers such as founders, CTOs and heads of security. Drive deals from first contact to signed contract. Build partnerships and referral channels with projects, VCs, launchpads and ecosystems Stay on top of market trends and developments, identify new business opportunities, and translate market insights into actionable feedback. Requirements Has experience in business development, sales, partnerships or consulting Web3 native, or a fast learner who can show how you got up to speed on something new Self-motivated, hard-working and responsive Fluent in English Based in Europe, the UAE or North America Nice to Have An existing network among Web3 founders, VCs, launchpads or exchanges Technical curiosity about smart contracts, DeFi mechanics and security Experience in a startup or in a role with a commission component What We Offer Base salary plus uncapped commission A security engineer mentor and support from senior BDs from day one Fully remote work with a global team across North America, Asia and Europe \\n This role must be performed outside the United States. We are unable to consider candidates who will work from within the U.S. Please mention the word **STEADY** and tag RMjAuMTcxLjE0Ljg2 when applying to show you read the job post completely (#RMjAuMTcxLjE0Ljg2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "jd": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem. Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed international team spanning North America, Asia, and Europe. The company is backed by leading investors including Coatue, Goldman Sachs, Insight Partners, and Sequoia Capital, and has been recognized by organizations such as the World Economic Forum and CB Insights for its contributions to blockchain security innovation. About This Role Weâre looking for a passionate and proactive Business Development professional to help expand CertiKâs presence in the Web3 ecosystem. Youâll connect with founders and decision makers, identify new business opportunities, build lasting relationships, and drive deals from initial conversations to closing. We value people who take initiative, stay curious, and are eager to learn and grow alongside our global team. \\n Responsibilities Research and open new Web3 projects across DeFi, infrastructure, L1/L2 ecosystems and exchanges. Reach decision makers such as founders, CTOs and heads of security. Drive deals from first contact to signed contract. Build partnerships and referral channels with projects, VCs, launchpads and ecosystems Stay on top of market trends and developments, identify new business opportunities, and translate market insights into actionable feedback. Requirements Has experience in business development, sales, partnerships or consulting Web3 native, or a fast learner who can show how you got up to speed on something new Self-motivated, hard-working and responsive Fluent in English Based in Europe, the UAE or North America Nice to Have An existing network among Web3 founders, VCs, launchpads or exchanges Technical curiosity about smart contracts, DeFi mechanics and security Experience in a startup or in a role with a commission component What We Offer Base salary plus uncapped commission A security engineer mentor and support from senior BDs from day one Fully remote work with a global team across North America, Asia and Europe \\n This role must be performed outside the United States. We are unable to consider candidates who will work from within the U.S. Please mention the word **STEADY** and tag RMTcyLjE4Mi4yMjYuMTE2 when applying to show you read the job post completely (#RMTcyLjE4Mi4yMjYuMTE2). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "jd_excerpt": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions...",
       "jd_language": "en",
       "skills": [
@@ -215,13 +215,13 @@
       "relevance_score": 10
     },
     {
-      "id": "f64c9ff8e568d3ef",
+      "id": "0addaaaf5f8544fb",
       "section": "news",
       "source": "AI Agents News",
-      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta - Engineering at Meta",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd0xOMTQxTVBBS2VXRXVIbE1zWjNKS1FHZ0FCX2ltZkdhMjg0VjBnVmt6VHk2MjhFdHpxLXhBaThCM0w1NU1DUXJEcXd6ZGNtbFJxcU1ldkI2Y0dYYjZtdkIzc3ZBMF92bXlsNTFwWlFSby1YZEFkelJpUXM5bFJnQjZfT29TdUtPWHdGMDF4aHVLSzNzT0lvOXN4OVdVMnNhSlo5Y3N0LTVWYmZsSW1Ka2trczlhYnpOTVJqOGQzb2luVEcwMlNDWl91VXVDQjNJbGlIbg?oc=5",
-      "published_at": "2026-12-07T17:05:33+00:00",
-      "summary": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta Engineering at Meta",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVFmZ01hb1RfdXJ5bHZxMVBNV0pPaHJlbnlTSVh6R2xJVFp1RFQxQlVEZVV4TExSZEpQU1k3QklLM1hKWFhMcF9pQldTTWtLS1dzdzJLWU11c1JDbk1pMmJ5UXpsMGw4LTlBVWl4OWhiSnh5S2RMTVdjYThXMkhRdkVuVVpVME1Mbnd2cmJESHZfSF96dk1vTE1qUjh3aGtrNEwzVG9hVQ?oc=5",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "summary": "Inco AI wants to speed up AI inference using, you guessed it, AI agents TechCrunch",
       "tags": [
         "agents",
         "ai_infra",
@@ -247,43 +247,28 @@
       "relevance_score": 9
     },
     {
-      "id": "eafbde6222749692",
-      "section": "news",
-      "source": "AI Agents News",
-      "title": "Reddit is building an MCP server so AI agents can buy its ads - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnN0pTY0U5dmlQNVZxX0ltclZ6dm5PbHdRUFpNN1B4TU9waDd3VnExRnpNakpKVV9Na2FRQk1rS3FsWktueTNPSFRnUFdBNkRxTWk4TmdkX255ZHVXdkdiU3REYVA4UERUUEg4?oc=5",
-      "published_at": "2026-12-08T09:02:12+00:00",
-      "summary": "Reddit is building an MCP server so AI agents can buy its ads Crypto Briefing",
-      "tags": [
-        "agents",
-        "mcp",
-        "news"
-      ],
-      "relevance_score": 8
-    },
-    {
-      "id": "dc262a7a86c7fd8c",
-      "section": "news",
-      "source": "AI Agents News",
-      "title": "Agentic AI Security: Pentesting AI Agents and MCP Integrations - Security Boulevard",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGdPOU5YZHMwMEM2a3dVVGR4RXE1NUk0eFRhVlF3ZmRrRU1icnhzR1Z1SC1vbk5pZlVIZ05sRG9yd2hsbUpWV2NRZGwzUHU0MXpBN1dZazJnd2ZkNFBKcUxkenZrUnRJY2J2Q1JvT0JhdUlScE1SaFlyNDVtczJEUWg0dW9objMtUHQyemhKOTZLSHRPVVZuY3c3Tlc3dURLWkE?oc=5",
-      "published_at": "2026-12-07T16:01:28+00:00",
-      "summary": "Agentic AI Security: Pentesting AI Agents and MCP Integrations Security Boulevard",
-      "tags": [
-        "agents",
-        "mcp",
-        "news"
-      ],
-      "relevance_score": 8
-    },
-    {
-      "id": "327f7fa94dcf8f2d",
+      "id": "39d93981a7c6ddfe",
       "section": "news",
       "source": "AI Coding Tools News",
-      "title": "How to Turn an Old Android Phone Into a Remote for Your AI Coding Agent - HackerNoon",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONy1mdGU0Y0pYOWt5aUtJUkVXekl4TjNyWXgtei1sbHlGNGFCUXc1cHpNbjJacDljU1owd09BNkVJYUItT01ycDZ6NEd3UFV1RGM0TWtCUC1IS0FGMUZmWno3Qm1UTGZ6NENDOGVObERsQXhNak5QeUN1blgtLWhJRGlmSjR3VGZvcUpXMTVPV3JWMzJtLThKREZn?oc=5",
-      "published_at": "2026-12-07T07:51:12+00:00",
-      "summary": "How to Turn an Old Android Phone Into a Remote for Your AI Coding Agent HackerNoon",
+      "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5",
+      "published_at": "2026-12-09T06:30:47+00:00",
+      "summary": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development Help Net Security",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    },
+    {
+      "id": "d027018606ec6665",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "OutSystems Expands AI Agent Access to Low-Code Application Models and Dependencies - ADTmag",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFJ4Ny1kR1pXeWU5bkplYjdnUnd5MEFmMzk5M0dXdFo3eVY0eVYyM3RaSG1fVG1LeThJUkRaLWtrV05oOUstTnNzSTlhR2RTZlp3ZXN6Qk45ZzZDR0JNdTN0ajcwMWI4QktKWHJsQURzbm4wYmxmVWw0aElEcm9fcGt5UXBXaFRvTlJsODlQM242clNBREhuWUJQNTlGbXB1ZkVfNVgtczd0TWhNd3JWWmo2SmZ6Z1dIYTBURzVmZGZ6emVWQlE?oc=5",
+      "published_at": "2026-12-08T23:36:15+00:00",
+      "summary": "OutSystems Expands AI Agent Access to Low-Code Application Models and Dependencies ADTmag",
       "tags": [
         "agents",
         "ai_coding",
@@ -307,13 +292,13 @@
       "relevance_score": 8
     },
     {
-      "id": "28cb4a5630df9c02",
+      "id": "a002e10009b3f2d2",
       "section": "news",
       "source": "AI Coding Tools News",
-      "title": "AWS: \"Optimizing AI Agent Runtime Cuts Tokens by 69%\" — The Era of 300,000 Lines of Code Per Developer Per Year - finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10VnZjT1I0MnRNU3BTMklLbDZFSTFPQXNmWUlKcmtVRThnTUtJV0FqRW9WN1B4bE1EUlh0N2d1WUFzQmtRTUlqNzFiVzRKWVp0WnhoaGxVc0k1bXFLZ0huZzBlYkVkbHotbU5CdTE5c3Jvb2JkMXc?oc=5",
-      "published_at": "2026-12-01T05:36:00+00:00",
-      "summary": "AWS: \"Optimizing AI Agent Runtime Cuts Tokens by 69%\" — The Era of 300,000 Lines of Code Per Developer Per Year finance.biggo.com",
+      "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews - The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lQnQzbm5LT1psaFBhSlVDaG5ET09tSTd0UmxiMEtaSlluZjU4eHMyNjQ3YlMzTWtucVdPeVZGOUE2RGVvbHdNRzJTdk92XzBvMjd3QkhhV3B3ejR0UnFn?oc=5",
+      "published_at": "2026-12-01T03:34:19+00:00",
+      "summary": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews The New Stack",
       "tags": [
         "agents",
         "ai_coding",
@@ -335,53 +320,31 @@
         "news"
       ],
       "relevance_score": 8
+    },
+    {
+      "id": "d12a02db54cdcd8a",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "UiPath Launches AI Coding Agent, Integrates Claude Code and Codex to Target Development Automation - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XOC0zY09sVnNSLVlDOXhfeF9xeUhBcFM3QVIyd2dmOHhmYW05WkxDR3ZXM3k4cDU1WXF3UEszVDVSdEZyaFlqbTdBQmlzb1M3YmFzOWpTSzBmOHdkRVlTZHFxWm5LUS1CWTNQWUI3RXNoaXFwWVE?oc=5",
+      "published_at": "2026-11-15T08:00:00+00:00",
+      "summary": "UiPath Launches AI Coding Agent, Integrates Claude Code and Codex to Target Development Automation BigGo Finance",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
     }
   ],
   "github_repos": [
-    {
-      "id": "7fbfbbff86df6cb6",
-      "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "deepset-ai/haystack",
-      "url": "https://github.com/deepset-ai/haystack",
-      "published_at": "2026-12-08T08:30:58+00:00",
-      "summary": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
-      "tags": [
-        "agent-framework",
-        "agentic-ai",
-        "agentic-rag",
-        "agents",
-        "ai",
-        "ai-agents",
-        "context-engineering",
-        "framework",
-        "genai",
-        "generative-ai",
-        "github",
-        "information-retrieval",
-        "large-language-models",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "multimodal",
-        "orchestration",
-        "python",
-        "rag",
-        "retrieval-augmented-generation",
-        "semantic-search"
-      ],
-      "relevance_score": 18,
-      "repo": "deepset-ai/haystack",
-      "stars": 27183,
-      "language": "Python"
-    },
     {
       "id": "11bc99c00b993603",
       "section": "github_repos",
       "source": "GitHub AI Repositories",
       "title": "LibreChat-AI/LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "published_at": "2026-12-08T10:10:58+00:00",
+      "published_at": "2026-12-09T10:17:37+00:00",
       "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "tags": [
         "agentic-ai",
@@ -410,46 +373,89 @@
       ],
       "relevance_score": 17,
       "repo": "LibreChat-AI/LibreChat",
-      "stars": 47964,
+      "stars": 48013,
       "language": "TypeScript"
     },
     {
-      "id": "1adb52d537474269",
+      "id": "95ae15b84b61d590",
       "section": "github_repos",
-      "source": "GitHub Agent Repositories",
-      "title": "bojieli/ai-agent-book",
-      "url": "https://github.com/bojieli/ai-agent-book",
-      "published_at": "2026-12-08T09:59:45+00:00",
-      "summary": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+      "source": "GitHub RAG Repositories",
+      "title": "labsai/EDDI",
+      "url": "https://github.com/labsai/EDDI",
+      "published_at": "2026-12-08T18:52:45+00:00",
+      "summary": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.",
       "tags": [
-        "agent",
-        "agent-memory",
+        "a2a",
         "agents",
-        "ai-agent",
-        "book",
-        "coding-agent",
-        "context-engineering",
+        "ai-agents",
+        "ai-orchestration",
+        "chatbot",
+        "conversation-memory",
+        "conversational-ai",
+        "docker",
+        "enterprise-ai",
         "github",
-        "large-language-models",
+        "java",
+        "langchain4j",
         "llm",
         "mcp",
+        "mcp-client",
+        "mcp-server",
+        "mongodb",
         "multi-agent",
-        "multimodal",
-        "rag",
-        "reinforcement-learning"
+        "postgres",
+        "quarkus",
+        "rag"
       ],
-      "relevance_score": 14,
-      "repo": "bojieli/ai-agent-book",
-      "stars": 61044,
-      "language": "Python"
+      "relevance_score": 15,
+      "repo": "labsai/EDDI",
+      "stars": 395,
+      "language": "Java"
+    },
+    {
+      "id": "8cbf343f90500bb8",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "generalbots/generalbots",
+      "url": "https://github.com/generalbots/generalbots",
+      "published_at": "2026-12-05T19:02:51+00:00",
+      "summary": "Multi-agent AI platform for autonomous agents, agentic AI orchestration and LLM workflow automation. 80 self-hosted apps - Chat, CRM, Mail, Drive, Calendar, Advanced RAG. Open source, built in Rust.",
+      "tags": [
+        "agentic-ai",
+        "agents",
+        "ai-agents",
+        "ai-orchestration",
+        "ai-platform",
+        "autonomous-agents",
+        "bots",
+        "chatbot",
+        "crm",
+        "enterprise-ai",
+        "general-bots",
+        "github",
+        "graph-rag",
+        "llm",
+        "llm-orchestration",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "rag",
+        "rust",
+        "self-hosted",
+        "whatsapp"
+      ],
+      "relevance_score": 15,
+      "repo": "generalbots/generalbots",
+      "stars": 102,
+      "language": "Rust"
     },
     {
       "id": "8f2db0354e045f5e",
       "section": "github_repos",
-      "source": "GitHub RAG Repositories",
+      "source": "GitHub LLM Repositories",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "published_at": "2026-12-08T09:48:57+00:00",
+      "published_at": "2026-12-09T10:21:38+00:00",
       "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "tags": [
         "agent",
@@ -477,7 +483,7 @@
       ],
       "relevance_score": 14,
       "repo": "langgenius/dify",
-      "stars": 162630,
+      "stars": 162723,
       "language": "Python"
     },
     {
@@ -486,7 +492,7 @@
       "source": "GitHub RAG Repositories",
       "title": "Pinvou/pinvou-agent",
       "url": "https://github.com/Pinvou/pinvou-agent",
-      "published_at": "2026-12-08T09:41:27+00:00",
+      "published_at": "2026-12-09T09:07:05+00:00",
       "summary": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
       "tags": [
         "agent-client-protocol",
@@ -514,38 +520,8 @@
       ],
       "relevance_score": 14,
       "repo": "Pinvou/pinvou-agent",
-      "stars": 3050,
+      "stars": 3051,
       "language": "Rust"
-    },
-    {
-      "id": "92332a2dc8210fed",
-      "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "comet-ml/opik",
-      "url": "https://github.com/comet-ml/opik",
-      "published_at": "2026-12-08T07:46:05+00:00",
-      "summary": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
-      "tags": [
-        "agents",
-        "evals",
-        "evaluation",
-        "github",
-        "langchain",
-        "llama-index",
-        "llm",
-        "llm-evaluation",
-        "llm-observability",
-        "llmops",
-        "open-source",
-        "openai",
-        "playground",
-        "prompt-engineering",
-        "rag"
-      ],
-      "relevance_score": 14,
-      "repo": "comet-ml/opik",
-      "stars": 23584,
-      "language": "Java"
     },
     {
       "id": "1dd40fc5ece12f99",
@@ -553,7 +529,7 @@
       "source": "GitHub AI Repositories",
       "title": "xorbitsai/inference",
       "url": "https://github.com/xorbitsai/inference",
-      "published_at": "2026-12-08T05:33:14+00:00",
+      "published_at": "2026-12-09T08:09:17+00:00",
       "summary": "Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.",
       "tags": [
         "ai",
@@ -585,8 +561,79 @@
       ],
       "relevance_score": 14,
       "repo": "xorbitsai/inference",
-      "stars": 9709,
+      "stars": 9713,
       "language": "Python"
+    },
+    {
+      "id": "9ae388748cbd06f5",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "DenisovAV/flutter_edge_ai",
+      "url": "https://github.com/DenisovAV/flutter_edge_ai",
+      "published_at": "2026-12-08T05:55:33+00:00",
+      "summary": "On-device AI for Flutter — Gemma and other LLMs, multimodal, function calling, embeddings, RAG and speech on Android, iOS, Web, macOS, Windows and Linux.",
+      "tags": [
+        "agents",
+        "dart",
+        "edge-ai",
+        "embeddings",
+        "flutter",
+        "function-calling",
+        "gemma",
+        "github",
+        "litert",
+        "llm",
+        "mediapipe",
+        "multimodal",
+        "on-device-ai",
+        "onnx",
+        "rag",
+        "slm",
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "relevance_score": 14,
+      "repo": "DenisovAV/flutter_edge_ai",
+      "stars": 674,
+      "language": "Dart"
+    },
+    {
+      "id": "c60b682dc9e5a88e",
+      "section": "github_repos",
+      "source": "GitHub LLM Repositories",
+      "title": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "published_at": "2026-12-09T10:26:35+00:00",
+      "summary": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+      "tags": [
+        "agents",
+        "ai-gateway",
+        "analytics",
+        "evals",
+        "evaluation",
+        "gateway",
+        "github",
+        "langchain",
+        "large-language-models",
+        "llama-index",
+        "llm",
+        "llm-evaluation",
+        "llm-gateway",
+        "llm-observability",
+        "llmops",
+        "monitoring",
+        "observability",
+        "open-source",
+        "openai",
+        "playground",
+        "prompt-engineering",
+        "prompt-management",
+        "self-hosted"
+      ],
+      "relevance_score": 13,
+      "repo": "langfuse/langfuse",
+      "stars": 38395,
+      "language": "TypeScript"
     },
     {
       "id": "1a98c2ef7cf70687",
@@ -594,7 +641,7 @@
       "source": "GitHub RAG Repositories",
       "title": "llm4s/llm4s",
       "url": "https://github.com/llm4s/llm4s",
-      "published_at": "2026-12-08T10:09:54+00:00",
+      "published_at": "2026-12-09T10:05:41+00:00",
       "summary": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
       "tags": [
         "agents",
@@ -619,37 +666,8 @@
       ],
       "relevance_score": 13,
       "repo": "llm4s/llm4s",
-      "stars": 287,
+      "stars": 289,
       "language": "Scala"
-    },
-    {
-      "id": "6b4228b4b5cec72d",
-      "section": "github_repos",
-      "source": "GitHub LLM Repositories",
-      "title": "mastra-ai/mastra",
-      "url": "https://github.com/mastra-ai/mastra",
-      "published_at": "2026-12-08T09:57:17+00:00",
-      "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
-      "tags": [
-        "agents",
-        "ai",
-        "chatbots",
-        "evals",
-        "github",
-        "javascript",
-        "llm",
-        "mcp",
-        "nextjs",
-        "nodejs",
-        "reactjs",
-        "tts",
-        "typescript",
-        "workflows"
-      ],
-      "relevance_score": 13,
-      "repo": "mastra-ai/mastra",
-      "stars": 30083,
-      "language": "TypeScript"
     },
     {
       "id": "7e96f8f8b4b6053f",
@@ -657,7 +675,7 @@
       "source": "GitHub RAG Repositories",
       "title": "langchain4j/langchain4j",
       "url": "https://github.com/langchain4j/langchain4j",
-      "published_at": "2026-12-08T09:46:07+00:00",
+      "published_at": "2026-12-09T09:48:38+00:00",
       "summary": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "tags": [
         "agentic-ai",
@@ -684,7 +702,7 @@
       ],
       "relevance_score": 13,
       "repo": "langchain4j/langchain4j",
-      "stars": 13489,
+      "stars": 13496,
       "language": "Java"
     }
   ],
@@ -698,7 +716,7 @@
         "tool use",
         "function calling"
       ],
-      "evidence_count": 27,
+      "evidence_count": 26,
       "evidence": [
         {
           "title": "Senior Data Engineer",
@@ -740,9 +758,9 @@
           "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
         },
         {
-          "title": "deepset-ai/haystack",
+          "title": "LibreChat-AI/LibreChat",
           "section": "github_repos",
-          "url": "https://github.com/deepset-ai/haystack"
+          "url": "https://github.com/LibreChat-AI/LibreChat"
         }
       ],
       "status": "daily_evidence"
@@ -756,7 +774,7 @@
         "developer tool",
         "ide"
       ],
-      "evidence_count": 12,
+      "evidence_count": 14,
       "evidence": [
         {
           "title": "Tech Lead Full-Stack Rails Engineer",
@@ -783,51 +801,51 @@
         "mcp",
         "model context protocol"
       ],
-      "evidence_count": 10,
+      "evidence_count": 7,
       "evidence": [
         {
-          "title": "Reddit is building an MCP server so AI agents can buy its ads - Crypto Briefing",
-          "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnN0pTY0U5dmlQNVZxX0ltclZ6dm5PbHdRUFpNN1B4TU9waDd3VnExRnpNakpKVV9Na2FRQk1rS3FsWktueTNPSFRnUFdBNkRxTWk4TmdkX255ZHVXdkdiU3REYVA4UERUUEg4?oc=5"
-        },
-        {
-          "title": "Agentic AI Security: Pentesting AI Agents and MCP Integrations - Security Boulevard",
-          "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGdPOU5YZHMwMEM2a3dVVGR4RXE1NUk0eFRhVlF3ZmRrRU1icnhzR1Z1SC1vbk5pZlVIZ05sRG9yd2hsbUpWV2NRZGwzUHU0MXpBN1dZazJnd2ZkNFBKcUxkenZrUnRJY2J2Q1JvT0JhdUlScE1SaFlyNDVtczJEUWg0dW9objMtUHQyemhKOTZLSHRPVVZuY3c3Tlc3dURLWkE?oc=5"
-        },
-        {
-          "title": "deepset-ai/haystack",
+          "title": "LibreChat-AI/LibreChat",
           "section": "github_repos",
-          "url": "https://github.com/deepset-ai/haystack"
+          "url": "https://github.com/LibreChat-AI/LibreChat"
+        },
+        {
+          "title": "labsai/EDDI",
+          "section": "github_repos",
+          "url": "https://github.com/labsai/EDDI"
+        },
+        {
+          "title": "generalbots/generalbots",
+          "section": "github_repos",
+          "url": "https://github.com/generalbots/generalbots"
         }
       ],
       "status": "daily_evidence"
     },
     {
-      "name": "LLM evaluation and observability",
-      "summary": "Testing, scoring, tracing, and monitoring production LLM behavior.",
+      "name": "Multimodal AI",
+      "summary": "Models and applications that combine text, image, audio, and video inputs.",
       "keywords": [
-        "evaluation",
-        "eval",
-        "observability",
-        "benchmark"
+        "multimodal",
+        "vision",
+        "audio",
+        "video"
       ],
-      "evidence_count": 8,
+      "evidence_count": 6,
       "evidence": [
         {
-          "title": "Full-Stack Developer",
-          "section": "jobs",
-          "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
-        },
-        {
-          "title": "GitHub launches Copilot Fusion, claiming top coding-agent benchmark scores - MLQ.ai",
-          "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzNmUkZPLTNFOVpsQzM2Nmg1dHpLeGcwQzRINW9ISUFiLU1sb0pYNldXQUtkQWRxV0pBaVpBazB6WE0tWnNWRGFiQi0xdTlNWWQyMFVJcXk0eEc5c0RVY3BWZnNxUm52SzhvUDV1NDF4N09ScklSUXFTVDc2bUtFaXpUMDV1eGJwVnotbERXWlppcUlBeVlWTFVoTjBqMkdjczhBZHBVOWFVQk1lc2JBWTNPa0pxQQ?oc=5"
-        },
-        {
-          "title": "deepset-ai/haystack",
+          "title": "LibreChat-AI/LibreChat",
           "section": "github_repos",
-          "url": "https://github.com/deepset-ai/haystack"
+          "url": "https://github.com/LibreChat-AI/LibreChat"
+        },
+        {
+          "title": "xorbitsai/inference",
+          "section": "github_repos",
+          "url": "https://github.com/xorbitsai/inference"
+        },
+        {
+          "title": "DenisovAV/flutter_edge_ai",
+          "section": "github_repos",
+          "url": "https://github.com/DenisovAV/flutter_edge_ai"
         }
       ],
       "status": "daily_evidence"
@@ -871,12 +889,12 @@
       "insight": "LLMOps同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     },
     {
-      "tag": "mcp",
+      "tag": "slm",
       "sections": [
         "github_repos",
-        "news"
+        "jobs"
       ],
-      "insight": "MCP同时出现在GitHub 项目、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+      "insight": "小模型与端侧 AI同时出现在GitHub 项目、岗位中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     }
   ],
   "errors": [],

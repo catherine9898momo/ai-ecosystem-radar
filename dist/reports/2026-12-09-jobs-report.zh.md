@@ -1,0 +1,58 @@
+# AI 岗位趋势 - 2026-12-09
+
+岗位覆盖：5/5（达标）
+
+### [Tech Lead Full-Stack Rails Engineer](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746)
+- 公司：Mitre Media
+- 地区：USA, Canada, USA timezones
+- 来源：Remotive AI Jobs
+- 匹配范围：Global Remote
+- 标签：LLMOps、小模型与端侧 AI、AI 基础设施、远程岗位
+- 技能点：JavaScript、LangChain、Docker、Kubernetes、SQL
+- 关注点：该岗位信号与LLMOps、小模型与端侧 AI、AI 基础设施、远程岗位 相关，显示 Mitre Media 在 USA, Canada, USA timezones 对相关 AI 能力有招聘需求。
+- JD 原文摘录：About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and...
+- JD 中文解读：该岗位要求的核心技能包括 JavaScript、LangChain、Docker、Kubernetes、SQL；岗位范围为 Global Remote；发布方为 Mitre Media。
+
+### [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165)
+- 公司：Fluence International, Inc.
+- 地区：Worldwide
+- 来源：Remotive AI Jobs
+- 匹配范围：Global Remote
+- 标签：评测与可观测性、LLMOps、远程岗位
+- 技能点：TypeScript、JavaScript、评测、可观测性、Docker
+- 关注点：该岗位信号与评测与可观测性、LLMOps、远程岗位 相关，显示 Fluence International, Inc. 在 Worldwide 对相关 AI 能力有招聘需求。
+- JD 原文摘录：We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do...
+- JD 中文解读：该岗位要求的核心技能包括 TypeScript、JavaScript、评测、可观测性、Docker；岗位范围为 Global Remote；发布方为 Fluence International, Inc.。
+
+### [Senior Data Engineer](https://remotive.com/remote-jobs/data/senior-data-engineer-2091137)
+- 公司：Lemon.io
+- 地区：LATAM, Europe, USA, Canada, APAC
+- 来源：Remotive AI Jobs
+- 匹配范围：Global Remote
+- 标签：智能体、远程岗位
+- 技能点：Python、TypeScript、JavaScript、Agents、SQL
+- 关注点：该岗位信号与智能体、远程岗位 相关，显示 Lemon.io 在 LATAM, Europe, USA, Canada, APAC 对相关 AI 能力有招聘需求。
+- JD 原文摘录：Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You...
+- JD 中文解读：该岗位要求的核心技能包括 Python、TypeScript、JavaScript、Agents、SQL；岗位范围为 Global Remote；发布方为 Lemon.io。
+
+### [Senior React Full-stack Developer](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136)
+- 公司：Lemon.io
+- 地区：LATAM, Europe, USA, Canada, APAC
+- 来源：Remotive AI Jobs
+- 匹配范围：Global Remote
+- 标签：智能体、远程岗位
+- 技能点：Python、TypeScript、JavaScript、Agents
+- 关注点：该岗位信号与智能体、远程岗位 相关，显示 Lemon.io 在 LATAM, Europe, USA, Canada, APAC 对相关 AI 能力有招聘需求。
+- JD 原文摘录：Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You...
+- JD 中文解读：该岗位要求的核心技能包括 Python、TypeScript、JavaScript、Agents；岗位范围为 Global Remote；发布方为 Lemon.io。
+
+### [Web3 Business Development](https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707)
+- 公司：CertiK
+- 地区：未知
+- 来源：RemoteOK AI Jobs
+- 匹配范围：Global Remote
+- 标签：LLMOps、远程岗位
+- 技能点：可观测性
+- 关注点：该岗位信号与LLMOps、远程岗位 相关，显示 CertiK 在 未标明地区 对相关 AI 能力有招聘需求。
+- JD 原文摘录：About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions...
+- JD 中文解读：该岗位要求的核心技能包括 可观测性；岗位范围为 Global Remote；发布方为 CertiK。
