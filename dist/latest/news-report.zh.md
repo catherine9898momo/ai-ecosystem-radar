@@ -1,4 +1,4 @@
-# AI 新闻动态 - 2026-12-09
+# AI 新闻动态 - 2026-12-10
 
 新闻覆盖：10/5（达标）
 
@@ -26,38 +26,38 @@
 - 标签：LLMOps、AI 基础设施、模型发布
 - 摘要：这条动态与LLMOps、AI 基础设施、模型发布相关，可能反映相关产品、技术或监管方向的新变化。
 
+### [Proton launches Lumo Code, a privacy-focused AI coding agent - CyberInsider](https://news.google.com/rss/articles/CBMidEFVX3lxTE9HM2ZIOTlaNVpCNkhuWVdqWEtiTVk5WVhacnMxT1ZWZ3l3T0ZkYUI1ZVpoYjBNMUV4SmQtRTA3SDc2VkxUUUo1UWNzbmkyOVFEYy00ckIyejB2TndiX3BEZW5fOVVSWUNWMFBVRlBEaWNIQmJG?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-10T11:03:23+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [JetBrains opens early access for Slack-based AI coding agent Kite - TechGig](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ21GOHFzZU1lZWpBeno3MGlTZndUNVdpUlNQRmZQRVlEOGlRU2VwaEgyQnFQa1Jpdl9CQmdnNVhsX1c4ZXItYUNwSjBtaDBqeEdad1FsLWJuNmhMSlVvVjQwekIxOHNyakt3ZEZpeUpTcHFnOVJTXzZOQzE4YnUtdU9vRXlhYTN3cmktZ1NacWxSeGFnYUVSVFFQdWkzTDVoN1pnV0Vn0gGrAUFVX3lxTE5PdkVQYXN0VUdyZFlCUjRhSV9xS3A0TmlBeERWekxQQS1jczJmMzE4V0ZBMjBmYUJFemNNbU13RHZ4a3hCeWVWMlZFSVVIOVdvUFhQRFFBTzdVcnhoYTVFZ1BlQ1BtenFURm1LQTAwVFhncFBzQWo2dGIwcjZVdHdmV216a3llX0ItcFNyTVNBbm9jVjRLa1FVTkliQUVIYnVoQnhfeVh5dWEySQ?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-10T07:07:30+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [AI Coding Agent Security Starts With Least Agency | Idira - Palo Alto Networks](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2VyU1FNSW9Lc0czX3AzS2VXTVIwSFJlNkNRb05tSkIzSkd5UTI4NXJsZWlLdHNTakF4UjJlX1QtbnROWWpmMDk1ZUZTTkQwNjVQUkRxcEJES3hjZHYxZ1djdi1DOUF0Z2RhdHNmMllPYmN0bnFwOVBGbzQ4Z2NSbUhRdFpCaGZCMVNXQkRDRklzMi1QOE1XWEZR?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-09T19:43:18+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools - Infosecurity Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWGU2NmMzaklNWmp4VGx3ckNneDdwNzhYZ01fakloYWgtZUZ4MGQtejJJbEdUUDVBbmY0b0dHNE81NDA3R01IY05acVpPYi01eFlQNUR4ZmNfV0w2ZkdiLWI1RWNSWG5DSDR1bFkxekR0RHVWV0hSQnVEZThDQTJCSw?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-09T16:00:00+00:00
+- 标签：MCP、AI 编程
+- 摘要：这条动态与MCP、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
 ### [Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-09T06:30:47+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
-### [OutSystems Expands AI Agent Access to Low-Code Application Models and Dependencies - ADTmag](https://news.google.com/rss/articles/CBMixgFBVV95cUxONFJ4Ny1kR1pXeWU5bkplYjdnUnd5MEFmMzk5M0dXdFo3eVY0eVYyM3RaSG1fVG1LeThJUkRaLWtrV05oOUstTnNzSTlhR2RTZlp3ZXN6Qk45ZzZDR0JNdTN0ajcwMWI4QktKWHJsQURzbm4wYmxmVWw0aElEcm9fcGt5UXBXaFRvTlJsODlQM242clNBREhuWUJQNTlGbXB1ZkVfNVgtczd0TWhNd3JWWmo2SmZ6Z1dIYTBURzVmZGZ6emVWQlE?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-08T23:36:15+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
 ### [11 best no-code AI agent builders to automate your workflows - Hostinger](https://news.google.com/rss/articles/CBMickFVX3lxTE83MnhxbmpGclQ5ZnVQWGFkUkd4WUJtUWdjcWtrWXI3S2dlV1JFWGphc3ZURno4UE9Bd256UmJ0UmJkbWdmQnB1aFpFY29YdVdvQWJ5czBjZVBaZ1hScnpJZGo2eUZxQmlXS2poV2JRZnBodw?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-04T08:00:00+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [AWS’s Kiro Crew goes multiplayer with shared AI agent crews - The New Stack](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lQnQzbm5LT1psaFBhSlVDaG5ET09tSTd0UmxiMEtaSlluZjU4eHMyNjQ3YlMzTWtucVdPeVZGOUE2RGVvbHdNRzJTdk92XzBvMjd3QkhhV3B3ejR0UnFn?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-01T03:34:19+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Apple Working on Own AI Agent to Rival OpenAI and Anthropic - Bloomberg.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzRPX3FrZlMybjdvY2FJVWhVOHU5M2lTTGNPazZYUW0zVlA3ZkVRcWxERk9XM2FvXzgzVDVUaTYwTzVzOXg0TGQtN25fOE9aeTRtUXhqTGE2Q01zQ21iTUg1dmFTNGZQRV9hTDVBV3BjWW4tUzYxXzBVTzA1UzkyOEtySVhfbWZlbmRXSFd1bVZLZElzSThUMmlQVnAyOHJIWUs0YTBNVTBIM29HV2ZieUtzQ1d0SDVIVTA2VTRTYk4?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-11-19T08:00:00+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [UiPath Launches AI Coding Agent, Integrates Claude Code and Codex to Target Development Automation - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1XOC0zY09sVnNSLVlDOXhfeF9xeUhBcFM3QVIyd2dmOHhmYW05WkxDR3ZXM3k4cDU1WXF3UEszVDVSdEZyaFlqbTdBQmlzb1M3YmFzOWpTSzBmOHdkRVlTZHFxWm5LUS1CWTNQWUI3RXNoaXFwWVE?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-11-15T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
