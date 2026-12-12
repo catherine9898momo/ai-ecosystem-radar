@@ -1,42 +1,36 @@
-# GitHub 热门项目 - 2026-12-11
+# GitHub 热门项目 - 2026-12-12
 
 GitHub 项目覆盖：10/5（达标）
 
-### [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)
-- Stars：48105
-- Language：TypeScript
-- 标签：智能体、RAG、MCP、多模态
-- 简介：这个项目与智能体、RAG、MCP、多模态 相关，目前约 48105 stars，主要语言为 TypeScript，可作为开源生态热度线索。
-
-### [mudler/LocalAI](https://github.com/mudler/LocalAI)
-- Stars：50810
-- Language：Go
-- 标签：智能体、MCP、多模态、AI 基础设施
-- 简介：这个项目与智能体、MCP、多模态、AI 基础设施 相关，目前约 50810 stars，主要语言为 Go，可作为开源生态热度线索。
-
-### [generalbots/generalbots](https://github.com/generalbots/generalbots)
-- Stars：103
-- Language：Rust
+### [labsai/EDDI](https://github.com/labsai/EDDI)
+- Stars：421
+- Language：Java
 - 标签：智能体、RAG、MCP、大模型
-- 简介：这个项目与智能体、RAG、MCP、大模型 相关，目前约 103 stars，主要语言为 Rust，可作为开源生态热度线索。
-
-### [langgenius/dify](https://github.com/langgenius/dify)
-- Stars：162847
-- Language：Python
-- 标签：智能体、RAG、MCP、大模型
-- 简介：这个项目与智能体、RAG、MCP、大模型 相关，目前约 162847 stars，主要语言为 Python，可作为开源生态热度线索。
+- 简介：这个项目与智能体、RAG、MCP、大模型 相关，目前约 421 stars，主要语言为 Java，可作为开源生态热度线索。
 
 ### [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
-- Stars：31302
+- Stars：31322
 - Language：TypeScript
 - 标签：智能体、MCP、AI 编程、大模型
-- 简介：这个项目与智能体、MCP、AI 编程、大模型 相关，目前约 31302 stars，主要语言为 TypeScript，可作为开源生态热度线索。
+- 简介：这个项目与智能体、MCP、AI 编程、大模型 相关，目前约 31322 stars，主要语言为 TypeScript，可作为开源生态热度线索。
 
-### [comet-ml/opik](https://github.com/comet-ml/opik)
-- Stars：23606
-- Language：Java
-- 标签：智能体、RAG、评测与可观测性、LLMOps
-- 简介：这个项目与智能体、RAG、评测与可观测性、LLMOps 相关，目前约 23606 stars，主要语言为 Java，可作为开源生态热度线索。
+### [langgenius/dify](https://github.com/langgenius/dify)
+- Stars：162894
+- Language：Python
+- 标签：智能体、RAG、MCP、大模型
+- 简介：这个项目与智能体、RAG、MCP、大模型 相关，目前约 162894 stars，主要语言为 Python，可作为开源生态热度线索。
+
+### [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)
+- Stars：1020
+- Language：Python
+- 标签：智能体、RAG、MCP、大模型
+- 简介：这个项目与智能体、RAG、MCP、大模型 相关，目前约 1020 stars，主要语言为 Python，可作为开源生态热度线索。
+
+### [xorbitsai/inference](https://github.com/xorbitsai/inference)
+- Stars：9719
+- Language：Python
+- 标签：RAG、多模态、LLMOps、AI 基础设施
+- 简介：这个项目与RAG、多模态、LLMOps、AI 基础设施 相关，目前约 9719 stars，主要语言为 Python，可作为开源生态热度线索。
 
 ### [DenisovAV/flutter_edge_ai](https://github.com/DenisovAV/flutter_edge_ai)
 - Stars：675
@@ -44,20 +38,26 @@ GitHub 项目覆盖：10/5（达标）
 - 标签：智能体、RAG、多模态、小模型与端侧 AI
 - 简介：这个项目与智能体、RAG、多模态、小模型与端侧 AI 相关，目前约 675 stars，主要语言为 Dart，可作为开源生态热度线索。
 
-### [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
-- Stars：39355
-- Language：Go
-- 标签：智能体、RAG、大模型
-- 简介：这个项目与智能体、RAG、大模型 相关，目前约 39355 stars，主要语言为 Go，可作为开源生态热度线索。
-
-### [langfuse/langfuse](https://github.com/langfuse/langfuse)
-- Stars：38500
+### [ExplosiveCoderflome/AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant)
+- Stars：3684
 - Language：TypeScript
-- 标签：智能体、评测与可观测性、LLMOps、大模型
-- 简介：这个项目与智能体、评测与可观测性、LLMOps、大模型 相关，目前约 38500 stars，主要语言为 TypeScript，可作为开源生态热度线索。
+- 标签：智能体、RAG、大模型
+- 简介：这个项目与智能体、RAG、大模型 相关，目前约 3684 stars，主要语言为 TypeScript，可作为开源生态热度线索。
 
-### [yonatangross/orchestkit](https://github.com/yonatangross/orchestkit)
-- Stars：320
-- Language：Shell
-- 标签：智能体、RAG、MCP、AI 编程
-- 简介：这个项目与智能体、RAG、MCP、AI 编程 相关，目前约 320 stars，主要语言为 Shell，可作为开源生态热度线索。
+### [DemonDamon/AgenticX](https://github.com/DemonDamon/AgenticX)
+- Stars：1376
+- Language：Python
+- 标签：智能体、RAG、MCP、大模型
+- 简介：这个项目与智能体、RAG、MCP、大模型 相关，目前约 1376 stars，主要语言为 Python，可作为开源生态热度线索。
+
+### [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server)
+- Stars：19881
+- Language：Python
+- 标签：RAG、MCP、LLMOps、大模型
+- 简介：这个项目与RAG、MCP、LLMOps、大模型 相关，目前约 19881 stars，主要语言为 Python，可作为开源生态热度线索。
+
+### [poco-ai/Agentero](https://github.com/poco-ai/Agentero)
+- Stars：3191
+- Language：TypeScript
+- 标签：智能体、RAG、MCP、大模型
+- 简介：这个项目与智能体、RAG、MCP、大模型 相关，目前约 3191 stars，主要语言为 TypeScript，可作为开源生态热度线索。

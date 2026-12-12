@@ -1,6 +1,6 @@
-# AI 岗位趋势 - 2026-12-11
+# AI 岗位趋势 - 2026-12-12
 
-岗位覆盖：5/5（达标）
+岗位覆盖：4/5（不足）
 
 ### [Tech Lead Full-Stack Rails Engineer](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746)
 - 公司：Mitre Media
@@ -34,17 +34,6 @@
 - 关注点：该岗位信号与智能体、远程岗位 相关，显示 Lemon.io 在 LATAM, Europe, USA, Canada, APAC 对相关 AI 能力有招聘需求。
 - JD 原文摘录：Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You...
 - JD 中文解读：该岗位要求的核心技能包括 Python、TypeScript、JavaScript、Agents、SQL；岗位范围为 Global Remote；发布方为 Lemon.io。
-
-### [Senior React Full-stack Developer](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136)
-- 公司：Lemon.io
-- 地区：LATAM, Europe, USA, Canada, APAC
-- 来源：Remotive AI Jobs
-- 匹配范围：Global Remote
-- 标签：智能体、远程岗位
-- 技能点：Python、TypeScript、JavaScript、Agents
-- 关注点：该岗位信号与智能体、远程岗位 相关，显示 Lemon.io 在 LATAM, Europe, USA, Canada, APAC 对相关 AI 能力有招聘需求。
-- JD 原文摘录：Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You...
-- JD 中文解读：该岗位要求的核心技能包括 Python、TypeScript、JavaScript、Agents；岗位范围为 Global Remote；发布方为 Lemon.io。
 
 ### [Web3 Business Development](https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707)
 - 公司：CertiK
