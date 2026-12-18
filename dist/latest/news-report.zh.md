@@ -1,4 +1,4 @@
-# AI 新闻动态 - 2026-12-17
+# AI 新闻动态 - 2026-12-18
 
 新闻覆盖：10/5（达标）
 
@@ -10,21 +10,15 @@
 
 ### [Replit Buys Cline, the Open-Source AI Coding Agent - The Defiant](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5)
 - 来源：AI Coding Tools News
-- 发布时间：2026-12-16T17:24:28+00:00
+- 发布时间：2026-12-16T21:24:28+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
-### [Decagon MCP Lets Teams Build AI Agents in Codex and Claude Code - Unite.AI](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTk4c1JjS1pmbDFhNTNmT1loUWtLRVoxWk5ZcXBiN1kyQVc4QXAzTWRUdjhrOVZST1h5cVRIOHd4OWZDTkZrMUdHTzFGaU8xTk5jMEQwdnpZM0xzbzVocGlqOF9HM0dobTBjOS1vVXJJc1ZxT0NidmhPakNNaF96ZUFYWjBtbld5aE93RXln?oc=5)
+### [Google will require third-party AI agents to use its MCP servers for Gmail and Drive access - Android Authority](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0hGV0x1cU9rV2xUemZzTEkwemJFaWt3YmxyRVNvVEJsX0Q2N2xuUEhvcFl6MDNJQkc0TF9kalZFdEY3UEJyQkNQdkJtVEN4MEJrUWpXRVlVVEVJRUNJbDVVa3NwS3FuVWlUMGRFTlhfdlhORjY1c0Qzall4MFVaVUNIVVRHRzBybUZqckh4WHhNS0NKd0JF?oc=5)
 - 来源：AI Agents News
-- 发布时间：2026-12-16T16:17:13+00:00
+- 发布时间：2026-12-16T09:38:00+00:00
 - 标签：智能体、MCP
 - 摘要：这条动态与智能体、MCP相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [GitHub COO Kyle Daigle’s message to engineers on coding: Why verification and judgment Will matter more than code in the AI agent era of 2027 - Education Times](https://news.google.com/rss/articles/CBMirgJBVV95cUxQUDNwbE15eDFoTlJac0pzZlhRejNzN2h0SFpwckdKTzJUamRRaDN6cUoxZGpOdGI4WHhrQm84S01wa2Y0Wmg2cEY5N1FsRFZ2WFZ5bU5nS2RzaGRCUTdvaDRBbm9ZekJ1NjlkV05BakZ5dGhXcU5lMGlaRXlNZFVYYlZRMHZ0dnp5bDcyTXIxSEtVbVNfRk5wdW5qQVN4TllUREhTXzdzYVotSE9zUE01TlhoUWh4NU1CeVc1Wnh2NDh3TjRyM1pvWmZFWjEzWGZtbFdSaXpUT1plMC1RU1VLUHFjWndaMi1vTV9GeDlkcWxRMTExWk92a2swRXFOTk5hRkpnYm9DVG5wUlZEMF9iUjI5cFRtWGpiR3hrcURkSExqaWRZRmlUSjBDZ1JEUdIBswJBVV95cUxPNWtKYTZ1ckpuU1JlY1hFa1c3aWRJN2JZWTJRN050ZHh1T3JCQjVVNmI1WnpXU190ZzM4T1p6NUpOMFZ4MGNLbjgtUm50eVgxbmgyUkx4Q3IxSVJhN3ltbkNJbEFmMlkyd1p6YXNQUU9HOWxJTGJqc0tscVUwSWJpOXVOWDJVdGk2MVZWRUhTamFoUm13UG9GUlR4RzJwSWoxVWVQaUhQMWFFY3BXMlFua2tBSFk4ZHJNZ2VsbXVidmpJSHpyS1FqbFlPWndXS0tqTUFaZmJRTXR2Vjc2WXFnOEtGajZsbTJsczQyMzZJWG14OEhRNjhXeGg3UXN1N2dfdW9TSGNtcXVYZFZUU2xVZmQyNUpaTXNtRlhyUVloWTNITmRtMl8tLUNYRWVHTDA0QkFB?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-16T08:53:00+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
 ### [Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps - Siemens Newsroom](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TOEdnWDJ0ZkQ2TkNCOGYwMFRpRTZMc0lXa2NrcGhiV1o2bnNLbTRJQ0VmaU1DVU9EX1N1M01HQk9MNFlGdFJxT2dGcFdmM0dxeU5zWFRLNVFpM3pHbTBQSXpMcUFxQQ?oc=5)
 - 来源：AI Coding Tools News
@@ -58,6 +52,12 @@
 
 ### [TestSprite Launches Independent Testing Agent to Address AI Code Verification Challenges - citybiz](https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGhSd01rUW14YnhQQkRaa1RuRzlPS29JZ3Fva3FreHI4VFNDTVAwQ0ZxUnU3Q2Nrb19DM2FxUFpYVlkzT2N3MUIwUnBaNlp5MEhFSnN1ZnJEd0V1b3Y3RExBOXlhS1ZWeDFzc3dYM0M2UFJhUjdTR3pNNjhHU2cwN0xRNnRzU3kta09xejBQaGcyQkN2UjhxVzRUelR6LUcyQVBWa1B6QkZETVlFQ2hQSHBZNExnSmdNUkRwcmFrWGIybF80QXc?oc=5)
 - 来源：AI Coding Tools News
-- 发布时间：2026-11-24T22:35:20+00:00
+- 发布时间：2026-11-24T08:00:00+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Apple Working on Own AI Agent to Rival OpenAI and Anthropic - Bloomberg.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzRPX3FrZlMybjdvY2FJVWhVOHU5M2lTTGNPazZYUW0zVlA3ZkVRcWxERk9XM2FvXzgzVDVUaTYwTzVzOXg0TGQtN25fOE9aeTRtUXhqTGE2Q01zQ21iTUg1dmFTNGZQRV9hTDVBV3BjWW4tUzYxXzBVTzA1UzkyOEtySVhfbWZlbmRXSFd1bVZLZElzSThUMmlQVnAyOHJIWUs0YTBNVTBIM29HV2ZieUtzQ1d0SDVIVTA2VTRTYk4?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-11-19T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
