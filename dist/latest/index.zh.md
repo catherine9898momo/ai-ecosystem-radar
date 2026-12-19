@@ -1,18 +1,18 @@
-# AI Ecosystem Radar - 2026-12-18
+# AI Ecosystem Radar - 2026-12-19
 
 ## 今日摘要
 
-- agents 在 17 条记录中出现，中文主题可理解为：智能体。
+- agents 在 15 条记录中出现，中文主题可理解为：智能体。
 - ai_coding 在 11 条记录中出现，中文主题可理解为：AI 编程。
-- llm 在 10 条记录中出现，中文主题可理解为：大模型。
+- mcp 在 9 条记录中出现，中文主题可理解为：MCP。
+- rag 在 9 条记录中出现，中文主题可理解为：RAG。
 - ai 在 8 条记录中出现，中文主题可理解为：ai。
-- mcp 在 8 条记录中出现，中文主题可理解为：MCP。
 
 ## 分报告
 
-- [AI 岗位趋势](./2026-12-18-jobs-report.zh.md)
-- [AI 新闻动态](./2026-12-18-news-report.zh.md)
-- [GitHub 热门项目](./2026-12-18-github-report.zh.md)
+- [AI 岗位趋势](./2026-12-19-jobs-report.zh.md)
+- [AI 新闻动态](./2026-12-19-news-report.zh.md)
+- [GitHub 热门项目](./2026-12-19-github-report.zh.md)
 
 ## 知识框架与趋势
 
@@ -20,31 +20,31 @@
 - 状态：今日有直接证据
 - 证据数量：25
 - 说明：智能体工作流关注模型如何规划任务、调用工具并完成多步骤工作。
-- 证据：Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC；Replit Buys Cline, the Open-Source AI Coding Agent - The Defiant；Google will require third-party AI agents to use its MCP servers for Gmail and Drive access - Android Authority
-
-### AI coding workflows
-- 状态：今日有直接证据
-- 证据数量：16
-- 说明：AI 编程工作流关注 IDE、CLI、代码审查和自动化开发中的模型协作方式。
-- 证据：Tech Lead Full-Stack Rails Engineer；Web3 Business Development；Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC
+- 证据：Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC；Perplexity for Engineering: AI coding agent explained - KarloBag.eu；Cut AI coding agent token costs with code graphs on Spanner - Google Cloud
 
 ### Retrieval-Augmented Generation
 - 状态：今日有直接证据
-- 证据数量：13
+- 证据数量：17
 - 说明：RAG 关注如何把外部知识检索、向量库和引用证据接入大模型应用。
 - 证据：Tech Lead Full-Stack Rails Engineer；Full-Stack Developer；LibreChat-AI/LibreChat
 
+### AI coding workflows
+- 状态：今日有直接证据
+- 证据数量：15
+- 说明：AI 编程工作流关注 IDE、CLI、代码审查和自动化开发中的模型协作方式。
+- 证据：Tech Lead Full-Stack Rails Engineer；Web3 Business Development；Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC
+
 ### Model Context Protocol
 - 状态：今日有直接证据
-- 证据数量：8
+- 证据数量：9
 - 说明：MCP 关注 AI 应用如何用标准化方式连接工具、数据源和外部系统。
-- 证据：Google will require third-party AI agents to use its MCP servers for Gmail and Drive access - Android Authority；LibreChat-AI/LibreChat；headroomlabs-ai/headroom
+- 证据：Investigate AI Threats with Falcon Guardian and CrowdStrike MCP - CrowdStrike；LibreChat-AI/LibreChat；LnYo-Cly/ai4j
 
-### LLM evaluation and observability
+### Multimodal AI
 - 状态：今日有直接证据
-- 证据数量：7
-- 说明：评测与可观测性关注如何测试、追踪和监控生产环境中的大模型行为。
-- 证据：Full-Stack Developer；dataelement/bisheng；Tencent/WeKnora
+- 证据数量：8
+- 说明：多模态 AI 关注文本、图像、音频和视频等多种输入输出的统一处理。
+- 证据：LibreChat-AI/LibreChat；LnYo-Cly/ai4j；xorbitsai/inference
 
 ## 交叉信号
 

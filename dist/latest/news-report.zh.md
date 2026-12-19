@@ -1,4 +1,4 @@
-# AI 新闻动态 - 2026-12-18
+# AI 新闻动态 - 2026-12-19
 
 新闻覆盖：10/5（达标）
 
@@ -8,17 +8,29 @@
 - 标签：智能体、AI 编程、模型发布
 - 摘要：这条动态与智能体、AI 编程、模型发布相关，可能反映相关产品、技术或监管方向的新变化。
 
+### [Perplexity for Engineering: AI coding agent explained - KarloBag.eu](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVEyaDJXeDRFdl9Cc0NtV3RWSFo4ekR0UHc4Y0NXQXZLZzlTVGJjMWlYaGJIcXRqTzlrVEQyM0txcDhNc1RXYVRibndETlJVTVVpM1lYdVpPdmNPb3piRHdXQmEtM1VqZWpnM3F0Z2hkZHliWE9RcVBfZE51cEpfWXlUMjlPaVV1V0U4UVV3TDZyTUQyQnRGeFBxZl91YkE2YU0tWXRLOU5CU3k5Q1lGVlpXU3N4cF95d2xqVQ?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-18T23:24:18+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Cut AI coding agent token costs with code graphs on Spanner - Google Cloud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-18T21:36:05+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP - CrowdStrike](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDAwQk1LSzdzOFdoYVlmWDNTMFlvd01sZ1o2dmZrY0MxMlRyMkxvYVlJdFR6bXo4U09henFhZUFEVVM5VDBIUEZhWW9BV0x6bll4bkg2cmlSTmJzc1VTZ3ZBZmJpWEI2cE41VEVvckpadUNORHlZY3ZtVUUxWnNjNkdjZGhPcDJxalFybHNVWm0zQm9iWTlCdGxn?oc=5)
+- 来源：AI Agents News
+- 发布时间：2026-12-18T20:27:57+00:00
+- 标签：智能体、MCP
+- 摘要：这条动态与智能体、MCP相关，可能反映相关产品、技术或监管方向的新变化。
+
 ### [Replit Buys Cline, the Open-Source AI Coding Agent - The Defiant](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-16T21:24:28+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Google will require third-party AI agents to use its MCP servers for Gmail and Drive access - Android Authority](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0hGV0x1cU9rV2xUemZzTEkwemJFaWt3YmxyRVNvVEJsX0Q2N2xuUEhvcFl6MDNJQkc0TF9kalZFdEY3UEJyQkNQdkJtVEN4MEJrUWpXRVlVVEVJRUNJbDVVa3NwS3FuVWlUMGRFTlhfdlhORjY1c0Qzall4MFVaVUNIVVRHRzBybUZqckh4WHhNS0NKd0JF?oc=5)
-- 来源：AI Agents News
-- 发布时间：2026-12-16T09:38:00+00:00
-- 标签：智能体、MCP
-- 摘要：这条动态与智能体、MCP相关，可能反映相关产品、技术或监管方向的新变化。
 
 ### [Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps - Siemens Newsroom](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TOEdnWDJ0ZkQ2TkNCOGYwMFRpRTZMc0lXa2NrcGhiV1o2bnNLbTRJQ0VmaU1DVU9EX1N1M01HQk9MNFlGdFJxT2dGcFdmM0dxeU5zWFRLNVFpM3pHbTBQSXpMcUFxQQ?oc=5)
 - 来源：AI Coding Tools News
@@ -29,12 +41,6 @@
 ### [AI Hulud Campaign Turns AI Coding Agent Config Files Into a Credential Stealer - DevOps.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnhSaXI3MThXeDhjcDVvSHRvVE10Qm9QNnBUZkpqOHNOTkgxWW1UNXZDaXFEbURnekpvZnVkM1J3SDJRZ0w2Tm0zampVZjBsU1diOE13bVNsSDh0S2JyZ0duNFFXWTctdjQ0UGFCczFBdTNXbERueUp1RXJ3OW5SLXlNdW82OUMwblQyWWlzUHdoT2UwRGxGSXNCUG5iUQ?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-14T12:33:41+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Profound Launches AI Coding Agent Experience to Help Companies Win More Product Recommendations - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxPYlRZN01yS2RvUmE4cm9iaDRMTlRkOW4yTm9pMXZMYWstZDNrOXlOVkY5OWxfYnl3eU85NWpiTmtvUEJQWkFQd1l0ak9lSU1DUTZFdkVCRkk2Qk9ub0gzQWhia0tNZGNCTEhJeUlHd1B0ZmMzU1o3TVFhcDJ1MXZBQmh0NkF0RjFKNHc5MFFuTzJocU5uQTdtQUpZYVRtUQ?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-10T14:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
@@ -53,11 +59,5 @@
 ### [TestSprite Launches Independent Testing Agent to Address AI Code Verification Challenges - citybiz](https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGhSd01rUW14YnhQQkRaa1RuRzlPS29JZ3Fva3FreHI4VFNDTVAwQ0ZxUnU3Q2Nrb19DM2FxUFpYVlkzT2N3MUIwUnBaNlp5MEhFSnN1ZnJEd0V1b3Y3RExBOXlhS1ZWeDFzc3dYM0M2UFJhUjdTR3pNNjhHU2cwN0xRNnRzU3kta09xejBQaGcyQkN2UjhxVzRUelR6LUcyQVBWa1B6QkZETVlFQ2hQSHBZNExnSmdNUkRwcmFrWGIybF80QXc?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-11-24T08:00:00+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Apple Working on Own AI Agent to Rival OpenAI and Anthropic - Bloomberg.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzRPX3FrZlMybjdvY2FJVWhVOHU5M2lTTGNPazZYUW0zVlA3ZkVRcWxERk9XM2FvXzgzVDVUaTYwTzVzOXg0TGQtN25fOE9aeTRtUXhqTGE2Q01zQ21iTUg1dmFTNGZQRV9hTDVBV3BjWW4tUzYxXzBVTzA1UzkyOEtySVhfbWZlbmRXSFd1bVZLZElzSThUMmlQVnAyOHJIWUs0YTBNVTBIM29HV2ZieUtzQ1d0SDVIVTA2VTRTYk4?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-11-19T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
