@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T04:16:21.789875+00:00",
+  "generated_at": "2026-12-21T04:45:30.148452+00:00",
   "coverage": {
     "jobs": {
-      "count": 3,
+      "count": 4,
       "minimum": 5,
       "status": "insufficient"
     },
@@ -25,13 +25,45 @@
     }
   },
   "summary": [
-    "agents 在 18 条记录中出现，中文主题可理解为：智能体。",
-    "ai_coding 在 11 条记录中出现，中文主题可理解为：AI 编程。",
-    "llm 在 9 条记录中出现，中文主题可理解为：大模型。",
-    "rag 在 9 条记录中出现，中文主题可理解为：RAG。",
-    "ai 在 7 条记录中出现，中文主题可理解为：ai。"
+    "agents 在 19 条记录中出现，中文主题可理解为：智能体。",
+    "ai_coding 在 12 条记录中出现，中文主题可理解为：AI 编程。",
+    "llm 在 10 条记录中出现，中文主题可理解为：大模型。",
+    "mcp 在 8 条记录中出现，中文主题可理解为：MCP。",
+    "rag 在 8 条记录中出现，中文主题可理解为：RAG。"
   ],
   "jobs": [
+    {
+      "id": "5f5836a3c6f6c8df",
+      "section": "jobs",
+      "source": "Remotive AI Jobs",
+      "title": "Senior React Full-stack Developer",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "published_at": "2026-12-18T17:17:18+00:00",
+      "summary": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers fr",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "evals",
+        "jobs",
+        "remote"
+      ],
+      "relevance_score": 14,
+      "company": "Lemon.io",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "jd": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior Node & React Developers with: 5+ years of software development experience Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years 2+ years of commercial experience with Next.js Expertise in TypeScript, AWS and AI-assisted coding is a must. Other requirements: You own problems end-to-end: you identify the issue, design and build the solution, and ship it to production. You can demonstrate business impact with concrete results (e.g., faster processing, lower costs, more users, fewer incidents). You have advanced English: you discuss business topics, explain your decisions, raise issues early, and present yourself and your results confidently on client calls. You work remotely on a full-time basis and deliver independently, without close supervision. You ramp up quickly and start shipping within your first few weeks. NOT YOUR TECH STACK? We’re placing senior tech professionals with 4+ years of commercial experience in the following roles: AI Automation Architect, AI Engineer, Animator, Architect (Golang), Architect (Python), BAS Integration Engineer, Back-end: Golang Developer, Back-end: Magento 2 / Adobe Commerce Developer, Back-end: Node & TypeScript Developer, Back-end: Python & LLM Developer, Back-end: Python & Node Developer, Back-end: Rust Developer, Back-end: TypeScript Developer, Blockchain: Solana Developer, Blockchain: Solidity Developer, C++ Developer, Data Annotator, Data Architect, Data Engineer, DevOps, Electron Developer, Embedded Software Engineer, Front-end: Vue & Nuxt Developer, Full-Stack: Angular & .NET Developer, Full-Stack: Angular & Node Developer, Full-Stack: Java & React Developer, Full-Stack: PHP & Angular Developer, Full-Stack: Python & React Developer, Full-Stack: Python & Vue Developer, Full-Stack: React & .NET Developer, Full-Stack: React & Golang Developer, Full-Stack: React & Ruby Developer, Full-Stack: Svelte Developer, Full-Stack: Vue & .NET Developer, Full-Stack/Mobile: React Native & Node Developer, Full-Stack/Mobile: React Native & Python Developer, Full-Stack/Mobile: React Native & Ruby Developer, Infrastructure Security Engineer, Machine Learning Engineer, Manual QA, Mobile: Android & iOS Developer, MLOps, Network Operations Engineer, Observability Engineer, Platform Engineer, Product Manager, Project Manager, Scala Developer, Senior Product Director, Shopify Developer, Site Reliability Engineer, Software Engineer for AI Data Center Infrastructure, Software Engineer for Infra Agent Systems, Solutions Architect, Storage Engineer, Storage Infrastructure Engineer – Ceph Platform, UI/UX Designer, Unreal Engine Engineer, Web & Blockchain Developer, and WordPress Developer. Reach out! We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire. We work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (Morocco and South Africa).",
+      "jd_excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and...",
+      "jd_language": "en",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "Agents",
+        "评测",
+        "可观测性"
+      ],
+      "location_scope": "global_remote",
+      "location_scope_label": "Global Remote",
+      "jd_excerpt_zh": "该岗位要求的核心技能包括 Python、TypeScript、Agents、评测、可观测性；岗位范围为 Global Remote；发布方为 Lemon.io。"
+    },
     {
       "id": "cfe014324f8ea01c",
       "section": "jobs",
@@ -111,7 +143,7 @@
       "relevance_score": 8,
       "company": "CertiK",
       "location": "",
-      "jd": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem. Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed international team spanning North America, Asia, and Europe. The company is backed by leading investors including Coatue, Goldman Sachs, Insight Partners, and Sequoia Capital, and has been recognized by organizations such as the World Economic Forum and CB Insights for its contributions to blockchain security innovation. About This Role Weâre looking for a passionate and proactive Business Development professional to help expand CertiKâs presence in the Web3 ecosystem. Youâll connect with founders and decision makers, identify new business opportunities, build lasting relationships, and drive deals from initial conversations to closing. We value people who take initiative, stay curious, and are eager to learn and grow alongside our global team. \\n Responsibilities Research and open new Web3 projects across DeFi, infrastructure, L1/L2 ecosystems and exchanges. Reach decision makers such as founders, CTOs and heads of security. Drive deals from first contact to signed contract. Build partnerships and referral channels with projects, VCs, launchpads and ecosystems Stay on top of market trends and developments, identify new business opportunities, and translate market insights into actionable feedback. Requirements Has experience in business development, sales, partnerships or consulting Web3 native, or a fast learner who can show how you got up to speed on something new Self-motivated, hard-working and responsive Fluent in English Based in Europe, the UAE or North America Nice to Have An existing network among Web3 founders, VCs, launchpads or exchanges Technical curiosity about smart contracts, DeFi mechanics and security Experience in a startup or in a role with a commission component What We Offer Base salary plus uncapped commission A security engineer mentor and support from senior BDs from day one Fully remote work with a global team across North America, Asia and Europe \\n This role must be performed outside the United States. We are unable to consider candidates who will work from within the U.S. Please mention the word **STEADY** and tag RMjAuMTY4LjEyOC4yMDQ= when applying to show you read the job post completely (#RMjAuMTY4LjEyOC4yMDQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "jd": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem. Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed international team spanning North America, Asia, and Europe. The company is backed by leading investors including Coatue, Goldman Sachs, Insight Partners, and Sequoia Capital, and has been recognized by organizations such as the World Economic Forum and CB Insights for its contributions to blockchain security innovation. About This Role Weâre looking for a passionate and proactive Business Development professional to help expand CertiKâs presence in the Web3 ecosystem. Youâll connect with founders and decision makers, identify new business opportunities, build lasting relationships, and drive deals from initial conversations to closing. We value people who take initiative, stay curious, and are eager to learn and grow alongside our global team. \\n Responsibilities Research and open new Web3 projects across DeFi, infrastructure, L1/L2 ecosystems and exchanges. Reach decision makers such as founders, CTOs and heads of security. Drive deals from first contact to signed contract. Build partnerships and referral channels with projects, VCs, launchpads and ecosystems Stay on top of market trends and developments, identify new business opportunities, and translate market insights into actionable feedback. Requirements Has experience in business development, sales, partnerships or consulting Web3 native, or a fast learner who can show how you got up to speed on something new Self-motivated, hard-working and responsive Fluent in English Based in Europe, the UAE or North America Nice to Have An existing network among Web3 founders, VCs, launchpads or exchanges Technical curiosity about smart contracts, DeFi mechanics and security Experience in a startup or in a role with a commission component What We Offer Base salary plus uncapped commission A security engineer mentor and support from senior BDs from day one Fully remote work with a global team across North America, Asia and Europe \\n This role must be performed outside the United States. We are unable to consider candidates who will work from within the U.S. Please mention the word **STEADY** and tag RMjAuMTA5Ljk1Ljk3 when applying to show you read the job post completely (#RMjAuMTA5Ljk1Ljk3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "jd_excerpt": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions...",
       "jd_language": "en",
       "skills": [
@@ -124,6 +156,22 @@
   ],
   "news": [
     {
+      "id": "6e68b244494fe3aa",
+      "section": "news",
+      "source": "AI Agents News",
+      "title": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaHBxZ1hmaHNaSzVSLTVZNFF0NElXZnNIdTBQS1VtY2RzdFJPeEVlQXY2QzBjNjZjb2N4cFg1QkF4ZWJtQmxsV0hzZkFEWTFJNzF0R1g0aWJERUVjYnhCSERoYm4tVnlzT1o1aGtocmRVUUJjS0dNU08wdU1kNFhvNnUxVGhvXzZyRnEyWDk3anROVjdFa084aWpZcXNWSU9tODR3OHN6SjQzeVRkc3ZHT3FDc1RKSHlRbjFYR2J3?oc=5",
+      "published_at": "2026-12-21T01:38:02+00:00",
+      "summary": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference Windows Forum",
+      "tags": [
+        "agents",
+        "ai_infra",
+        "llmops",
+        "news"
+      ],
+      "relevance_score": 9
+    },
+    {
       "id": "295e704d0fd1c6a6",
       "section": "news",
       "source": "AI Coding Tools News",
@@ -131,21 +179,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0RpVzd1bXpoY2NqZTA0ZVhQWFEyM2w2QWc2NEVqTExMRzVOV1Nzck90STB3eEJmU3p1NWo4RldFSHUzOW4ydXNhRzl3eW1zRnNQUmQtNERfbGpydzdzaEFWZ1FaSVBwZnNZYnl5aUd0SkE0UzFCelFmUEFkVXdJNkRFbktVblY0UlhiWWVQYTJjeUhhVVlxaGE1WQ?oc=5",
       "published_at": "2026-12-19T18:53:46+00:00",
       "summary": "Google open-sources SpannerCG to cut AI coding agent token use by up to 50% MLQ.ai",
-      "tags": [
-        "agents",
-        "ai_coding",
-        "news"
-      ],
-      "relevance_score": 8
-    },
-    {
-      "id": "13934bfd0f82d47e",
-      "section": "news",
-      "source": "AI Coding Tools News",
-      "title": "Perplexity for Engineering: AI coding agent explained - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVEyaDJXeDRFdl9Cc0NtV3RWSFo4ekR0UHc4Y0NXQXZLZzlTVGJjMWlYaGJIcXRqTzlrVEQyM0txcDhNc1RXYVRibndETlJVTVVpM1lYdVpPdmNPb3piRHdXQmEtM1VqZWpnM3F0Z2hkZHliWE9RcVBfZE51cEpfWXlUMjlPaVV1V0U4UVV3TDZyTUQyQnRGeFBxZl91YkE2YU0tWXRLOU5CU3k5Q1lGVlpXU3N4cF95d2xqVQ?oc=5",
-      "published_at": "2026-12-18T23:24:18+00:00",
-      "summary": "Perplexity for Engineering: AI coding agent explained KarloBag.eu",
       "tags": [
         "agents",
         "ai_coding",
@@ -174,23 +207,8 @@
       "source": "AI Coding Tools News",
       "title": "Replit Buys Cline, the Open-Source AI Coding Agent - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5",
-      "published_at": "2026-12-16T21:24:28+00:00",
+      "published_at": "2026-12-18T08:00:00+00:00",
       "summary": "Replit Buys Cline, the Open-Source AI Coding Agent The Defiant",
-      "tags": [
-        "agents",
-        "ai_coding",
-        "news"
-      ],
-      "relevance_score": 8
-    },
-    {
-      "id": "af31172568990587",
-      "section": "news",
-      "source": "AI Coding Tools News",
-      "title": "Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps - Siemens Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TOEdnWDJ0ZkQ2TkNCOGYwMFRpRTZMc0lXa2NrcGhiV1o2bnNLbTRJQ0VmaU1DVU9EX1N1M01HQk9MNFlGdFJxT2dGcFdmM0dxeU5zWFRLNVFpM3pHbTBQSXpMcUFxQQ?oc=5",
-      "published_at": "2026-12-15T05:00:15+00:00",
-      "summary": "Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps Siemens Newsroom",
       "tags": [
         "agents",
         "ai_coding",
@@ -259,6 +277,21 @@
       "relevance_score": 8
     },
     {
+      "id": "49ad8b4909418127",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "Apple Working on Own AI Agent to Rival OpenAI and Anthropic - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzRPX3FrZlMybjdvY2FJVWhVOHU5M2lTTGNPazZYUW0zVlA3ZkVRcWxERk9XM2FvXzgzVDVUaTYwTzVzOXg0TGQtN25fOE9aeTRtUXhqTGE2Q01zQ21iTUg1dmFTNGZQRV9hTDVBV3BjWW4tUzYxXzBVTzA1UzkyOEtySVhfbWZlbmRXSFd1bVZLZElzSThUMmlQVnAyOHJIWUs0YTBNVTBIM29HV2ZieUtzQ1d0SDVIVTA2VTRTYk4?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "summary": "Apple Working on Own AI Agent to Rival OpenAI and Anthropic Bloomberg.com",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    },
+    {
       "id": "58c05d76376cf3c8",
       "section": "news",
       "source": "AI Coding Tools News",
@@ -281,7 +314,7 @@
       "source": "GitHub AI Repositories",
       "title": "LibreChat-AI/LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "published_at": "2026-12-20T04:05:36+00:00",
+      "published_at": "2026-12-21T03:52:59+00:00",
       "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "tags": [
         "agentic-ai",
@@ -310,7 +343,7 @@
       ],
       "relevance_score": 17,
       "repo": "LibreChat-AI/LibreChat",
-      "stars": 48395,
+      "stars": 48419,
       "language": "TypeScript"
     },
     {
@@ -319,7 +352,7 @@
       "source": "GitHub LLM Repositories",
       "title": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "published_at": "2026-12-20T04:15:23+00:00",
+      "published_at": "2026-12-21T04:30:22+00:00",
       "summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "tags": [
         "agentic",
@@ -340,42 +373,53 @@
       ],
       "relevance_score": 15,
       "repo": "QwenLM/qwen-code",
-      "stars": 31491,
+      "stars": 31505,
       "language": "TypeScript"
     },
     {
-      "id": "898a80bfe91e0dc7",
+      "id": "8cbf343f90500bb8",
       "section": "github_repos",
       "source": "GitHub RAG Repositories",
-      "title": "amitshekhariitbhu/ai-engineering-course",
-      "url": "https://github.com/amitshekhariitbhu/ai-engineering-course",
-      "published_at": "2026-12-19T21:21:55+00:00",
-      "summary": "AI Engineering Course - A free and complete AI Engineering Course to learn AI Engineering step by step - from Machine Learning, Neural Networks, and Transformers to LLMs, Fine-Tuning, RAG, AI Agents, LLM Inference, Evaluation, AI Safety, and AI System Design.",
+      "title": "generalbots/generalbots",
+      "url": "https://github.com/generalbots/generalbots",
+      "published_at": "2026-12-21T01:30:44+00:00",
+      "summary": "Multi-agent AI platform for autonomous agents, agentic AI orchestration and LLM workflow automation. 80 self-hosted apps - Chat, CRM, Mail, Drive, Calendar, Advanced RAG. Open source, built in Rust.",
       "tags": [
-        "ai-course",
-        "ai-engineering",
-        "ai-engineering-course",
-        "ai-engineering-curriculum",
-        "ai_infra",
-        "evals",
-        "fine_tuning",
+        "agentic-ai",
+        "agents",
+        "ai-agents",
+        "ai-orchestration",
+        "ai-platform",
+        "autonomous-agents",
+        "bots",
+        "chatbot",
+        "crm",
+        "enterprise-ai",
+        "general-bots",
         "github",
-        "large-language-models",
-        "llmops",
-        "rag"
+        "graph-rag",
+        "llm",
+        "llm-orchestration",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "rag",
+        "rust",
+        "self-hosted",
+        "whatsapp"
       ],
       "relevance_score": 15,
-      "repo": "amitshekhariitbhu/ai-engineering-course",
-      "stars": 876,
-      "language": "Markdown"
+      "repo": "generalbots/generalbots",
+      "stars": 109,
+      "language": "Rust"
     },
     {
       "id": "8f2db0354e045f5e",
       "section": "github_repos",
-      "source": "GitHub RAG Repositories",
+      "source": "GitHub LLM Repositories",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "published_at": "2026-12-20T04:05:16+00:00",
+      "published_at": "2026-12-21T04:37:24+00:00",
       "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "tags": [
         "agent",
@@ -403,41 +447,7 @@
       ],
       "relevance_score": 14,
       "repo": "langgenius/dify",
-      "stars": 163361,
-      "language": "Python"
-    },
-    {
-      "id": "3f91ed1fc3e707dc",
-      "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "EverMind-AI/EverOS",
-      "url": "https://github.com/EverMind-AI/EverOS",
-      "published_at": "2026-12-20T03:39:15+00:00",
-      "summary": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
-      "tags": [
-        "agent-memory",
-        "agentic-ai",
-        "agents",
-        "ai",
-        "chats",
-        "clawdbot",
-        "clawdbot-skill",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "github",
-        "llm",
-        "long-term-memory",
-        "mcp",
-        "memory",
-        "memory-management",
-        "python3",
-        "rag",
-        "skills"
-      ],
-      "relevance_score": 14,
-      "repo": "EverMind-AI/EverOS",
-      "stars": 14116,
+      "stars": 163427,
       "language": "Python"
     },
     {
@@ -446,7 +456,7 @@
       "source": "GitHub AI Repositories",
       "title": "xorbitsai/inference",
       "url": "https://github.com/xorbitsai/inference",
-      "published_at": "2026-12-19T16:01:49+00:00",
+      "published_at": "2026-12-21T02:23:56+00:00",
       "summary": "Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.",
       "tags": [
         "ai",
@@ -478,144 +488,187 @@
       ],
       "relevance_score": 14,
       "repo": "xorbitsai/inference",
-      "stars": 9733,
+      "stars": 9734,
       "language": "Python"
     },
     {
-      "id": "3072b7fcdadcfd6e",
+      "id": "5867b44135a1fb02",
       "section": "github_repos",
       "source": "GitHub RAG Repositories",
-      "title": "amitshekhariitbhu/ai-engineering-interview-questions",
-      "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions",
-      "published_at": "2026-12-20T03:56:03+00:00",
-      "summary": "Your Cheat Sheet for AI Engineering Interview – Questions and Answers.",
+      "title": "Pinvou/pinvou-agent",
+      "url": "https://github.com/Pinvou/pinvou-agent",
+      "published_at": "2026-12-21T00:25:04+00:00",
+      "summary": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
       "tags": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "ai-engineering",
-        "fine-tuning",
-        "github",
-        "interview",
-        "interview-preparation",
-        "interview-questions",
-        "llm",
-        "llm-inference",
-        "mcp",
-        "quantization",
-        "questions-and-answers",
-        "rag"
-      ],
-      "relevance_score": 13,
-      "repo": "amitshekhariitbhu/ai-engineering-interview-questions",
-      "stars": 3956,
-      "language": "Markdown"
-    },
-    {
-      "id": "ccceb52b8fb459a8",
-      "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "langchain-ai/langchain",
-      "url": "https://github.com/langchain-ai/langchain",
-      "published_at": "2026-12-20T04:13:42+00:00",
-      "summary": "The agent engineering platform.",
-      "tags": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "deepagents",
-        "enterprise",
-        "framework",
-        "gemini",
-        "generative-ai",
-        "github",
-        "langchain",
-        "langgraph",
-        "llm",
-        "multiagent",
-        "open-source",
-        "openai",
-        "pydantic",
-        "python",
-        "rag",
-        "typescript"
-      ],
-      "relevance_score": 12,
-      "repo": "langchain-ai/langchain",
-      "stars": 150971,
-      "language": "Python"
-    },
-    {
-      "id": "4a123218444044de",
-      "section": "github_repos",
-      "source": "GitHub LLM Repositories",
-      "title": "mirabase/mirabase",
-      "url": "https://github.com/mirabase/mirabase",
-      "published_at": "2026-12-20T04:04:03+00:00",
-      "summary": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
-      "tags": [
-        "agent-memory",
+        "agent-client-protocol",
+        "agent-skills",
         "agentic-ai",
         "agents",
+        "ai",
+        "ai-agent",
         "ai-agents",
-        "ai-memory",
-        "claude-code",
-        "context-engineering",
-        "filesystem",
+        "ai-assistant",
+        "coding-agent",
+        "desktop-app",
         "github",
         "knowledge-base",
-        "langchain",
         "llm",
-        "long-term-memory",
+        "local-first",
+        "local-llm",
         "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "multi-agent",
-        "postgresql",
+        "mcp-client",
+        "ollama",
         "rag",
-        "self-hosted",
-        "token-optimization",
-        "versioning"
+        "rust",
+        "tauri",
+        "workflow-automation"
       ],
-      "relevance_score": 12,
-      "repo": "mirabase/mirabase",
-      "stars": 916,
+      "relevance_score": 14,
+      "repo": "Pinvou/pinvou-agent",
+      "stars": 2942,
+      "language": "Rust"
+    },
+    {
+      "id": "b81f0002c992515f",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+      "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+      "published_at": "2026-12-21T02:59:31+00:00",
+      "summary": "面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。免费开源 · Windows 桌面版 · 自带 API Key。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured planning, worldbuilding, and agent-driven workflows.",
+      "tags": [
+        "agent-workflow",
+        "agents",
+        "ai",
+        "ai-novel",
+        "ai-writing",
+        "chinese-novel",
+        "creative-writing",
+        "deepseek",
+        "desktop-app",
+        "electron",
+        "github",
+        "llm",
+        "local-first",
+        "long-form-fiction",
+        "narrative-engine",
+        "novel-writing",
+        "rag",
+        "story-generation",
+        "web-novel",
+        "webnovel",
+        "worldbuilding",
+        "writing-assistant"
+      ],
+      "relevance_score": 13,
+      "repo": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+      "stars": 3786,
       "language": "TypeScript"
     },
     {
-      "id": "3013fbaa13121b87",
+      "id": "0bf65ac6ce530457",
       "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "poco-ai/Agentero",
-      "url": "https://github.com/poco-ai/Agentero",
-      "published_at": "2026-12-19T08:46:16+00:00",
-      "summary": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "source": "GitHub LLM Repositories",
+      "title": "yonatangross/orchestkit",
+      "url": "https://github.com/yonatangross/orchestkit",
+      "published_at": "2026-12-19T12:39:57+00:00",
+      "summary": "OrchestKit: free and open source skills, agents and hooks for Claude Code, also packaged for Cursor, Codex and other coding agents. Install ork for stable (v10.x). Current counts: orchestkit.dev",
       "tags": [
-        "academic",
+        "agent-orchestration",
         "agents",
         "ai-agents",
-        "citations",
-        "desktop-app",
-        "dsh-plugin",
+        "ai-development",
+        "ai_coding",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-plugin",
+        "developer-tools",
+        "fastapi",
         "github",
-        "knowledge-base",
-        "literature-review",
+        "langgraph",
         "llm",
         "mcp",
-        "pdf",
         "rag",
-        "research",
-        "research-assistant",
-        "tauri",
-        "typescript",
-        "writing-assistant"
+        "react",
+        "security",
+        "testing",
+        "typescript"
+      ],
+      "relevance_score": 13,
+      "repo": "yonatangross/orchestkit",
+      "stars": 324,
+      "language": "Shell"
+    },
+    {
+      "id": "dfacba23c79102e6",
+      "section": "github_repos",
+      "source": "GitHub LLM Repositories",
+      "title": "AstrBotDevs/AstrBot",
+      "url": "https://github.com/AstrBotDevs/AstrBot",
+      "published_at": "2026-12-21T04:44:50+00:00",
+      "summary": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+      "tags": [
+        "agent",
+        "agents",
+        "ai",
+        "astrbot",
+        "chatbot",
+        "chatgpt",
+        "discord",
+        "docker",
+        "gemini",
+        "github",
+        "gpt",
+        "llama",
+        "llm",
+        "mcp",
+        "openai",
+        "python",
+        "qq",
+        "qqbot",
+        "telegram"
       ],
       "relevance_score": 12,
-      "repo": "poco-ai/Agentero",
-      "stars": 3310,
-      "language": "TypeScript"
+      "repo": "AstrBotDevs/AstrBot",
+      "stars": 48642,
+      "language": "Python"
+    },
+    {
+      "id": "9f965dad6280efed",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "rocketride-org/rocketride-server",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "published_at": "2026-12-21T04:21:32+00:00",
+      "summary": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+      "tags": [
+        "agent-framework",
+        "agent-harness",
+        "agent-orchestration",
+        "agentic-ai",
+        "ai-agents",
+        "ai-observability",
+        "cpp",
+        "document-processing",
+        "github",
+        "llm",
+        "llmops",
+        "mcp",
+        "mcp-server",
+        "meta-harness",
+        "model-context-protocol",
+        "open-source",
+        "rag",
+        "self-hosted",
+        "visual-programming",
+        "vscode-extension",
+        "workflow-engine"
+      ],
+      "relevance_score": 12,
+      "repo": "rocketride-org/rocketride-server",
+      "stars": 19830,
+      "language": "Python"
     }
   ],
   "knowledge_trends": [
@@ -628,22 +681,22 @@
         "tool use",
         "function calling"
       ],
-      "evidence_count": 24,
+      "evidence_count": 26,
       "evidence": [
+        {
+          "title": "Senior React Full-stack Developer",
+          "section": "jobs",
+          "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138"
+        },
+        {
+          "title": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaHBxZ1hmaHNaSzVSLTVZNFF0NElXZnNIdTBQS1VtY2RzdFJPeEVlQXY2QzBjNjZjb2N4cFg1QkF4ZWJtQmxsV0hzZkFEWTFJNzF0R1g0aWJERUVjYnhCSERoYm4tVnlzT1o1aGtocmRVUUJjS0dNU08wdU1kNFhvNnUxVGhvXzZyRnEyWDk3anROVjdFa084aWpZcXNWSU9tODR3OHN6SjQzeVRkc3ZHT3FDc1RKSHlRbjFYR2J3?oc=5"
+        },
         {
           "title": "Google open-sources SpannerCG to cut AI coding agent token use by up to 50% - MLQ.ai",
           "section": "news",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0RpVzd1bXpoY2NqZTA0ZVhQWFEyM2w2QWc2NEVqTExMRzVOV1Nzck90STB3eEJmU3p1NWo4RldFSHUzOW4ydXNhRzl3eW1zRnNQUmQtNERfbGpydzdzaEFWZ1FaSVBwZnNZYnl5aUd0SkE0UzFCelFmUEFkVXdJNkRFbktVblY0UlhiWWVQYTJjeUhhVVlxaGE1WQ?oc=5"
-        },
-        {
-          "title": "Perplexity for Engineering: AI coding agent explained - KarloBag.eu",
-          "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVEyaDJXeDRFdl9Cc0NtV3RWSFo4ekR0UHc4Y0NXQXZLZzlTVGJjMWlYaGJIcXRqTzlrVEQyM0txcDhNc1RXYVRibndETlJVTVVpM1lYdVpPdmNPb3piRHdXQmEtM1VqZWpnM3F0Z2hkZHliWE9RcVBfZE51cEpfWXlUMjlPaVV1V0U4UVV3TDZyTUQyQnRGeFBxZl91YkE2YU0tWXRLOU5CU3k5Q1lGVlpXU3N4cF95d2xqVQ?oc=5"
-        },
-        {
-          "title": "Cut AI coding agent token costs with code graphs on Spanner - Google Cloud",
-          "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5"
         }
       ],
       "status": "daily_evidence"
@@ -657,8 +710,13 @@
         "developer tool",
         "ide"
       ],
-      "evidence_count": 15,
+      "evidence_count": 19,
       "evidence": [
+        {
+          "title": "Senior React Full-stack Developer",
+          "section": "jobs",
+          "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138"
+        },
         {
           "title": "Tech Lead Full-Stack Rails Engineer",
           "section": "jobs",
@@ -668,11 +726,6 @@
           "title": "Web3 Business Development",
           "section": "jobs",
           "url": "https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707"
-        },
-        {
-          "title": "Google open-sources SpannerCG to cut AI coding agent token use by up to 50% - MLQ.ai",
-          "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0RpVzd1bXpoY2NqZTA0ZVhQWFEyM2w2QWc2NEVqTExMRzVOV1Nzck90STB3eEJmU3p1NWo4RldFSHUzOW4ydXNhRzl3eW1zRnNQUmQtNERfbGpydzdzaEFWZ1FaSVBwZnNZYnl5aUd0SkE0UzFCelFmUEFkVXdJNkRFbktVblY0UlhiWWVQYTJjeUhhVVlxaGE1WQ?oc=5"
         }
       ],
       "status": "daily_evidence"
@@ -686,7 +739,7 @@
         "vector",
         "embedding"
       ],
-      "evidence_count": 12,
+      "evidence_count": 11,
       "evidence": [
         {
           "title": "Tech Lead Full-Stack Rails Engineer",
@@ -713,7 +766,7 @@
         "mcp",
         "model context protocol"
       ],
-      "evidence_count": 7,
+      "evidence_count": 8,
       "evidence": [
         {
           "title": "LibreChat-AI/LibreChat",
@@ -726,9 +779,9 @@
           "url": "https://github.com/QwenLM/qwen-code"
         },
         {
-          "title": "langgenius/dify",
+          "title": "generalbots/generalbots",
           "section": "github_repos",
-          "url": "https://github.com/langgenius/dify"
+          "url": "https://github.com/generalbots/generalbots"
         }
       ],
       "status": "daily_evidence"
@@ -763,45 +816,41 @@
       "tag": "agents",
       "sections": [
         "github_repos",
+        "jobs",
         "news"
       ],
-      "insight": "智能体同时出现在GitHub 项目、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+      "insight": "智能体同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     },
     {
       "tag": "ai_coding",
       "sections": [
         "github_repos",
+        "jobs",
         "news"
       ],
-      "insight": "AI 编程同时出现在GitHub 项目、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+      "insight": "AI 编程同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     },
     {
       "tag": "ai_infra",
       "sections": [
         "github_repos",
-        "jobs"
+        "jobs",
+        "news"
       ],
-      "insight": "AI 基础设施同时出现在GitHub 项目、岗位中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
-    },
-    {
-      "tag": "evals",
-      "sections": [
-        "github_repos",
-        "jobs"
-      ],
-      "insight": "评测与可观测性同时出现在GitHub 项目、岗位中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+      "insight": "AI 基础设施同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     },
     {
       "tag": "llmops",
       "sections": [
         "github_repos",
-        "jobs"
+        "jobs",
+        "news"
       ],
-      "insight": "LLMOps同时出现在GitHub 项目、岗位中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+      "insight": "LLMOps同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     }
   ],
   "errors": [],
   "warnings": [
-    "岗位收集到 3 条，低于最低要求 5 条。"
+    "岗位收集到 4 条，低于最低要求 5 条。"
   ]
 }

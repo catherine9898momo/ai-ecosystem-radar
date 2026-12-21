@@ -1,16 +1,16 @@
-# AI 新闻动态 - 2026-12-20
+# AI 新闻动态 - 2026-12-21
 
 新闻覆盖：10/5（达标）
+
+### [Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaHBxZ1hmaHNaSzVSLTVZNFF0NElXZnNIdTBQS1VtY2RzdFJPeEVlQXY2QzBjNjZjb2N4cFg1QkF4ZWJtQmxsV0hzZkFEWTFJNzF0R1g0aWJERUVjYnhCSERoYm4tVnlzT1o1aGtocmRVUUJjS0dNU08wdU1kNFhvNnUxVGhvXzZyRnEyWDk3anROVjdFa084aWpZcXNWSU9tODR3OHN6SjQzeVRkc3ZHT3FDc1RKSHlRbjFYR2J3?oc=5)
+- 来源：AI Agents News
+- 发布时间：2026-12-21T01:38:02+00:00
+- 标签：智能体、LLMOps、AI 基础设施
+- 摘要：这条动态与智能体、LLMOps、AI 基础设施相关，可能反映相关产品、技术或监管方向的新变化。
 
 ### [Google open-sources SpannerCG to cut AI coding agent token use by up to 50% - MLQ.ai](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0RpVzd1bXpoY2NqZTA0ZVhQWFEyM2w2QWc2NEVqTExMRzVOV1Nzck90STB3eEJmU3p1NWo4RldFSHUzOW4ydXNhRzl3eW1zRnNQUmQtNERfbGpydzdzaEFWZ1FaSVBwZnNZYnl5aUd0SkE0UzFCelFmUEFkVXdJNkRFbktVblY0UlhiWWVQYTJjeUhhVVlxaGE1WQ?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-19T18:53:46+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Perplexity for Engineering: AI coding agent explained - KarloBag.eu](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVEyaDJXeDRFdl9Cc0NtV3RWSFo4ekR0UHc4Y0NXQXZLZzlTVGJjMWlYaGJIcXRqTzlrVEQyM0txcDhNc1RXYVRibndETlJVTVVpM1lYdVpPdmNPb3piRHdXQmEtM1VqZWpnM3F0Z2hkZHliWE9RcVBfZE51cEpfWXlUMjlPaVV1V0U4UVV3TDZyTUQyQnRGeFBxZl91YkE2YU0tWXRLOU5CU3k5Q1lGVlpXU3N4cF95d2xqVQ?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-18T23:24:18+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
@@ -22,13 +22,7 @@
 
 ### [Replit Buys Cline, the Open-Source AI Coding Agent - The Defiant](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5)
 - 来源：AI Coding Tools News
-- 发布时间：2026-12-16T21:24:28+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps - Siemens Newsroom](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TOEdnWDJ0ZkQ2TkNCOGYwMFRpRTZMc0lXa2NrcGhiV1o2bnNLbTRJQ0VmaU1DVU9EX1N1M01HQk9MNFlGdFJxT2dGcFdmM0dxeU5zWFRLNVFpM3pHbTBQSXpMcUFxQQ?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-15T05:00:15+00:00
+- 发布时间：2026-12-18T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
@@ -53,6 +47,12 @@
 ### [TestSprite Launches Independent Testing Agent to Address AI Code Verification Challenges - citybiz](https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGhSd01rUW14YnhQQkRaa1RuRzlPS29JZ3Fva3FreHI4VFNDTVAwQ0ZxUnU3Q2Nrb19DM2FxUFpYVlkzT2N3MUIwUnBaNlp5MEhFSnN1ZnJEd0V1b3Y3RExBOXlhS1ZWeDFzc3dYM0M2UFJhUjdTR3pNNjhHU2cwN0xRNnRzU3kta09xejBQaGcyQkN2UjhxVzRUelR6LUcyQVBWa1B6QkZETVlFQ2hQSHBZNExnSmdNUkRwcmFrWGIybF80QXc?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-11-24T08:00:00+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Apple Working on Own AI Agent to Rival OpenAI and Anthropic - Bloomberg.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzRPX3FrZlMybjdvY2FJVWhVOHU5M2lTTGNPazZYUW0zVlA3ZkVRcWxERk9XM2FvXzgzVDVUaTYwTzVzOXg0TGQtN25fOE9aeTRtUXhqTGE2Q01zQ21iTUg1dmFTNGZQRV9hTDVBV3BjWW4tUzYxXzBVTzA1UzkyOEtySVhfbWZlbmRXSFd1bVZLZElzSThUMmlQVnAyOHJIWUs0YTBNVTBIM29HV2ZieUtzQ1d0SDVIVTA2VTRTYk4?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-11-19T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 

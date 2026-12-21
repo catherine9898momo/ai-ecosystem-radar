@@ -1,6 +1,17 @@
-# AI 岗位趋势 - 2026-12-20
+# AI 岗位趋势 - 2026-12-21
 
-岗位覆盖：3/5（不足）
+岗位覆盖：4/5（不足）
+
+### [Senior React Full-stack Developer](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138)
+- 公司：Lemon.io
+- 地区：USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)
+- 来源：Remotive AI Jobs
+- 匹配范围：Global Remote
+- 标签：智能体、评测与可观测性、AI 编程、远程岗位
+- 技能点：Python、TypeScript、Agents、评测、可观测性
+- 关注点：该岗位信号与智能体、评测与可观测性、AI 编程、远程岗位 相关，显示 Lemon.io 在 USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) 对相关 AI 能力有招聘需求。
+- JD 原文摘录：Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and...
+- JD 中文解读：该岗位要求的核心技能包括 Python、TypeScript、Agents、评测、可观测性；岗位范围为 Global Remote；发布方为 Lemon.io。
 
 ### [Tech Lead Full-Stack Rails Engineer](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746)
 - 公司：Mitre Media
