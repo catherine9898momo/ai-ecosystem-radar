@@ -1,18 +1,18 @@
-# AI Ecosystem Radar - 2026-12-22
+# AI Ecosystem Radar - 2026-12-23
 
 ## 今日摘要
 
 - agents 在 20 条记录中出现，中文主题可理解为：智能体。
 - ai_coding 在 11 条记录中出现，中文主题可理解为：AI 编程。
-- llm 在 9 条记录中出现，中文主题可理解为：大模型。
 - rag 在 9 条记录中出现，中文主题可理解为：RAG。
-- mcp 在 8 条记录中出现，中文主题可理解为：MCP。
+- llm 在 8 条记录中出现，中文主题可理解为：大模型。
+- mcp 在 7 条记录中出现，中文主题可理解为：MCP。
 
 ## 分报告
 
-- [AI 岗位趋势](./2026-12-22-jobs-report.zh.md)
-- [AI 新闻动态](./2026-12-22-news-report.zh.md)
-- [GitHub 热门项目](./2026-12-22-github-report.zh.md)
+- [AI 岗位趋势](./2026-12-23-jobs-report.zh.md)
+- [AI 新闻动态](./2026-12-23-news-report.zh.md)
+- [GitHub 热门项目](./2026-12-23-github-report.zh.md)
 
 ## 知识框架与趋势
 
@@ -20,7 +20,7 @@
 - 状态：今日有直接证据
 - 证据数量：28
 - 说明：智能体工作流关注模型如何规划任务、调用工具并完成多步骤工作。
-- 证据：Senior React Full-stack Developer；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；Google open-sources SpannerCG to cut AI coding agent token use by up to 50% - MLQ.ai
+- 证据：Senior React Full-stack Developer；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；Cognition brings its AI coding agent Devin to iPhone and iPad - TechGig
 
 ### AI coding workflows
 - 状态：今日有直接证据
@@ -30,21 +30,21 @@
 
 ### Retrieval-Augmented Generation
 - 状态：今日有直接证据
-- 证据数量：12
+- 证据数量：14
 - 说明：RAG 关注如何把外部知识检索、向量库和引用证据接入大模型应用。
-- 证据：Tech Lead Full-Stack Rails Engineer；Full-Stack Developer；LibreChat-AI/LibreChat
+- 证据：Tech Lead Full-Stack Rails Engineer；Full-Stack Developer；juspay/neurolink
 
 ### LLM evaluation and observability
 - 状态：今日有直接证据
-- 证据数量：9
+- 证据数量：12
 - 说明：评测与可观测性关注如何测试、追踪和监控生产环境中的大模型行为。
 - 证据：Senior React Full-stack Developer；Full-Stack Developer；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack
 
 ### Model Context Protocol
 - 状态：今日有直接证据
-- 证据数量：8
+- 证据数量：7
 - 说明：MCP 关注 AI 应用如何用标准化方式连接工具、数据源和外部系统。
-- 证据：LibreChat-AI/LibreChat；langgenius/dify；Pinvou/pinvou-agent
+- 证据：juspay/neurolink；LibreChat-AI/LibreChat；langgenius/dify
 
 ## 交叉信号
 
