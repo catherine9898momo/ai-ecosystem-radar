@@ -1,4 +1,4 @@
-# AI 新闻动态 - 2026-12-24
+# AI 新闻动态 - 2026-12-25
 
 新闻覆盖：10/5（达标）
 
@@ -7,6 +7,24 @@
 - 发布时间：2026-11-17T08:00:00+00:00
 - 标签：智能体、评测与可观测性、AI 编程
 - 摘要：这条动态与智能体、评测与可观测性、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Stack Overflow survey shows AI agent workplace usage jumps to 59 per cent - TechGig](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNejdKdnBlTElZbEZNMVYya3FDY3dJSVBoYTgzUVBFcElkWU1yYmhSTkdETTl0ZW1USnRMamE1M2xPYldNNk1ta1h6czNIbV9JdjRYQzdfRUVXVTY4UjhqRi1RN05JWjlqdnF1cmJKa041V1M4eDNldVJiLVhrMHVsRWNHN3VXajJXYWprbkVwbGlXVVlNSWJPdEpXUEhaeTI3X1cwQmlDM3E4b1hmWnhHVjBqMWk3a29sb2N4NlBXN21ZbEdaSGk0Vkc5UVlZb2xBU283UFAxNnhHbjVJUFM5cURoWUZNTzJUTG1sN9IBtgFBVV95cUxOTHVJQVYwTTFySTlWc0pvelc5VmpCRmJXUWt5OWtMRHpSWVB4czBlcHZjdGM0RzhTRlY5aTVvZnpQSUdJZjJBODFCbHNiQnBCWXJHN0dwTWdOeGNYODlvOE9JNVVIYWhMYTI0bVJRLVc5RGYxM2VCYTg2RDFxVG54cy1qdVFJUWlkSmNSNzE5Qk9jejdRRzN0V1FvM0FCWGpIOWM3eVM2QkxnVVFTV05KVVd4dmo0Zw?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-25T02:51:09+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [AI Security Posture Management (AISPM): An Eight-Phase Guide to Auditing Agent Access - GitGuardian Blog](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ub2F3VXBXQllEUTA2ZlU4V2pHX0JyNlJmcGtnSzloVG1ac0F5Mm1MNzNrVGtxaGhlSHoxNlRQUUtnWklmZ1c0WF9lNUVBU1UwbTRfS3YzRjgxNkRuT1BUU2h3M3VPMTU1SHhWeQ?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-24T16:04:22+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Google's AI Coding Tool Antigravity Launches Native Chinese, Opens Cloud Multi-Agent Teams to Free Users - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBsblo4X19vZW00RDA0S3UtNnhoUlJqeUx3WlhINHZiNXM1bVBmNTNhdWpSUWRIcHU4djZDZE1CeFVrZW15NHp2Tlo0RFF5dzFsalNsbDBGY3pJOV9NbXFoY2FSblJ1bmFoSVNmdUJGeUZGQlBoQXc?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-24T13:05:00+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
 ### [2026 Best Coding Agent: Top AI Tool That Lets Users Forget All About Coding - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jb01mNWRwQ1ZsckpBTk10Rm1kY2poT3RzNDhkUDNsbnNNSEZRMFYwNTZ4bDA1bmtEUWRyeHpscndqN2c0N2kybGlSbGxHOVFDaTlj?oc=5)
 - 来源：AI Coding Tools News
@@ -32,32 +50,14 @@
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
-### [Google open-sources SpannerCG to cut AI coding agent token use by up to 50% - MLQ.ai](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0RpVzd1bXpoY2NqZTA0ZVhQWFEyM2w2QWc2NEVqTExMRzVOV1Nzck90STB3eEJmU3p1NWo4RldFSHUzOW4ydXNhRzl3eW1zRnNQUmQtNERfbGpydzdzaEFWZ1FaSVBwZnNZYnl5aUd0SkE0UzFCelFmUEFkVXdJNkRFbktVblY0UlhiWWVQYTJjeUhhVVlxaGE1WQ?oc=5)
+### [Your AI agent installed a package, but who checked what came with it? - Help Net Security](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnBUenBUTVJ6NjBMcWg4MWhtLVpRcDBsbkdqM04tOXBvMGo1VXZEaTJUTU92VEdVMzZ1eDhpRl9JaTFRZ2NyMXlSQjhkUUdsR3N0N0V6VEZOSDlxUTUwNkdYOFBkR3lEWC1iOFZDYWd4cFRkWVVLZG04TXpCcXRfRTF3?oc=5)
 - 来源：AI Coding Tools News
-- 发布时间：2026-12-19T18:53:46+00:00
+- 发布时间：2026-12-22T06:30:51+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
-### [Cut AI coding agent token costs with code graphs on Spanner - Google Cloud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5)
+### [AI Coding Agent Security for Developers: Limit the Reach - GitGuardian Blog](https://news.google.com/rss/articles/CBMib0FVX3lxTE04bEZRZjE5RWpXWW1pSy04ZjVkcEhCTUxHZlZJM1FTYWZoR1BnZllKNXRodnY1bXd5MFdPR2VUVmJZZllUWXdjTnBmYnlzRVFBazhsZk1yR1hkUnBVMzNjMzBFOW9WQWZoTGRYRjBIWQ?oc=5)
 - 来源：AI Coding Tools News
-- 发布时间：2026-12-18T21:36:05+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Replit Buys Cline, the Open-Source AI Coding Agent - The Defiant](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-16T16:39:25+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Profound Launches AI Coding Agent Experience to Help Companies Win More Product Recommendations - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxPYlRZN01yS2RvUmE4cm9iaDRMTlRkOW4yTm9pMXZMYWstZDNrOXlOVkY5OWxfYnl3eU85NWpiTmtvUEJQWkFQd1l0ak9lSU1DUTZFdkVCRkk2Qk9ub0gzQWhia0tNZGNCTEhJeUlHd1B0ZmMzU1o3TVFhcDJ1MXZBQmh0NkF0RjFKNHc5MFFuTzJocU5uQTdtQUpZYVRtUQ?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-10T08:00:00+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-09T06:30:47+00:00
+- 发布时间：2026-12-21T16:03:59+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
