@@ -1,26 +1,26 @@
-# AI Ecosystem Radar - 2026-12-27
+# AI Ecosystem Radar - 2026-12-28
 
 ## 今日摘要
 
-- agents 在 20 条记录中出现，中文主题可理解为：智能体。
-- ai_coding 在 12 条记录中出现，中文主题可理解为：AI 编程。
+- agents 在 16 条记录中出现，中文主题可理解为：智能体。
+- ai_coding 在 11 条记录中出现，中文主题可理解为：AI 编程。
 - llm 在 10 条记录中出现，中文主题可理解为：大模型。
-- rag 在 9 条记录中出现，中文主题可理解为：RAG。
 - mcp 在 8 条记录中出现，中文主题可理解为：MCP。
+- rag 在 8 条记录中出现，中文主题可理解为：RAG。
 
 ## 分报告
 
-- [AI 岗位趋势](./2026-12-27-jobs-report.zh.md)
-- [AI 新闻动态](./2026-12-27-news-report.zh.md)
-- [GitHub 热门项目](./2026-12-27-github-report.zh.md)
+- [AI 岗位趋势](./2026-12-28-jobs-report.zh.md)
+- [AI 新闻动态](./2026-12-28-news-report.zh.md)
+- [GitHub 热门项目](./2026-12-28-github-report.zh.md)
 
 ## 知识框架与趋势
 
 ### Agentic workflows
 - 状态：今日有直接证据
-- 证据数量：23
+- 证据数量：25
 - 说明：智能体工作流关注模型如何规划任务、调用工具并完成多步骤工作。
-- 证据：Senior React Full-stack Developer；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；Study: LLM Agent Handoffs Reverse 29% of Decisions - Emergent
+- 证据：Senior React Full-stack Developer；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；Google's AI Coding Tool Antigravity Launches Native Chinese, Opens Cloud Multi-Agent Teams to Free Users - BigGo Finance
 
 ### AI coding workflows
 - 状态：今日有直接证据
@@ -32,19 +32,19 @@
 - 状态：今日有直接证据
 - 证据数量：14
 - 说明：RAG 关注如何把外部知识检索、向量库和引用证据接入大模型应用。
-- 证据：Tech Lead Full-Stack Rails Engineer；Full-Stack Developer；calmrocks/ai-engineer-notebooks
-
-### LLM evaluation and observability
-- 状态：今日有直接证据
-- 证据数量：10
-- 说明：评测与可观测性关注如何测试、追踪和监控生产环境中的大模型行为。
-- 证据：Senior React Full-stack Developer；Full-Stack Developer；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack
+- 证据：Tech Lead Full-Stack Rails Engineer；Full-Stack Developer；LibreChat-AI/LibreChat
 
 ### Model Context Protocol
 - 状态：今日有直接证据
 - 证据数量：8
 - 说明：MCP 关注 AI 应用如何用标准化方式连接工具、数据源和外部系统。
-- 证据：calmrocks/ai-engineer-notebooks；juspay/neurolink；LibreChat-AI/LibreChat
+- 证据：LibreChat-AI/LibreChat；langgenius/dify；mastra-ai/mastra
+
+### Multimodal AI
+- 状态：今日有直接证据
+- 证据数量：5
+- 说明：多模态 AI 关注文本、图像、音频和视频等多种输入输出的统一处理。
+- 证据：LibreChat-AI/LibreChat；xorbitsai/inference
 
 ## 交叉信号
 
