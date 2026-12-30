@@ -1,6 +1,12 @@
-# AI 新闻动态 - 2026-12-29
+# AI 新闻动态 - 2026-12-30
 
 新闻覆盖：10/5（达标）
+
+### [AI coding agent benchmark shows single instruction rivals structured skills - TechGig](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW1Wd3ZfMTNtU3IyQzJ2R1ZLb3Y2NTlLMmxxVDhvOENJQWVrRTBBdnVzeFVPUXhfOHNwRDY5bFBzUGtCSVBFZ1RVMFJaUFlaN3Jaa0UxaXYzYVdJSm5BQ2lCcjNnWm9yN0FleWUwTzJRMldJaFU2dlJCOXMtWVlGQlFiaWU4c3k2X0ZiWjFyUkQ0VVZzMEVzbHVxZ3doOGR5VnRneXVvRWU2elY5ZExoQ2RTMNIBuAFBVV95cUxNOEtDUzhZQkJmQTBUUUx0VXpJUldmX0phdjlxRFpKTjZtdkpOVzk5a1hscEZmY19wMF9RWDVybnc4bi1yZXhsUFdKVEtOWlZHbGx1ellmSUVXNFA2N3ljSXdRZmhfa0xBbTY4cGhXYmNRQ3lJdVpjQXN3VXBuRzBMRFJ0dl9ubkFOd2ZSTndLeHJQdlVuaWthWk1OaG9sVHdvYXRUNXM1Y2FmempLS29NWmpVOU9oQnpI?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-30T03:02:21+00:00
+- 标签：智能体、评测与可观测性、AI 编程
+- 摘要：这条动态与智能体、评测与可观测性、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
 ### [Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcEhiZGhmOFNfR3JDdHctUzBxZEJINXJLZmdSWWNWbmFTOVNDM1hDbEhZMGtSRjN4RnZXcGFQWmFXUkl2RFBnU1d3Rm1FN0VTYThnbVRlQnUwanRhMUhR?oc=5)
 - 来源：AI Coding Tools News
@@ -8,15 +14,27 @@
 - 标签：智能体、评测与可观测性、AI 编程
 - 摘要：这条动态与智能体、评测与可观测性、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
-### [Agent-Pocket v0.3.21 Adds Mobile AI IDE Control - remio](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWpibnVqb3BScW45WThVRGlJUzdQRWVpcFhJWkw3Nkt2U0dSVklwUEwwRDZtWmhibDdUZS1pVGNZcFpMMkdOU2FBbGpfMkhGc011VVV0d2pFU2dFS3NqRmxVSElqY3pTQjYza012WjRzUXB0eG12T3dlSnZod3ZiWEF5MA?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-28T16:36:18+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+### [llm-d 1.0 hardens open-source AI inference for day 2 production operations - IBM Research](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUI0R3lZTGpCVDllNUEta3AxWVNpbUFHbDh2NElRZm5uOVp3cTVVZHNGUE5kd0NYYXRXM0lkWFFkRlRJYTB1NWlnazFpREpKOTNaaGFxdEdlZi1mZkp2dzVEOU1VLU5HT0tjVG83dS1fX2JzTTRRSlFEQzRKaVFVZGl6VkxfOVk?oc=5)
+- 来源：AI Model Releases
+- 发布时间：2026-10-20T07:00:00+00:00
+- 标签：LLMOps、AI 基础设施、模型发布
+- 摘要：这条动态与LLMOps、AI 基础设施、模型发布相关，可能反映相关产品、技术或监管方向的新变化。
 
-### [Study finds static types do not alter AI coding agent pass rates - TechGig](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcEZyZ3BHTjNjTndzX0JPSWZna2lSZ2tDOHhDOUtvQS0tMFJWTkxRa21rLXlhLWRGRkhGODh0dW1yVUh5OWlYdmlkTWFPYkJnRUdiMzN5MDZTUnItSUZlZ0dyTnpxbk40bi1WdHNwQUF3aDE1QTNhMVBUR3JPLXE2VjY3Z0hVTGhHUXFEbWh5ZnB0VmE1ckJKMjRIWEsyYndNQXRRMUQ3VnRTWldSOFBERUZPck5Ldmk3UzlrTVc3MzhlZHhieV9CVHFMUkRjZjNhaDBaQ0hwVGhVM3QtdUJnNdIBqgFBVV95cUxNakwzbW8wSDNCeWo3cy1jSURTem90dTdiWXR1S1BaMXFKUmIzY19FQmpZUTRMQW9KX2Fva2ZISm5mRXhlLXVRV1JiclNSRnVZeDdjSGZ1UjJUNDN1ZjZ4NDhoM2FKREI0YmcyZDB2MTMtYTJEWng4ekN2UWIyeDZwOWZycmxqbDlnWUFyQjdfQXFWM05tT2ZhSlZDX2h0aGVfU0ZUZ3hwdGphQQ?oc=5)
+### [Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXpCdFJVQk9lTzZ1WFk5cENzSWRNa3hkYVRfMy1vZXMxekkzQXRja2xKX0E5dzRFQXVRUDgwWDFOSWEwRWJnQU55UjVQUms0b2NuOGl1NlpUT2FqUVFPMm9WWkRqZkhWX3lyQnIxck5vZDU0RE5zdXBUalY0THd1dm5qLS1VSG1FVzh4dWNFYWQ5SFlXM2fSAZsBQVVfeXFMUDRqYXFzVEpSNHM5N24zTDBlYmd6bDRlM0FmUnB2dldBNGRIMlo2cHd3Zm5kZXVaS1k4NVFZb1hUOXhuRnh4cFlabUFmQ0NDdmE2U0F0ZHBfdnJSajBWcXowZnE1a1RhMmsydzZ2YmoyMUpyYTdlRVRBSnBxX3haUkRWOVEzOFY5aDhmVUhYNzZJdDJjdWtaRXpJNUk?oc=5)
+- 来源：AI Model Releases
+- 发布时间：2026-08-05T07:00:00+00:00
+- 标签：智能体、AI 编程、模型发布
+- 摘要：这条动态与智能体、AI 编程、模型发布相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Allwinner ThunderWorkbench: embedded hardware debugging workbench & MCP bridge for AI agents - Adafruit](https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1ZXTGMwdWZabXdJc0p1aGx5SFI3elRXd09fM1NvQUMxZERFbUFJb0V3TWdnVUVUcE41Zm1WZFRqWnliaEpNejJNRUpyNWRjLUUxVi1zSnZKaTNTR0V3cDVodEt2dDNwQ2VCR2VXZE53VzFSZVgtQ28yYmdHcWVGb1VPS3RjZjZ1ZmVTOHZFUF8tSHdPMkxxWV92eHJJVERST1pHOFBQeGo5NFVSSVNxcHBrUGhLNkhIdGtVcjVuR3FfNG1oV2c?oc=5)
+- 来源：AI Agents News
+- 发布时间：2026-12-29T21:42:39+00:00
+- 标签：智能体、MCP
+- 摘要：这条动态与智能体、MCP相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead - The New Stack](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kd01ERjM0N0lVTEZkdXpJRF9WUGh3X1F1a2NFcUdQbzliZzFydjUzRXJlVGs1bDlwcGFzcGJhYXpoRHVlYW1YbUdIc0lnVHdrOElXRXVYeWViQQ?oc=5)
 - 来源：AI Coding Tools News
-- 发布时间：2026-12-28T11:26:37+00:00
+- 发布时间：2026-12-25T20:11:22+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
@@ -41,23 +59,5 @@
 ### [Cut AI coding agent token costs with code graphs on Spanner - Google Cloud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-19T08:00:00+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Replit Buys Cline, the Open-Source AI Coding Agent - The Defiant](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-16T08:00:00+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Profound Launches AI Coding Agent Experience to Help Companies Win More Product Recommendations - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxPYlRZN01yS2RvUmE4cm9iaDRMTlRkOW4yTm9pMXZMYWstZDNrOXlOVkY5OWxfYnl3eU85NWpiTmtvUEJQWkFQd1l0ak9lSU1DUTZFdkVCRkk2Qk9ub0gzQWhia0tNZGNCTEhJeUlHd1B0ZmMzU1o3TVFhcDJ1MXZBQmh0NkF0RjFKNHc5MFFuTzJocU5uQTdtQUpZYVRtUQ?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-10T08:00:00+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-09T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。

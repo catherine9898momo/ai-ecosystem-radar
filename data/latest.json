@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-29T06:31:09.966747+00:00",
+  "generated_at": "2026-12-30T05:36:51.876642+00:00",
   "coverage": {
     "jobs": {
-      "count": 2,
+      "count": 3,
       "minimum": 5,
       "status": "insufficient"
     },
@@ -25,11 +25,11 @@
     }
   },
   "summary": [
-    "agents 在 18 条记录中出现，中文主题可理解为：智能体。",
-    "ai_coding 在 10 条记录中出现，中文主题可理解为：AI 编程。",
+    "agents 在 16 条记录中出现，中文主题可理解为：智能体。",
     "llm 在 10 条记录中出现，中文主题可理解为：大模型。",
-    "rag 在 10 条记录中出现，中文主题可理解为：RAG。",
-    "mcp 在 7 条记录中出现，中文主题可理解为：MCP。"
+    "ai 在 9 条记录中出现，中文主题可理解为：ai。",
+    "ai_coding 在 9 条记录中出现，中文主题可理解为：AI 编程。",
+    "mcp 在 9 条记录中出现，中文主题可理解为：MCP。"
   ],
   "jobs": [
     {
@@ -94,9 +94,51 @@
       "location_scope": "global_remote",
       "location_scope_label": "Global Remote",
       "jd_excerpt_zh": "该岗位要求的核心技能包括 TypeScript、JavaScript、评测、可观测性、Docker；岗位范围为 Global Remote；发布方为 Fluence International, Inc.。"
+    },
+    {
+      "id": "8a69331a25578c7d",
+      "section": "jobs",
+      "source": "RemoteOK AI Jobs",
+      "title": "Web3 Business Development",
+      "url": "https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707",
+      "published_at": "2026-11-09T08:00:05+00:00",
+      "summary": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem. Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed i",
+      "tags": [
+        "jobs",
+        "llmops",
+        "remote"
+      ],
+      "relevance_score": 8,
+      "company": "CertiK",
+      "location": "",
+      "jd": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem. Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed international team spanning North America, Asia, and Europe. The company is backed by leading investors including Coatue, Goldman Sachs, Insight Partners, and Sequoia Capital, and has been recognized by organizations such as the World Economic Forum and CB Insights for its contributions to blockchain security innovation. About This Role Weâre looking for a passionate and proactive Business Development professional to help expand CertiKâs presence in the Web3 ecosystem. Youâll connect with founders and decision makers, identify new business opportunities, build lasting relationships, and drive deals from initial conversations to closing. We value people who take initiative, stay curious, and are eager to learn and grow alongside our global team. \\n Responsibilities Research and open new Web3 projects across DeFi, infrastructure, L1/L2 ecosystems and exchanges. Reach decision makers such as founders, CTOs and heads of security. Drive deals from first contact to signed contract. Build partnerships and referral channels with projects, VCs, launchpads and ecosystems Stay on top of market trends and developments, identify new business opportunities, and translate market insights into actionable feedback. Requirements Has experience in business development, sales, partnerships or consulting Web3 native, or a fast learner who can show how you got up to speed on something new Self-motivated, hard-working and responsive Fluent in English Based in Europe, the UAE or North America Nice to Have An existing network among Web3 founders, VCs, launchpads or exchanges Technical curiosity about smart contracts, DeFi mechanics and security Experience in a startup or in a role with a commission component What We Offer Base salary plus uncapped commission A security engineer mentor and support from senior BDs from day one Fully remote work with a global team across North America, Asia and Europe \\n This role must be performed outside the United States. We are unable to consider candidates who will work from within the U.S. Please mention the word **STEADY** and tag RNDAuODQuMjIxLjM3 when applying to show you read the job post completely (#RNDAuODQuMjIxLjM3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "jd_excerpt": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions...",
+      "jd_language": "en",
+      "skills": [
+        "可观测性"
+      ],
+      "location_scope": "global_remote",
+      "location_scope_label": "Global Remote",
+      "jd_excerpt_zh": "该岗位要求的核心技能包括 可观测性；岗位范围为 Global Remote；发布方为 CertiK。"
     }
   ],
   "news": [
+    {
+      "id": "17ad864a20119c73",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "AI coding agent benchmark shows single instruction rivals structured skills - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW1Wd3ZfMTNtU3IyQzJ2R1ZLb3Y2NTlLMmxxVDhvOENJQWVrRTBBdnVzeFVPUXhfOHNwRDY5bFBzUGtCSVBFZ1RVMFJaUFlaN3Jaa0UxaXYzYVdJSm5BQ2lCcjNnWm9yN0FleWUwTzJRMldJaFU2dlJCOXMtWVlGQlFiaWU4c3k2X0ZiWjFyUkQ0VVZzMEVzbHVxZ3doOGR5VnRneXVvRWU2elY5ZExoQ2RTMNIBuAFBVV95cUxNOEtDUzhZQkJmQTBUUUx0VXpJUldmX0phdjlxRFpKTjZtdkpOVzk5a1hscEZmY19wMF9RWDVybnc4bi1yZXhsUFdKVEtOWlZHbGx1ellmSUVXNFA2N3ljSXdRZmhfa0xBbTY4cGhXYmNRQ3lJdVpjQXN3VXBuRzBMRFJ0dl9ubkFOd2ZSTndLeHJQdlVuaWthWk1OaG9sVHdvYXRUNXM1Y2FmempLS29NWmpVOU9oQnpI?oc=5",
+      "published_at": "2026-12-30T03:02:21+00:00",
+      "summary": "AI coding agent benchmark shows single instruction rivals structured skills TechGig",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "evals",
+        "news"
+      ],
+      "relevance_score": 10
+    },
     {
       "id": "5132cac069cb1197",
       "section": "news",
@@ -114,28 +156,60 @@
       "relevance_score": 10
     },
     {
-      "id": "a0a56c538f4edd2f",
+      "id": "dc5a7b9a0911cf06",
       "section": "news",
-      "source": "AI Coding Tools News",
-      "title": "Agent-Pocket v0.3.21 Adds Mobile AI IDE Control - remio",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWpibnVqb3BScW45WThVRGlJUzdQRWVpcFhJWkw3Nkt2U0dSVklwUEwwRDZtWmhibDdUZS1pVGNZcFpMMkdOU2FBbGpfMkhGc011VVV0d2pFU2dFS3NqRmxVSElqY3pTQjYza012WjRzUXB0eG12T3dlSnZod3ZiWEF5MA?oc=5",
-      "published_at": "2026-12-28T16:36:18+00:00",
-      "summary": "Agent-Pocket v0.3.21 Adds Mobile AI IDE Control remio",
+      "source": "AI Model Releases",
+      "title": "llm-d 1.0 hardens open-source AI inference for day 2 production operations - IBM Research",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUI0R3lZTGpCVDllNUEta3AxWVNpbUFHbDh2NElRZm5uOVp3cTVVZHNGUE5kd0NYYXRXM0lkWFFkRlRJYTB1NWlnazFpREpKOTNaaGFxdEdlZi1mZkp2dzVEOU1VLU5HT0tjVG83dS1fX2JzTTRRSlFEQzRKaVFVZGl6VkxfOVk?oc=5",
+      "published_at": "2026-10-20T07:00:00+00:00",
+      "summary": "llm-d 1.0 hardens open-source AI inference for day 2 production operations IBM Research",
+      "tags": [
+        "ai_infra",
+        "llmops",
+        "models",
+        "news"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "id": "bc692ba6e1436c1c",
+      "section": "news",
+      "source": "AI Model Releases",
+      "title": "Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXpCdFJVQk9lTzZ1WFk5cENzSWRNa3hkYVRfMy1vZXMxekkzQXRja2xKX0E5dzRFQXVRUDgwWDFOSWEwRWJnQU55UjVQUms0b2NuOGl1NlpUT2FqUVFPMm9WWkRqZkhWX3lyQnIxck5vZDU0RE5zdXBUalY0THd1dm5qLS1VSG1FVzh4dWNFYWQ5SFlXM2fSAZsBQVVfeXFMUDRqYXFzVEpSNHM5N24zTDBlYmd6bDRlM0FmUnB2dldBNGRIMlo2cHd3Zm5kZXVaS1k4NVFZb1hUOXhuRnh4cFlabUFmQ0NDdmE2U0F0ZHBfdnJSajBWcXowZnE1a1RhMmsydzZ2YmoyMUpyYTdlRVRBSnBxX3haUkRWOVEzOFY5aDhmVUhYNzZJdDJjdWtaRXpJNUk?oc=5",
+      "published_at": "2026-08-05T07:00:00+00:00",
+      "summary": "Meta debuts first AI coding agent to take on Anthropic and OpenAI CNBC",
       "tags": [
         "agents",
         "ai_coding",
+        "models",
+        "news"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "id": "293130571f047f53",
+      "section": "news",
+      "source": "AI Agents News",
+      "title": "Allwinner ThunderWorkbench: embedded hardware debugging workbench & MCP bridge for AI agents - Adafruit",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1ZXTGMwdWZabXdJc0p1aGx5SFI3elRXd09fM1NvQUMxZERFbUFJb0V3TWdnVUVUcE41Zm1WZFRqWnliaEpNejJNRUpyNWRjLUUxVi1zSnZKaTNTR0V3cDVodEt2dDNwQ2VCR2VXZE53VzFSZVgtQ28yYmdHcWVGb1VPS3RjZjZ1ZmVTOHZFUF8tSHdPMkxxWV92eHJJVERST1pHOFBQeGo5NFVSSVNxcHBrUGhLNkhIdGtVcjVuR3FfNG1oV2c?oc=5",
+      "published_at": "2026-12-29T21:42:39+00:00",
+      "summary": "Allwinner ThunderWorkbench: embedded hardware debugging workbench & MCP bridge for AI agents Adafruit",
+      "tags": [
+        "agents",
+        "mcp",
         "news"
       ],
       "relevance_score": 8
     },
     {
-      "id": "247a0530d16d1e24",
+      "id": "218d506a73a3d0c1",
       "section": "news",
       "source": "AI Coding Tools News",
-      "title": "Study finds static types do not alter AI coding agent pass rates - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcEZyZ3BHTjNjTndzX0JPSWZna2lSZ2tDOHhDOUtvQS0tMFJWTkxRa21rLXlhLWRGRkhGODh0dW1yVUh5OWlYdmlkTWFPYkJnRUdiMzN5MDZTUnItSUZlZ0dyTnpxbk40bi1WdHNwQUF3aDE1QTNhMVBUR3JPLXE2VjY3Z0hVTGhHUXFEbWh5ZnB0VmE1ckJKMjRIWEsyYndNQXRRMUQ3VnRTWldSOFBERUZPck5Ldmk3UzlrTVc3MzhlZHhieV9CVHFMUkRjZjNhaDBaQ0hwVGhVM3QtdUJnNdIBqgFBVV95cUxNakwzbW8wSDNCeWo3cy1jSURTem90dTdiWXR1S1BaMXFKUmIzY19FQmpZUTRMQW9KX2Fva2ZISm5mRXhlLXVRV1JiclNSRnVZeDdjSGZ1UjJUNDN1ZjZ4NDhoM2FKREI0YmcyZDB2MTMtYTJEWng4ekN2UWIyeDZwOWZycmxqbDlnWUFyQjdfQXFWM05tT2ZhSlZDX2h0aGVfU0ZUZ3hwdGphQQ?oc=5",
-      "published_at": "2026-12-28T11:26:37+00:00",
-      "summary": "Study finds static types do not alter AI coding agent pass rates TechGig",
+      "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead - The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kd01ERjM0N0lVTEZkdXpJRF9WUGh3X1F1a2NFcUdQbzliZzFydjUzRXJlVGs1bDlwcGFzcGJhYXpoRHVlYW1YbUdIc0lnVHdrOElXRXVYeWViQQ?oc=5",
+      "published_at": "2026-12-25T20:11:22+00:00",
+      "summary": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead The New Stack",
       "tags": [
         "agents",
         "ai_coding",
@@ -202,51 +276,6 @@
         "news"
       ],
       "relevance_score": 8
-    },
-    {
-      "id": "302ea44a5b919a63",
-      "section": "news",
-      "source": "AI Coding Tools News",
-      "title": "Replit Buys Cline, the Open-Source AI Coding Agent - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5",
-      "published_at": "2026-12-16T08:00:00+00:00",
-      "summary": "Replit Buys Cline, the Open-Source AI Coding Agent The Defiant",
-      "tags": [
-        "agents",
-        "ai_coding",
-        "news"
-      ],
-      "relevance_score": 8
-    },
-    {
-      "id": "ab6da69692cec379",
-      "section": "news",
-      "source": "AI Coding Tools News",
-      "title": "Profound Launches AI Coding Agent Experience to Help Companies Win More Product Recommendations - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYlRZN01yS2RvUmE4cm9iaDRMTlRkOW4yTm9pMXZMYWstZDNrOXlOVkY5OWxfYnl3eU85NWpiTmtvUEJQWkFQd1l0ak9lSU1DUTZFdkVCRkk2Qk9ub0gzQWhia0tNZGNCTEhJeUlHd1B0ZmMzU1o3TVFhcDJ1MXZBQmh0NkF0RjFKNHc5MFFuTzJocU5uQTdtQUpZYVRtUQ?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "summary": "Profound Launches AI Coding Agent Experience to Help Companies Win More Product Recommendations Yahoo Finance",
-      "tags": [
-        "agents",
-        "ai_coding",
-        "news"
-      ],
-      "relevance_score": 8
-    },
-    {
-      "id": "39d93981a7c6ddfe",
-      "section": "news",
-      "source": "AI Coding Tools News",
-      "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "summary": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development Help Net Security",
-      "tags": [
-        "agents",
-        "ai_coding",
-        "news"
-      ],
-      "relevance_score": 8
     }
   ],
   "github_repos": [
@@ -256,7 +285,7 @@
       "source": "GitHub AI Repositories",
       "title": "LibreChat-AI/LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "published_at": "2026-12-29T05:46:42+00:00",
+      "published_at": "2026-12-30T05:33:04+00:00",
       "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "tags": [
         "agentic-ai",
@@ -285,16 +314,82 @@
       ],
       "relevance_score": 17,
       "repo": "LibreChat-AI/LibreChat",
-      "stars": 48715,
+      "stars": 48750,
       "language": "TypeScript"
+    },
+    {
+      "id": "9cfce744e470272b",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "agents-flex/agents-flex",
+      "url": "https://github.com/agents-flex/agents-flex",
+      "published_at": "2026-12-29T06:57:08+00:00",
+      "summary": "Agents-flex is A lightweight Java AI agent development framework (positioned as a counterpart to Spring AI). It supports features such as RAG, MCP, Skills, Text2SQL , LLM Wiki, Sub-agents, Web Search, TTS (synchronous and streaming), and STT.",
+      "tags": [
+        "agent",
+        "agents",
+        "ai",
+        "chatbot",
+        "chatgpt",
+        "github",
+        "gpt",
+        "langchain4j",
+        "llama3",
+        "llm",
+        "mcp",
+        "ollama",
+        "rag",
+        "spring-ai"
+      ],
+      "relevance_score": 17,
+      "repo": "agents-flex/agents-flex",
+      "stars": 1072,
+      "language": "Java"
+    },
+    {
+      "id": "d783ebd33395316f",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "published_at": "2026-12-30T05:16:53+00:00",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "tags": [
+        "agent",
+        "ai",
+        "ai_coding",
+        "anthropic",
+        "claude-code",
+        "compression",
+        "context-engineering",
+        "context-window",
+        "cursor",
+        "fastapi",
+        "github",
+        "langchain",
+        "llm",
+        "mcp",
+        "openai",
+        "prompt-engineering",
+        "proxy",
+        "python",
+        "rag",
+        "token-optimization",
+        "tokens",
+        "typescript"
+      ],
+      "relevance_score": 16,
+      "repo": "headroomlabs-ai/headroom",
+      "stars": 82773,
+      "language": "Python"
     },
     {
       "id": "8f2db0354e045f5e",
       "section": "github_repos",
-      "source": "GitHub LLM Repositories",
+      "source": "GitHub RAG Repositories",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "published_at": "2026-12-29T06:26:50+00:00",
+      "published_at": "2026-12-30T05:19:55+00:00",
       "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "tags": [
         "agent",
@@ -321,7 +416,7 @@
       ],
       "relevance_score": 14,
       "repo": "langgenius/dify",
-      "stars": 163898,
+      "stars": 163964,
       "language": "Python"
     },
     {
@@ -330,7 +425,7 @@
       "source": "GitHub AI Repositories",
       "title": "xorbitsai/inference",
       "url": "https://github.com/xorbitsai/inference",
-      "published_at": "2026-12-29T04:02:24+00:00",
+      "published_at": "2026-12-29T12:52:14+00:00",
       "summary": "Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.",
       "tags": [
         "ai",
@@ -362,45 +457,45 @@
       ],
       "relevance_score": 14,
       "repo": "xorbitsai/inference",
-      "stars": 9756,
+      "stars": 9757,
       "language": "Python"
     },
     {
-      "id": "5867b44135a1fb02",
+      "id": "735296d96b847c08",
       "section": "github_repos",
-      "source": "GitHub LLM Repositories",
-      "title": "Pinvou/pinvou-agent",
-      "url": "https://github.com/Pinvou/pinvou-agent",
-      "published_at": "2026-12-25T15:47:24+00:00",
-      "summary": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
+      "source": "GitHub RAG Repositories",
+      "title": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "published_at": "2026-12-30T05:36:33+00:00",
+      "summary": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "tags": [
-        "agent-client-protocol",
-        "agent-skills",
-        "agentic-ai",
+        "agent",
+        "agentic",
         "agents",
         "ai",
-        "ai-agent",
-        "ai-agents",
-        "ai-assistant",
-        "coding-agent",
-        "desktop-app",
+        "chatbot",
+        "dsh-plugin",
+        "embeddings",
+        "evaluation",
+        "generative-ai",
         "github",
+        "golang",
         "knowledge-base",
         "llm",
-        "local-first",
-        "local-llm",
-        "mcp",
-        "mcp-client",
+        "multi-tenant",
         "ollama",
+        "openai",
+        "question-answering",
         "rag",
-        "rust",
-        "tauri",
-        "workflow-automation"
+        "reranking",
+        "semantic-search",
+        "vector-search",
+        "wiki"
       ],
-      "relevance_score": 14,
-      "repo": "Pinvou/pinvou-agent",
-      "stars": 2945,
-      "language": "Rust"
+      "relevance_score": 13,
+      "repo": "Tencent/WeKnora",
+      "stars": 40268,
+      "language": "Go"
     },
     {
       "id": "d0c63a284c759ae5",
@@ -408,7 +503,7 @@
       "source": "GitHub RAG Repositories",
       "title": "WenyuChiou/awesome-agentic-ai-zh",
       "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
-      "published_at": "2026-12-29T06:17:51+00:00",
+      "published_at": "2026-12-30T05:22:19+00:00",
       "summary": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
       "tags": [
         "agentic-ai",
@@ -435,45 +530,8 @@
       ],
       "relevance_score": 13,
       "repo": "WenyuChiou/awesome-agentic-ai-zh",
-      "stars": 9370,
+      "stars": 9426,
       "language": "Python"
-    },
-    {
-      "id": "b81f0002c992515f",
-      "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
-      "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
-      "published_at": "2026-12-29T06:10:37+00:00",
-      "summary": "面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。免费开源 · Windows 桌面版 · 自带 API Key。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured planning, worldbuilding, and agent-driven workflows.",
-      "tags": [
-        "agent-workflow",
-        "agents",
-        "ai",
-        "ai-novel",
-        "ai-writing",
-        "chinese-novel",
-        "creative-writing",
-        "deepseek",
-        "desktop-app",
-        "electron",
-        "github",
-        "llm",
-        "local-first",
-        "long-form-fiction",
-        "narrative-engine",
-        "novel-writing",
-        "rag",
-        "story-generation",
-        "web-novel",
-        "webnovel",
-        "worldbuilding",
-        "writing-assistant"
-      ],
-      "relevance_score": 13,
-      "repo": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
-      "stars": 3938,
-      "language": "TypeScript"
     },
     {
       "id": "bb12a20c111b5903",
@@ -481,7 +539,7 @@
       "source": "GitHub RAG Repositories",
       "title": "r-uby-dev/llm",
       "url": "https://github.com/r-uby-dev/llm",
-      "published_at": "2026-12-09T07:33:25+00:00",
+      "published_at": "2026-12-29T22:12:59+00:00",
       "summary": "An agentic runtime for system programmers - in Ruby.",
       "tags": [
         "a2a",
@@ -510,111 +568,74 @@
       "language": "Ruby"
     },
     {
-      "id": "3013fbaa13121b87",
+      "id": "a963a3bd305dcd99",
       "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "poco-ai/Agentero",
-      "url": "https://github.com/poco-ai/Agentero",
-      "published_at": "2026-12-29T06:08:32+00:00",
-      "summary": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "source": "GitHub LLM Repositories",
+      "title": "zhayujie/CowAgent",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "published_at": "2026-12-30T05:34:31+00:00",
+      "summary": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "tags": [
-        "academic",
         "agents",
+        "ai",
+        "ai-agent",
         "ai-agents",
-        "citations",
-        "desktop-app",
-        "dsh-plugin",
+        "chatgpt-on-wechat",
+        "claude",
+        "claude-code",
+        "codex",
+        "cowagent",
+        "deepseek",
         "github",
-        "knowledge-base",
-        "literature-review",
+        "harness",
         "llm",
         "mcp",
-        "pdf",
-        "rag",
-        "research",
-        "research-assistant",
-        "tauri",
-        "typescript",
-        "writing-assistant"
-      ],
-      "relevance_score": 12,
-      "repo": "poco-ai/Agentero",
-      "stars": 3473,
-      "language": "TypeScript"
-    },
-    {
-      "id": "6949355b8cb70eec",
-      "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "SylphxAI/anymd",
-      "url": "https://github.com/SylphxAI/anymd",
-      "published_at": "2026-12-29T05:13:09+00:00",
-      "summary": "Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcripts). A fast Rust MCP server and CLI that runs on your machine. No API key.",
-      "tags": [
-        "ai-agents",
-        "cli",
-        "document-conversion",
-        "docx",
-        "docx-to-markdown",
-        "epub",
-        "github",
-        "html-to-markdown",
-        "llm",
-        "markdown",
-        "markitdown-alternative",
-        "mcp",
-        "model-context-protocol",
-        "multimodal",
-        "ocr",
-        "pdf",
-        "pdf-to-markdown",
-        "pptx",
-        "rag",
-        "rust",
-        "transcription",
-        "xlsx"
-      ],
-      "relevance_score": 12,
-      "repo": "SylphxAI/anymd",
-      "stars": 1148,
-      "language": "Rust"
-    },
-    {
-      "id": "68ecadb4750ff525",
-      "section": "github_repos",
-      "source": "GitHub RAG Repositories",
-      "title": "framerslab/agentos",
-      "url": "https://github.com/framerslab/agentos",
-      "published_at": "2026-12-28T00:50:05+00:00",
-      "summary": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
-      "tags": [
-        "agent-framework",
-        "agent-memory",
-        "agentic-ai",
-        "agents",
-        "ai-agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "cognitive-memory",
-        "emergent-behavior",
-        "github",
-        "guardrails",
-        "hexaco",
-        "llm",
-        "llm-orchestration",
-        "long-term-memory",
         "multi-agent",
-        "rag",
-        "runtime-tool-generation",
-        "tool-use",
-        "typescript",
-        "vector-search",
-        "voice-ai"
+        "openai",
+        "openclaw",
+        "personal-agent",
+        "skills"
       ],
       "relevance_score": 12,
-      "repo": "framerslab/agentos",
-      "stars": 701,
-      "language": "TypeScript"
+      "repo": "zhayujie/CowAgent",
+      "stars": 48594,
+      "language": "Python"
+    },
+    {
+      "id": "416d786b8aa3a199",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "vitali87/code-graph-rag",
+      "url": "https://github.com/vitali87/code-graph-rag",
+      "published_at": "2026-12-30T05:23:28+00:00",
+      "summary": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
+      "tags": [
+        "ai",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-understanding",
+        "codebase-search",
+        "developer-tools",
+        "github",
+        "graph-database",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "memgraph",
+        "monorepo",
+        "multi-language",
+        "python",
+        "rag",
+        "retrieval-augmented-generation",
+        "semantic-search",
+        "tree-sitter"
+      ],
+      "relevance_score": 12,
+      "repo": "vitali87/code-graph-rag",
+      "stars": 5492,
+      "language": "Python"
     }
   ],
   "knowledge_trends": [
@@ -627,41 +648,12 @@
         "tool use",
         "function calling"
       ],
-      "evidence_count": 25,
+      "evidence_count": 22,
       "evidence": [
         {
-          "title": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack",
+          "title": "AI coding agent benchmark shows single instruction rivals structured skills - TechGig",
           "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcEhiZGhmOFNfR3JDdHctUzBxZEJINXJLZmdSWWNWbmFTOVNDM1hDbEhZMGtSRjN4RnZXcGFQWmFXUkl2RFBnU1d3Rm1FN0VTYThnbVRlQnUwanRhMUhR?oc=5"
-        },
-        {
-          "title": "Agent-Pocket v0.3.21 Adds Mobile AI IDE Control - remio",
-          "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWpibnVqb3BScW45WThVRGlJUzdQRWVpcFhJWkw3Nkt2U0dSVklwUEwwRDZtWmhibDdUZS1pVGNZcFpMMkdOU2FBbGpfMkhGc011VVV0d2pFU2dFS3NqRmxVSElqY3pTQjYza012WjRzUXB0eG12T3dlSnZod3ZiWEF5MA?oc=5"
-        },
-        {
-          "title": "Study finds static types do not alter AI coding agent pass rates - TechGig",
-          "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcEZyZ3BHTjNjTndzX0JPSWZna2lSZ2tDOHhDOUtvQS0tMFJWTkxRa21rLXlhLWRGRkhGODh0dW1yVUh5OWlYdmlkTWFPYkJnRUdiMzN5MDZTUnItSUZlZ0dyTnpxbk40bi1WdHNwQUF3aDE1QTNhMVBUR3JPLXE2VjY3Z0hVTGhHUXFEbWh5ZnB0VmE1ckJKMjRIWEsyYndNQXRRMUQ3VnRTWldSOFBERUZPck5Ldmk3UzlrTVc3MzhlZHhieV9CVHFMUkRjZjNhaDBaQ0hwVGhVM3QtdUJnNdIBqgFBVV95cUxNakwzbW8wSDNCeWo3cy1jSURTem90dTdiWXR1S1BaMXFKUmIzY19FQmpZUTRMQW9KX2Fva2ZISm5mRXhlLXVRV1JiclNSRnVZeDdjSGZ1UjJUNDN1ZjZ4NDhoM2FKREI0YmcyZDB2MTMtYTJEWng4ekN2UWIyeDZwOWZycmxqbDlnWUFyQjdfQXFWM05tT2ZhSlZDX2h0aGVfU0ZUZ3hwdGphQQ?oc=5"
-        }
-      ],
-      "status": "daily_evidence"
-    },
-    {
-      "name": "AI coding workflows",
-      "summary": "AI-assisted software development workflows across IDEs, CLIs, and review tools.",
-      "keywords": [
-        "coding",
-        "code assistant",
-        "developer tool",
-        "ide"
-      ],
-      "evidence_count": 17,
-      "evidence": [
-        {
-          "title": "Tech Lead Full-Stack Rails Engineer",
-          "section": "jobs",
-          "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW1Wd3ZfMTNtU3IyQzJ2R1ZLb3Y2NTlLMmxxVDhvOENJQWVrRTBBdnVzeFVPUXhfOHNwRDY5bFBzUGtCSVBFZ1RVMFJaUFlaN3Jaa0UxaXYzYVdJSm5BQ2lCcjNnWm9yN0FleWUwTzJRMldJaFU2dlJCOXMtWVlGQlFiaWU4c3k2X0ZiWjFyUkQ0VVZzMEVzbHVxZ3doOGR5VnRneXVvRWU2elY5ZExoQ2RTMNIBuAFBVV95cUxNOEtDUzhZQkJmQTBUUUx0VXpJUldmX0phdjlxRFpKTjZtdkpOVzk5a1hscEZmY19wMF9RWDVybnc4bi1yZXhsUFdKVEtOWlZHbGx1ellmSUVXNFA2N3ljSXdRZmhfa0xBbTY4cGhXYmNRQ3lJdVpjQXN3VXBuRzBMRFJ0dl9ubkFOd2ZSTndLeHJQdlVuaWthWk1OaG9sVHdvYXRUNXM1Y2FmempLS29NWmpVOU9oQnpI?oc=5"
         },
         {
           "title": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack",
@@ -669,9 +661,9 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcEhiZGhmOFNfR3JDdHctUzBxZEJINXJLZmdSWWNWbmFTOVNDM1hDbEhZMGtSRjN4RnZXcGFQWmFXUkl2RFBnU1d3Rm1FN0VTYThnbVRlQnUwanRhMUhR?oc=5"
         },
         {
-          "title": "Agent-Pocket v0.3.21 Adds Mobile AI IDE Control - remio",
+          "title": "Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC",
           "section": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWpibnVqb3BScW45WThVRGlJUzdQRWVpcFhJWkw3Nkt2U0dSVklwUEwwRDZtWmhibDdUZS1pVGNZcFpMMkdOU2FBbGpfMkhGc011VVV0d2pFU2dFS3NqRmxVSElqY3pTQjYza012WjRzUXB0eG12T3dlSnZod3ZiWEF5MA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXpCdFJVQk9lTzZ1WFk5cENzSWRNa3hkYVRfMy1vZXMxekkzQXRja2xKX0E5dzRFQXVRUDgwWDFOSWEwRWJnQU55UjVQUms0b2NuOGl1NlpUT2FqUVFPMm9WWkRqZkhWX3lyQnIxck5vZDU0RE5zdXBUalY0THd1dm5qLS1VSG1FVzh4dWNFYWQ5SFlXM2fSAZsBQVVfeXFMUDRqYXFzVEpSNHM5N24zTDBlYmd6bDRlM0FmUnB2dldBNGRIMlo2cHd3Zm5kZXVaS1k4NVFZb1hUOXhuRnh4cFlabUFmQ0NDdmE2U0F0ZHBfdnJSajBWcXowZnE1a1RhMmsydzZ2YmoyMUpyYTdlRVRBSnBxX3haUkRWOVEzOFY5aDhmVUhYNzZJdDJjdWtaRXpJNUk?oc=5"
         }
       ],
       "status": "daily_evidence"
@@ -685,7 +677,7 @@
         "vector",
         "embedding"
       ],
-      "evidence_count": 14,
+      "evidence_count": 15,
       "evidence": [
         {
           "title": "Tech Lead Full-Stack Rails Engineer",
@@ -706,30 +698,30 @@
       "status": "daily_evidence"
     },
     {
-      "name": "Multimodal AI",
-      "summary": "Models and applications that combine text, image, audio, and video inputs.",
+      "name": "AI coding workflows",
+      "summary": "AI-assisted software development workflows across IDEs, CLIs, and review tools.",
       "keywords": [
-        "multimodal",
-        "vision",
-        "audio",
-        "video"
+        "coding",
+        "code assistant",
+        "developer tool",
+        "ide"
       ],
-      "evidence_count": 8,
+      "evidence_count": 12,
       "evidence": [
         {
-          "title": "LibreChat-AI/LibreChat",
-          "section": "github_repos",
-          "url": "https://github.com/LibreChat-AI/LibreChat"
+          "title": "Tech Lead Full-Stack Rails Engineer",
+          "section": "jobs",
+          "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
         },
         {
-          "title": "xorbitsai/inference",
-          "section": "github_repos",
-          "url": "https://github.com/xorbitsai/inference"
+          "title": "Web3 Business Development",
+          "section": "jobs",
+          "url": "https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707"
         },
         {
-          "title": "SylphxAI/anymd",
-          "section": "github_repos",
-          "url": "https://github.com/SylphxAI/anymd"
+          "title": "AI coding agent benchmark shows single instruction rivals structured skills - TechGig",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW1Wd3ZfMTNtU3IyQzJ2R1ZLb3Y2NTlLMmxxVDhvOENJQWVrRTBBdnVzeFVPUXhfOHNwRDY5bFBzUGtCSVBFZ1RVMFJaUFlaN3Jaa0UxaXYzYVdJSm5BQ2lCcjNnWm9yN0FleWUwTzJRMldJaFU2dlJCOXMtWVlGQlFiaWU4c3k2X0ZiWjFyUkQ0VVZzMEVzbHVxZ3doOGR5VnRneXVvRWU2elY5ZExoQ2RTMNIBuAFBVV95cUxNOEtDUzhZQkJmQTBUUUx0VXpJUldmX0phdjlxRFpKTjZtdkpOVzk5a1hscEZmY19wMF9RWDVybnc4bi1yZXhsUFdKVEtOWlZHbGx1ellmSUVXNFA2N3ljSXdRZmhfa0xBbTY4cGhXYmNRQ3lJdVpjQXN3VXBuRzBMRFJ0dl9ubkFOd2ZSTndLeHJQdlVuaWthWk1OaG9sVHdvYXRUNXM1Y2FmempLS29NWmpVOU9oQnpI?oc=5"
         }
       ],
       "status": "daily_evidence"
@@ -741,28 +733,75 @@
         "mcp",
         "model context protocol"
       ],
-      "evidence_count": 7,
+      "evidence_count": 9,
       "evidence": [
+        {
+          "title": "Allwinner ThunderWorkbench: embedded hardware debugging workbench & MCP bridge for AI agents - Adafruit",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1ZXTGMwdWZabXdJc0p1aGx5SFI3elRXd09fM1NvQUMxZERFbUFJb0V3TWdnVUVUcE41Zm1WZFRqWnliaEpNejJNRUpyNWRjLUUxVi1zSnZKaTNTR0V3cDVodEt2dDNwQ2VCR2VXZE53VzFSZVgtQ28yYmdHcWVGb1VPS3RjZjZ1ZmVTOHZFUF8tSHdPMkxxWV92eHJJVERST1pHOFBQeGo5NFVSSVNxcHBrUGhLNkhIdGtVcjVuR3FfNG1oV2c?oc=5"
+        },
         {
           "title": "LibreChat-AI/LibreChat",
           "section": "github_repos",
           "url": "https://github.com/LibreChat-AI/LibreChat"
         },
         {
-          "title": "langgenius/dify",
+          "title": "agents-flex/agents-flex",
           "section": "github_repos",
-          "url": "https://github.com/langgenius/dify"
+          "url": "https://github.com/agents-flex/agents-flex"
+        }
+      ],
+      "status": "daily_evidence"
+    },
+    {
+      "name": "LLM evaluation and observability",
+      "summary": "Testing, scoring, tracing, and monitoring production LLM behavior.",
+      "keywords": [
+        "evaluation",
+        "eval",
+        "observability",
+        "benchmark"
+      ],
+      "evidence_count": 8,
+      "evidence": [
+        {
+          "title": "Full-Stack Developer",
+          "section": "jobs",
+          "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
         },
         {
-          "title": "Pinvou/pinvou-agent",
-          "section": "github_repos",
-          "url": "https://github.com/Pinvou/pinvou-agent"
+          "title": "AI coding agent benchmark shows single instruction rivals structured skills - TechGig",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW1Wd3ZfMTNtU3IyQzJ2R1ZLb3Y2NTlLMmxxVDhvOENJQWVrRTBBdnVzeFVPUXhfOHNwRDY5bFBzUGtCSVBFZ1RVMFJaUFlaN3Jaa0UxaXYzYVdJSm5BQ2lCcjNnWm9yN0FleWUwTzJRMldJaFU2dlJCOXMtWVlGQlFiaWU4c3k2X0ZiWjFyUkQ0VVZzMEVzbHVxZ3doOGR5VnRneXVvRWU2elY5ZExoQ2RTMNIBuAFBVV95cUxNOEtDUzhZQkJmQTBUUUx0VXpJUldmX0phdjlxRFpKTjZtdkpOVzk5a1hscEZmY19wMF9RWDVybnc4bi1yZXhsUFdKVEtOWlZHbGx1ellmSUVXNFA2N3ljSXdRZmhfa0xBbTY4cGhXYmNRQ3lJdVpjQXN3VXBuRzBMRFJ0dl9ubkFOd2ZSTndLeHJQdlVuaWthWk1OaG9sVHdvYXRUNXM1Y2FmempLS29NWmpVOU9oQnpI?oc=5"
+        },
+        {
+          "title": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcEhiZGhmOFNfR3JDdHctUzBxZEJINXJLZmdSWWNWbmFTOVNDM1hDbEhZMGtSRjN4RnZXcGFQWmFXUkl2RFBnU1d3Rm1FN0VTYThnbVRlQnUwanRhMUhR?oc=5"
         }
       ],
       "status": "daily_evidence"
     }
   ],
   "cross_signals": [
+    {
+      "tag": "ai_infra",
+      "sections": [
+        "github_repos",
+        "jobs",
+        "news"
+      ],
+      "insight": "AI 基础设施同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+    },
+    {
+      "tag": "llmops",
+      "sections": [
+        "github_repos",
+        "jobs",
+        "news"
+      ],
+      "insight": "LLMOps同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+    },
     {
       "tag": "agents",
       "sections": [
@@ -772,12 +811,12 @@
       "insight": "智能体同时出现在GitHub 项目、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     },
     {
-      "tag": "ai_infra",
+      "tag": "ai_coding",
       "sections": [
         "github_repos",
-        "jobs"
+        "news"
       ],
-      "insight": "AI 基础设施同时出现在GitHub 项目、岗位中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+      "insight": "AI 编程同时出现在GitHub 项目、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     },
     {
       "tag": "evals",
@@ -786,31 +825,10 @@
         "news"
       ],
       "insight": "评测与可观测性同时出现在岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
-    },
-    {
-      "tag": "llmops",
-      "sections": [
-        "github_repos",
-        "jobs"
-      ],
-      "insight": "LLMOps同时出现在GitHub 项目、岗位中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
     }
   ],
-  "errors": [
-    {
-      "section": "jobs",
-      "source": "RemoteOK AI Jobs",
-      "url": "https://remoteok.com/api?tags=ai",
-      "error": "The read operation timed out"
-    },
-    {
-      "section": "news",
-      "source": "AI Model Releases",
-      "url": "https://news.google.com/rss/search?q=AI%20model%20release%20OR%20LLM%20launch&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "warnings": [
-    "岗位收集到 2 条，低于最低要求 5 条。"
+    "岗位收集到 3 条，低于最低要求 5 条。"
   ]
 }

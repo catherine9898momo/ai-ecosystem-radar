@@ -1,6 +1,6 @@
-# AI 岗位趋势 - 2026-12-29
+# AI 岗位趋势 - 2026-12-30
 
-岗位覆盖：2/5（不足）
+岗位覆盖：3/5（不足）
 
 ### [Tech Lead Full-Stack Rails Engineer](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746)
 - 公司：Mitre Media
@@ -23,3 +23,14 @@
 - 关注点：该岗位信号与评测与可观测性、LLMOps、远程岗位 相关，显示 Fluence International, Inc. 在 Worldwide 对相关 AI 能力有招聘需求。
 - JD 原文摘录：We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do...
 - JD 中文解读：该岗位要求的核心技能包括 TypeScript、JavaScript、评测、可观测性、Docker；岗位范围为 Global Remote；发布方为 Fluence International, Inc.。
+
+### [Web3 Business Development](https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707)
+- 公司：CertiK
+- 地区：未知
+- 来源：RemoteOK AI Jobs
+- 匹配范围：Global Remote
+- 标签：LLMOps、远程岗位
+- 技能点：可观测性
+- 关注点：该岗位信号与LLMOps、远程岗位 相关，显示 CertiK 在 未标明地区 对相关 AI 能力有招聘需求。
+- JD 原文摘录：About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions...
+- JD 中文解读：该岗位要求的核心技能包括 可观测性；岗位范围为 Global Remote；发布方为 CertiK。
