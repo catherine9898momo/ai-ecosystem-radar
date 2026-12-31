@@ -1,18 +1,18 @@
-# AI Ecosystem Radar - 2026-12-30
+# AI Ecosystem Radar - 2026-12-31
 
 ## 今日摘要
 
-- agents 在 16 条记录中出现，中文主题可理解为：智能体。
-- llm 在 10 条记录中出现，中文主题可理解为：大模型。
-- ai 在 9 条记录中出现，中文主题可理解为：ai。
-- ai_coding 在 9 条记录中出现，中文主题可理解为：AI 编程。
-- mcp 在 9 条记录中出现，中文主题可理解为：MCP。
+- agents 在 17 条记录中出现，中文主题可理解为：智能体。
+- ai_coding 在 13 条记录中出现，中文主题可理解为：AI 编程。
+- llm 在 9 条记录中出现，中文主题可理解为：大模型。
+- rag 在 8 条记录中出现，中文主题可理解为：RAG。
+- ai 在 6 条记录中出现，中文主题可理解为：ai。
 
 ## 分报告
 
-- [AI 岗位趋势](./2026-12-30-jobs-report.zh.md)
-- [AI 新闻动态](./2026-12-30-news-report.zh.md)
-- [GitHub 热门项目](./2026-12-30-github-report.zh.md)
+- [AI 岗位趋势](./2026-12-31-jobs-report.zh.md)
+- [AI 新闻动态](./2026-12-31-news-report.zh.md)
+- [GitHub 热门项目](./2026-12-31-github-report.zh.md)
 
 ## 知识框架与趋势
 
@@ -20,7 +20,13 @@
 - 状态：今日有直接证据
 - 证据数量：22
 - 说明：智能体工作流关注模型如何规划任务、调用工具并完成多步骤工作。
-- 证据：AI coding agent benchmark shows single instruction rivals structured skills - TechGig；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC
+- 证据：Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC；How to Build an AI Coding Agent (Step-by-Step) - Emergent
+
+### AI coding workflows
+- 状态：今日有直接证据
+- 证据数量：18
+- 说明：AI 编程工作流关注 IDE、CLI、代码审查和自动化开发中的模型协作方式。
+- 证据：Tech Lead Full-Stack Rails Engineer；Web3 Business Development；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack
 
 ### Retrieval-Augmented Generation
 - 状态：今日有直接证据
@@ -28,23 +34,17 @@
 - 说明：RAG 关注如何把外部知识检索、向量库和引用证据接入大模型应用。
 - 证据：Tech Lead Full-Stack Rails Engineer；Full-Stack Developer；LibreChat-AI/LibreChat
 
-### AI coding workflows
+### Multimodal AI
 - 状态：今日有直接证据
-- 证据数量：12
-- 说明：AI 编程工作流关注 IDE、CLI、代码审查和自动化开发中的模型协作方式。
-- 证据：Tech Lead Full-Stack Rails Engineer；Web3 Business Development；AI coding agent benchmark shows single instruction rivals structured skills - TechGig
+- 证据数量：8
+- 说明：多模态 AI 关注文本、图像、音频和视频等多种输入输出的统一处理。
+- 证据：LibreChat-AI/LibreChat；LnYo-Cly/ai4j；xorbitsai/inference
 
 ### Model Context Protocol
 - 状态：今日有直接证据
-- 证据数量：9
+- 证据数量：6
 - 说明：MCP 关注 AI 应用如何用标准化方式连接工具、数据源和外部系统。
-- 证据：Allwinner ThunderWorkbench: embedded hardware debugging workbench & MCP bridge for AI agents - Adafruit；LibreChat-AI/LibreChat；agents-flex/agents-flex
-
-### LLM evaluation and observability
-- 状态：今日有直接证据
-- 证据数量：8
-- 说明：评测与可观测性关注如何测试、追踪和监控生产环境中的大模型行为。
-- 证据：Full-Stack Developer；AI coding agent benchmark shows single instruction rivals structured skills - TechGig；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack
+- 证据：LibreChat-AI/LibreChat；LnYo-Cly/ai4j；headroomlabs-ai/headroom
 
 ## 交叉信号
 
