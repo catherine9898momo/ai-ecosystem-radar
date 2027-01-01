@@ -1,0 +1,783 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2027-01-01T05:57:32.525255+00:00",
+  "coverage": {
+    "jobs": {
+      "count": 2,
+      "minimum": 5,
+      "status": "insufficient"
+    },
+    "news": {
+      "count": 10,
+      "minimum": 5,
+      "status": "ok"
+    },
+    "github_repos": {
+      "count": 10,
+      "minimum": 5,
+      "status": "ok"
+    },
+    "knowledge_trends": {
+      "count": 5,
+      "minimum": 5,
+      "status": "ok"
+    }
+  },
+  "summary": [
+    "agents 在 16 条记录中出现，中文主题可理解为：智能体。",
+    "ai_coding 在 10 条记录中出现，中文主题可理解为：AI 编程。",
+    "rag 在 9 条记录中出现，中文主题可理解为：RAG。",
+    "llm 在 8 条记录中出现，中文主题可理解为：大模型。",
+    "mcp 在 7 条记录中出现，中文主题可理解为：MCP。"
+  ],
+  "jobs": [
+    {
+      "id": "cfe014324f8ea01c",
+      "section": "jobs",
+      "source": "Remotive AI Jobs",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "published_at": "2026-12-14T20:34:41+00:00",
+      "summary": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time. Our users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of d",
+      "tags": [
+        "ai_infra",
+        "jobs",
+        "llmops",
+        "remote",
+        "slm"
+      ],
+      "relevance_score": 13,
+      "company": "Mitre Media",
+      "location": "USA, Canada, USA timezones",
+      "jd": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time. Our users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of different categories. With 40 million brokerage accounts in the U.S., we take pride in building tools that make a real impact, fostering a culture of trust, innovation, and dynamism. If you’re passionate about financial technology and AI, we’d love to connect! About the Role As a Full-Stack Rails Tech Lead, you’ll architect and implement LLM-powered web applications within our microservices-based Rails 8 platform. Reporting directly to our CTO, you’ll collaborate with a small, high-impact team to deliver user experiences across Dividend.com, MutualFunds.com and other brands within our portfolio. This role combines expert Ruby on Rails skills with AI integration expertise, requiring you to leverage LLMs in your development workflow, state management and user interactions. You’ll work in a remote-first hybrid environment, which encourages in person collaboration, using ShapeUp to manage projects that trade-off on-time delivery for de-scoped outcomes. As a technical leader, you'll have a seat at the table shaping system architecture, implementing core features all while embracing an entrepreneurial mindset and a “get things done” mentality. Responsibilities Architect and maintain Rails applications (Rails 8) Integrate LLMs into our microservices architecture for state management and real-time user experiences. Enhance front-end experiences with Hotwire, StimulusJS, or React, ensuring seamless AI-driven interactions. Optimize LLM inference for low latency and cost, using caching and asynchronous processing. Required Technical Skills Back-End Ruby (5+ years, expert-level) Ruby on Rails (Rails 6-8 preferred) PostgreSQL (or MySQL) Elasticsearch Redis Docker Front-End StimulusJS or JavaScript ES6 Tailwind CSS HTML HTTP AI Integration Experience integrating AI/ML models (e.g., LLMs, NLP) with web applications Familiarity with LLM frameworks (e.g., LangChain, Hugging Face) or APIs (e.g., xAI, Anthropic) Nice-to-Have Technical Skills Kubernetes for microservices orchestration React for advanced front-end components Graph databases for complex financial data Contributions to open-source RoR or AI projects Required Soft Skills Entrepreneurial mindset with a passion for AI and FinTech Natural leader who mentors and inspires teammates Problem-solver with a “get things done” mentality Excellent communication, thriving in remote and cross-team collaboration Attention to detail, ensuring clean, maintainable code Team player comfortable as an individual contributor Why Join Us? Impactful Work : Build AI-powered tools that help millions of investors make informed decisions from data-driven insights. Cutting-Edge Tech : Work with Rails 8, LLMs, and modern tools like Hotwire, Databricks, and xAI’s API in a microservices architecture. Autonomy and Influence : Collaborate directly with our CEO and CTO to shape our AI-driven platform, with freedom to innovate. Competitive Compensation : $160,000–$200,000 CAD/USD (based on experience) and benefits. Remote Flexibility : Remote-first (±3 hours from ET) with hybrid in office collaboration in Toronto or NYC Growth Opportunities : Budget for AI and Rails conferences (e.g., NeurIPS, RailsConf), plus access to cutting-edge AI tools for experimentation. Dynamic Culture : Join a small, no-ego team passionate about trust, innovation, and making a difference in FinTech. About Mitre Media’s AI-Driven Platform Mitre Media powers premium financial brands like Dividend.com and MutualFunds.com with the Mitre Platform. This platform integrates traditional content management, financial data, first-party data, ad revenue, and subscription tools, all enhanced by LLMs for rich, user-focused experiences. Our data-derived insights delight users, while our advertising solutions deliver unmatched performance for partners like BlackRock and Vanguard, leveraging advanced targeting and first-party data. How to Apply Submit your resume, GitHub profile, and a brief note on why you’re excited about building AI-driven FinTech to jobs@mitremedia.com.",
+      "jd_excerpt": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and...",
+      "jd_language": "en",
+      "skills": [
+        "JavaScript",
+        "LangChain",
+        "Docker",
+        "Kubernetes",
+        "SQL"
+      ],
+      "location_scope": "global_remote",
+      "location_scope_label": "Global Remote",
+      "jd_excerpt_zh": "该岗位要求的核心技能包括 JavaScript、LangChain、Docker、Kubernetes、SQL；岗位范围为 Global Remote；发布方为 Mitre Media。"
+    },
+    {
+      "id": "8a69331a25578c7d",
+      "section": "jobs",
+      "source": "RemoteOK AI Jobs",
+      "title": "Web3 Business Development",
+      "url": "https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707",
+      "published_at": "2026-11-09T08:00:05+00:00",
+      "summary": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem. Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed i",
+      "tags": [
+        "jobs",
+        "llmops",
+        "remote"
+      ],
+      "relevance_score": 8,
+      "company": "CertiK",
+      "location": "",
+      "jd": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions including smart contract audits, penetration testing, on-chain monitoring, incident response, and compliance services for some of the largest projects in the digital asset ecosystem. Today, CertiK supports thousands of enterprise clients and Web3 projects globally, with a distributed international team spanning North America, Asia, and Europe. The company is backed by leading investors including Coatue, Goldman Sachs, Insight Partners, and Sequoia Capital, and has been recognized by organizations such as the World Economic Forum and CB Insights for its contributions to blockchain security innovation. About This Role Weâre looking for a passionate and proactive Business Development professional to help expand CertiKâs presence in the Web3 ecosystem. Youâll connect with founders and decision makers, identify new business opportunities, build lasting relationships, and drive deals from initial conversations to closing. We value people who take initiative, stay curious, and are eager to learn and grow alongside our global team. \\n Responsibilities Research and open new Web3 projects across DeFi, infrastructure, L1/L2 ecosystems and exchanges. Reach decision makers such as founders, CTOs and heads of security. Drive deals from first contact to signed contract. Build partnerships and referral channels with projects, VCs, launchpads and ecosystems Stay on top of market trends and developments, identify new business opportunities, and translate market insights into actionable feedback. Requirements Has experience in business development, sales, partnerships or consulting Web3 native, or a fast learner who can show how you got up to speed on something new Self-motivated, hard-working and responsive Fluent in English Based in Europe, the UAE or North America Nice to Have An existing network among Web3 founders, VCs, launchpads or exchanges Technical curiosity about smart contracts, DeFi mechanics and security Experience in a startup or in a role with a commission component What We Offer Base salary plus uncapped commission A security engineer mentor and support from senior BDs from day one Fully remote work with a global team across North America, Asia and Europe \\n This role must be performed outside the United States. We are unable to consider candidates who will work from within the U.S. Please mention the word **STEADY** and tag RNzQuMTc5LjEwMi4yNDQ= when applying to show you read the job post completely (#RNzQuMTc5LjEwMi4yNDQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "jd_excerpt": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powered technology. Founded in 2017 and headquartered in New York City, CertiK provides end-to-end security solutions...",
+      "jd_language": "en",
+      "skills": [
+        "可观测性"
+      ],
+      "location_scope": "global_remote",
+      "location_scope_label": "Global Remote",
+      "jd_excerpt_zh": "该岗位要求的核心技能包括 可观测性；岗位范围为 Global Remote；发布方为 CertiK。"
+    }
+  ],
+  "news": [
+    {
+      "id": "5132cac069cb1197",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcEhiZGhmOFNfR3JDdHctUzBxZEJINXJLZmdSWWNWbmFTOVNDM1hDbEhZMGtSRjN4RnZXcGFQWmFXUkl2RFBnU1d3Rm1FN0VTYThnbVRlQnUwanRhMUhR?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "summary": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds The New Stack",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "evals",
+        "news"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "id": "dc5a7b9a0911cf06",
+      "section": "news",
+      "source": "AI Model Releases",
+      "title": "llm-d 1.0 hardens open-source AI inference for day 2 production operations - IBM Research",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUI0R3lZTGpCVDllNUEta3AxWVNpbUFHbDh2NElRZm5uOVp3cTVVZHNGUE5kd0NYYXRXM0lkWFFkRlRJYTB1NWlnazFpREpKOTNaaGFxdEdlZi1mZkp2dzVEOU1VLU5HT0tjVG83dS1fX2JzTTRRSlFEQzRKaVFVZGl6VkxfOVk?oc=5",
+      "published_at": "2026-10-20T07:00:00+00:00",
+      "summary": "llm-d 1.0 hardens open-source AI inference for day 2 production operations IBM Research",
+      "tags": [
+        "ai_infra",
+        "llmops",
+        "models",
+        "news"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "id": "bc692ba6e1436c1c",
+      "section": "news",
+      "source": "AI Model Releases",
+      "title": "Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXpCdFJVQk9lTzZ1WFk5cENzSWRNa3hkYVRfMy1vZXMxekkzQXRja2xKX0E5dzRFQXVRUDgwWDFOSWEwRWJnQU55UjVQUms0b2NuOGl1NlpUT2FqUVFPMm9WWkRqZkhWX3lyQnIxck5vZDU0RE5zdXBUalY0THd1dm5qLS1VSG1FVzh4dWNFYWQ5SFlXM2fSAZsBQVVfeXFMUDRqYXFzVEpSNHM5N24zTDBlYmd6bDRlM0FmUnB2dldBNGRIMlo2cHd3Zm5kZXVaS1k4NVFZb1hUOXhuRnh4cFlabUFmQ0NDdmE2U0F0ZHBfdnJSajBWcXowZnE1a1RhMmsydzZ2YmoyMUpyYTdlRVRBSnBxX3haUkRWOVEzOFY5aDhmVUhYNzZJdDJjdWtaRXpJNUk?oc=5",
+      "published_at": "2026-08-05T07:00:00+00:00",
+      "summary": "Meta debuts first AI coding agent to take on Anthropic and OpenAI CNBC",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "models",
+        "news"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "id": "7fcf2a381ab822b3",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "How to Build an AI Coding Agent (Step-by-Step) - Emergent",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iRVRuYmQxbEgwWElKbXU3QjF6MVZudVdBRVhDZEpXUmpoOER0cE1PbnlQT3RpdkVwazRvN2E0OGhST0Y2YllxcDNEOGRfMTJCZ2d6dzJjbDhVOTBOdWtlSTRlc2dGSTVZ?oc=5",
+      "published_at": "2026-12-30T18:31:43+00:00",
+      "summary": "How to Build an AI Coding Agent (Step-by-Step) Emergent",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    },
+    {
+      "id": "65305d623c065259",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "Agent development platform: build with code or no code - Sierra AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uSmItd3lWWXBvSkVfY25TVHJ3MXNpdGFPR2dpMjk0enJsaTl0Vmx6NTM5WUVadS13NzBLRnFaZ25KQ29iZ2pPMG1RT2RBbXc5M09iT2tpOUkyc2cwMy1mRlZ4Yw?oc=5",
+      "published_at": "2026-12-29T17:56:23+00:00",
+      "summary": "Agent development platform: build with code or no code Sierra AI Agents",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    },
+    {
+      "id": "bad709c785fe8c02",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "AWS Credential Daemon: What It Means for AI Agent Secrets - GitGuardian Blog",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEZEckhDVlQzNzBDOGMyUS1sSlpRSDE3VnZwSURvek1kN3VaRGI5SE00N3ZzV1FyR3VHVHZaRE94S2xFUjA5QWhzc3hzY09FTVVZVGVrUG93ODB5WUtZMEZlNFVSaVh6UDlvN05pc2RrREZOWWJ0dEdyMmdYRzktRGk1eVJMUU84U0hwbHZVaU4?oc=5",
+      "published_at": "2026-12-29T16:09:47+00:00",
+      "summary": "AWS Credential Daemon: What It Means for AI Agent Secrets GitGuardian Blog",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    },
+    {
+      "id": "218d506a73a3d0c1",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead - The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kd01ERjM0N0lVTEZkdXpJRF9WUGh3X1F1a2NFcUdQbzliZzFydjUzRXJlVGs1bDlwcGFzcGJhYXpoRHVlYW1YbUdIc0lnVHdrOElXRXVYeWViQQ?oc=5",
+      "published_at": "2026-12-25T20:11:22+00:00",
+      "summary": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead The New Stack",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    },
+    {
+      "id": "4ee6cd29164da89a",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "Google monitored 30 million AI coding agent actions — here’s what it caught - The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBELUFiWDB4djlzRmk5NEdrQkFZRFdsM2syVFh6VGVwaV9CRHp3RnBob1N3WjR5U1NDSTgyOFhMajRYSnM3Mzdrd25CTzdvSTZzbXQwbXJ0blFnOUM2b1RiaTFoVUUzd3NN?oc=5",
+      "published_at": "2026-12-22T18:36:08+00:00",
+      "summary": "Google monitored 30 million AI coding agent actions — here’s what it caught The New Stack",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    },
+    {
+      "id": "36a614dba184027b",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "Your AI coding agent’s next skill could be a malware delivery system - CSO Online",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1hpNGR5T1FERDFaZWJjVDZLampYZkEzVDJHcl81SWpWYUEtYVp5OVI1b1ZFN1RtaUtmNlB2UG1RY2VmOXk0QjZBaGs4Ty1DNHdiOGZ3bENYNS1pUDIybmI1RXF5T2JTZkhQQ2xJNmxTU0FuUWkzc253bXU0b2xWc0tkTURXaDI2MUpjbm92VWlRUnpjY3M2U0M2M0hZcXR1SVJvQ05uVVNzT1A2clpaMEgwcE0?oc=5",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "summary": "Your AI coding agent’s next skill could be a malware delivery system CSO Online",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    },
+    {
+      "id": "16907194a597aeb8",
+      "section": "news",
+      "source": "AI Coding Tools News",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVlucGVRb0FFWHc2d2tNNXdqdEtHSFJDLThiOW1JcjhWV1BrQ1ZXZEJzVXZJVFlxbUlQdXVlQ1BKRjVFWV81akc3MV90T043eldpbUdCZXI5RVh3LWZRQl9nSEdrZXlyNVF3WkNKbVpmRzBqTktEUG1veGNyVE9rNFoyMzdPWTAwUlhhSDdteHltaFdzVTJRQi1MVDk?oc=5",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "summary": "Cognition brings its AI coding agent Devin to iPhone and iPad TechCrunch",
+      "tags": [
+        "agents",
+        "ai_coding",
+        "news"
+      ],
+      "relevance_score": 8
+    }
+  ],
+  "github_repos": [
+    {
+      "id": "11bc99c00b993603",
+      "section": "github_repos",
+      "source": "GitHub AI Repositories",
+      "title": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "published_at": "2027-01-01T05:00:07+00:00",
+      "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+      "tags": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "artificial-intelligence",
+        "claude",
+        "deepseek",
+        "gemini",
+        "generative-ai",
+        "github",
+        "librechat",
+        "llm",
+        "llm-ui",
+        "mcp",
+        "mcp-client",
+        "multi-agent",
+        "multimodal",
+        "ollama",
+        "openai",
+        "rag",
+        "self-hosted",
+        "skills"
+      ],
+      "relevance_score": 17,
+      "repo": "LibreChat-AI/LibreChat",
+      "stars": 48806,
+      "language": "TypeScript"
+    },
+    {
+      "id": "d783ebd33395316f",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "published_at": "2027-01-01T05:41:58+00:00",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "tags": [
+        "agent",
+        "ai",
+        "ai_coding",
+        "anthropic",
+        "claude-code",
+        "compression",
+        "context-engineering",
+        "context-window",
+        "cursor",
+        "fastapi",
+        "github",
+        "langchain",
+        "llm",
+        "mcp",
+        "openai",
+        "prompt-engineering",
+        "proxy",
+        "python",
+        "rag",
+        "token-optimization",
+        "tokens",
+        "typescript"
+      ],
+      "relevance_score": 16,
+      "repo": "headroomlabs-ai/headroom",
+      "stars": 82872,
+      "language": "Python"
+    },
+    {
+      "id": "d354c38eb895992b",
+      "section": "github_repos",
+      "source": "GitHub LLM Repositories",
+      "title": "zhongkaifu/TensorSharp",
+      "url": "https://github.com/zhongkaifu/TensorSharp",
+      "published_at": "2026-12-29T05:56:35+00:00",
+      "summary": "A native .NET LLM inference engine and agent runtime for GGUF models. TensorSharp provides a console application, a web-based chatbot interface, iPhone App, and Ollama/OpenAI-compatible HTTP APIs for programmatic access. It supports Windows/MacOS/iOS/Linux with full GPU capability",
+      "tags": [
+        "agents",
+        "ai",
+        "ai_infra",
+        "csharp",
+        "cuda",
+        "deepseek",
+        "dotnet",
+        "dspark",
+        "gemma",
+        "gemma4",
+        "gguf",
+        "github",
+        "glm",
+        "inference",
+        "inference-engine",
+        "llm",
+        "llmops",
+        "ltx-2-5",
+        "metal",
+        "minimax-h3",
+        "minimax-m3",
+        "multimodal",
+        "qwen",
+        "transformers"
+      ],
+      "relevance_score": 16,
+      "repo": "zhongkaifu/TensorSharp",
+      "stars": 742,
+      "language": "C#"
+    },
+    {
+      "id": "898a80bfe91e0dc7",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "amitshekhariitbhu/ai-engineering-course",
+      "url": "https://github.com/amitshekhariitbhu/ai-engineering-course",
+      "published_at": "2026-12-31T06:28:39+00:00",
+      "summary": "AI Engineering Course - A free and complete AI Engineering Course to learn AI Engineering step by step - from Machine Learning, Neural Networks, and Transformers to LLMs, Fine-Tuning, RAG, AI Agents, LLM Inference, Evaluation, AI Safety, and AI System Design.",
+      "tags": [
+        "ai-course",
+        "ai-engineering",
+        "ai-engineering-course",
+        "ai-engineering-curriculum",
+        "ai_infra",
+        "evals",
+        "fine_tuning",
+        "github",
+        "large-language-models",
+        "llmops",
+        "rag"
+      ],
+      "relevance_score": 15,
+      "repo": "amitshekhariitbhu/ai-engineering-course",
+      "stars": 941,
+      "language": "Markdown"
+    },
+    {
+      "id": "1505348ff667795f",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "DemonDamon/AgenticX",
+      "url": "https://github.com/DemonDamon/AgenticX",
+      "published_at": "2027-01-01T05:13:40+00:00",
+      "summary": "A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CLI + Studio, Meta-Agent orchestration, 15+ LLM providers, MCP Hub, memory, avatars & group chat, skills, sandbox, and IM gateway (Feishu/WeChat).",
+      "tags": [
+        "agent-framework",
+        "agentic-workflows",
+        "agents",
+        "ai-agent",
+        "ai-orchestration",
+        "chatbot",
+        "desktop-app",
+        "electron",
+        "fastapi",
+        "github",
+        "graphrag",
+        "llm",
+        "mcp",
+        "multi-agent-system",
+        "python",
+        "rag",
+        "tool-use"
+      ],
+      "relevance_score": 13,
+      "repo": "DemonDamon/AgenticX",
+      "stars": 1578,
+      "language": "Python"
+    },
+    {
+      "id": "3072b7fcdadcfd6e",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "amitshekhariitbhu/ai-engineering-interview-questions",
+      "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions",
+      "published_at": "2026-12-31T21:52:39+00:00",
+      "summary": "Your Cheat Sheet for AI Engineering Interview – Questions and Answers.",
+      "tags": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "fine-tuning",
+        "github",
+        "interview",
+        "interview-preparation",
+        "interview-questions",
+        "llm",
+        "llm-inference",
+        "mcp",
+        "quantization",
+        "questions-and-answers",
+        "rag"
+      ],
+      "relevance_score": 13,
+      "repo": "amitshekhariitbhu/ai-engineering-interview-questions",
+      "stars": 4014,
+      "language": "Markdown"
+    },
+    {
+      "id": "37c251194c8aaa74",
+      "section": "github_repos",
+      "source": "GitHub LLM Repositories",
+      "title": "Open-Source-Legal/OpenContracts",
+      "url": "https://github.com/Open-Source-Legal/OpenContracts",
+      "published_at": "2026-12-31T07:45:21+00:00",
+      "summary": "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
+      "tags": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "contracts",
+        "document-intelligence",
+        "etl",
+        "etl-pipeline",
+        "github",
+        "knowledge-graph",
+        "legal-ai",
+        "legaltech",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "open-source-legal",
+        "prompt-engineering",
+        "rag",
+        "self-hosted",
+        "unstructured-data",
+        "vector-database"
+      ],
+      "relevance_score": 13,
+      "repo": "Open-Source-Legal/OpenContracts",
+      "stars": 1599,
+      "language": "Python"
+    },
+    {
+      "id": "3013fbaa13121b87",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "poco-ai/Agentero",
+      "url": "https://github.com/poco-ai/Agentero",
+      "published_at": "2027-01-01T05:36:04+00:00",
+      "summary": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "tags": [
+        "academic",
+        "agents",
+        "ai-agents",
+        "citations",
+        "desktop-app",
+        "dsh-plugin",
+        "github",
+        "knowledge-base",
+        "literature-review",
+        "llm",
+        "mcp",
+        "pdf",
+        "rag",
+        "research",
+        "research-assistant",
+        "tauri",
+        "typescript",
+        "writing-assistant"
+      ],
+      "relevance_score": 12,
+      "repo": "poco-ai/Agentero",
+      "stars": 3497,
+      "language": "TypeScript"
+    },
+    {
+      "id": "51cbc6dc6f6105a5",
+      "section": "github_repos",
+      "source": "GitHub AI Repositories",
+      "title": "simstudioai/sim",
+      "url": "https://github.com/simstudioai/sim",
+      "published_at": "2027-01-01T05:17:46+00:00",
+      "summary": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
+      "tags": [
+        "agent-workflow",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "aiagents",
+        "anthropic",
+        "artificial-intelligence",
+        "automation",
+        "background-agents",
+        "deepseek",
+        "evals",
+        "gemini",
+        "github",
+        "mcp",
+        "nextjs",
+        "observability",
+        "openai",
+        "rag",
+        "react",
+        "typescript",
+        "workflow-automation"
+      ],
+      "relevance_score": 12,
+      "repo": "simstudioai/sim",
+      "stars": 30414,
+      "language": "TypeScript"
+    },
+    {
+      "id": "8a9eee5bac8548df",
+      "section": "github_repos",
+      "source": "GitHub RAG Repositories",
+      "title": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "published_at": "2027-01-01T04:02:45+00:00",
+      "summary": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "tags": [
+        "agent-computer",
+        "agent-harness",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai-agents",
+        "computer-use",
+        "github",
+        "hermes-agent",
+        "llm",
+        "local-ai",
+        "localai",
+        "multimodal",
+        "rag",
+        "self-hosted-ai",
+        "vector-database"
+      ],
+      "relevance_score": 12,
+      "repo": "Mintplex-Labs/anything-llm",
+      "stars": 69850,
+      "language": "JavaScript"
+    }
+  ],
+  "knowledge_trends": [
+    {
+      "name": "Agentic workflows",
+      "summary": "Agents that can plan, call tools, and complete multi-step work.",
+      "keywords": [
+        "agent",
+        "agentic",
+        "tool use",
+        "function calling"
+      ],
+      "evidence_count": 24,
+      "evidence": [
+        {
+          "title": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcEhiZGhmOFNfR3JDdHctUzBxZEJINXJLZmdSWWNWbmFTOVNDM1hDbEhZMGtSRjN4RnZXcGFQWmFXUkl2RFBnU1d3Rm1FN0VTYThnbVRlQnUwanRhMUhR?oc=5"
+        },
+        {
+          "title": "Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXpCdFJVQk9lTzZ1WFk5cENzSWRNa3hkYVRfMy1vZXMxekkzQXRja2xKX0E5dzRFQXVRUDgwWDFOSWEwRWJnQU55UjVQUms0b2NuOGl1NlpUT2FqUVFPMm9WWkRqZkhWX3lyQnIxck5vZDU0RE5zdXBUalY0THd1dm5qLS1VSG1FVzh4dWNFYWQ5SFlXM2fSAZsBQVVfeXFMUDRqYXFzVEpSNHM5N24zTDBlYmd6bDRlM0FmUnB2dldBNGRIMlo2cHd3Zm5kZXVaS1k4NVFZb1hUOXhuRnh4cFlabUFmQ0NDdmE2U0F0ZHBfdnJSajBWcXowZnE1a1RhMmsydzZ2YmoyMUpyYTdlRVRBSnBxX3haUkRWOVEzOFY5aDhmVUhYNzZJdDJjdWtaRXpJNUk?oc=5"
+        },
+        {
+          "title": "How to Build an AI Coding Agent (Step-by-Step) - Emergent",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iRVRuYmQxbEgwWElKbXU3QjF6MVZudVdBRVhDZEpXUmpoOER0cE1PbnlQT3RpdkVwazRvN2E0OGhST0Y2YllxcDNEOGRfMTJCZ2d6dzJjbDhVOTBOdWtlSTRlc2dGSTVZ?oc=5"
+        }
+      ],
+      "status": "daily_evidence"
+    },
+    {
+      "name": "AI coding workflows",
+      "summary": "AI-assisted software development workflows across IDEs, CLIs, and review tools.",
+      "keywords": [
+        "coding",
+        "code assistant",
+        "developer tool",
+        "ide"
+      ],
+      "evidence_count": 14,
+      "evidence": [
+        {
+          "title": "Tech Lead Full-Stack Rails Engineer",
+          "section": "jobs",
+          "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
+        },
+        {
+          "title": "Web3 Business Development",
+          "section": "jobs",
+          "url": "https://remoteOK.com/remote-jobs/remote-web3-business-development-certik-1137707"
+        },
+        {
+          "title": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcEhiZGhmOFNfR3JDdHctUzBxZEJINXJLZmdSWWNWbmFTOVNDM1hDbEhZMGtSRjN4RnZXcGFQWmFXUkl2RFBnU1d3Rm1FN0VTYThnbVRlQnUwanRhMUhR?oc=5"
+        }
+      ],
+      "status": "daily_evidence"
+    },
+    {
+      "name": "Retrieval-Augmented Generation",
+      "summary": "Knowledge-grounded LLM systems built on retrieval, vector search, and citations.",
+      "keywords": [
+        "rag",
+        "retrieval",
+        "vector",
+        "embedding"
+      ],
+      "evidence_count": 12,
+      "evidence": [
+        {
+          "title": "Tech Lead Full-Stack Rails Engineer",
+          "section": "jobs",
+          "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
+        },
+        {
+          "title": "LibreChat-AI/LibreChat",
+          "section": "github_repos",
+          "url": "https://github.com/LibreChat-AI/LibreChat"
+        },
+        {
+          "title": "headroomlabs-ai/headroom",
+          "section": "github_repos",
+          "url": "https://github.com/headroomlabs-ai/headroom"
+        }
+      ],
+      "status": "daily_evidence"
+    },
+    {
+      "name": "Model Context Protocol",
+      "summary": "A tool and context integration pattern for connecting AI apps to external systems.",
+      "keywords": [
+        "mcp",
+        "model context protocol"
+      ],
+      "evidence_count": 7,
+      "evidence": [
+        {
+          "title": "LibreChat-AI/LibreChat",
+          "section": "github_repos",
+          "url": "https://github.com/LibreChat-AI/LibreChat"
+        },
+        {
+          "title": "headroomlabs-ai/headroom",
+          "section": "github_repos",
+          "url": "https://github.com/headroomlabs-ai/headroom"
+        },
+        {
+          "title": "DemonDamon/AgenticX",
+          "section": "github_repos",
+          "url": "https://github.com/DemonDamon/AgenticX"
+        }
+      ],
+      "status": "daily_evidence"
+    },
+    {
+      "name": "LLM evaluation and observability",
+      "summary": "Testing, scoring, tracing, and monitoring production LLM behavior.",
+      "keywords": [
+        "evaluation",
+        "eval",
+        "observability",
+        "benchmark"
+      ],
+      "evidence_count": 6,
+      "evidence": [
+        {
+          "title": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack",
+          "section": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcEhiZGhmOFNfR3JDdHctUzBxZEJINXJLZmdSWWNWbmFTOVNDM1hDbEhZMGtSRjN4RnZXcGFQWmFXUkl2RFBnU1d3Rm1FN0VTYThnbVRlQnUwanRhMUhR?oc=5"
+        },
+        {
+          "title": "amitshekhariitbhu/ai-engineering-course",
+          "section": "github_repos",
+          "url": "https://github.com/amitshekhariitbhu/ai-engineering-course"
+        },
+        {
+          "title": "simstudioai/sim",
+          "section": "github_repos",
+          "url": "https://github.com/simstudioai/sim"
+        }
+      ],
+      "status": "daily_evidence"
+    }
+  ],
+  "cross_signals": [
+    {
+      "tag": "ai_infra",
+      "sections": [
+        "github_repos",
+        "jobs",
+        "news"
+      ],
+      "insight": "AI 基础设施同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+    },
+    {
+      "tag": "llmops",
+      "sections": [
+        "github_repos",
+        "jobs",
+        "news"
+      ],
+      "insight": "LLMOps同时出现在GitHub 项目、岗位、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+    },
+    {
+      "tag": "agents",
+      "sections": [
+        "github_repos",
+        "news"
+      ],
+      "insight": "智能体同时出现在GitHub 项目、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+    },
+    {
+      "tag": "ai_coding",
+      "sections": [
+        "github_repos",
+        "news"
+      ],
+      "insight": "AI 编程同时出现在GitHub 项目、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+    },
+    {
+      "tag": "evals",
+      "sections": [
+        "github_repos",
+        "news"
+      ],
+      "insight": "评测与可观测性同时出现在GitHub 项目、新闻中，说明主题已经同时出现在多个生态信号里，值得持续跟踪。"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "岗位收集到 2 条，低于最低要求 5 条。"
+  ]
+}
