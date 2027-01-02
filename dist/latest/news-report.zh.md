@@ -1,4 +1,4 @@
-# AI 新闻动态 - 2027-01-01
+# AI 新闻动态 - 2027-01-02
 
 新闻覆盖：10/5（达标）
 
@@ -13,6 +13,12 @@
 - 发布时间：2026-10-20T07:00:00+00:00
 - 标签：LLMOps、AI 基础设施、模型发布
 - 摘要：这条动态与LLMOps、AI 基础设施、模型发布相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Agentic AI Foundation Launches MCPA Certification to Validate MCP Expertise - Linux Foundation](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTBHR1JKdmg0c3JPdl9GVG10X0hrOV9tT3ZpUFBMcDhGaGxWQVk0VjhmNjR4Ulo1eTc3dzdyRXhySF9ybTktYml3S2JiOVUtSEhIb05rUncwOXJzYlNsd3Zad2VhQnlHeUxZWFIwdWNsZ2FUR1RDcUJhckN4bjljQmhSQ2ZtOW5SUEpMMmI0Yk5ZTXdZNk54M0JZRTVRcGV1X3pIbkFtcWdxMi1DSVByNnQ1VdIBwwFBVV95cUxNY1NmeXNya1dVQ0pXSUw5WUZLaDNnbGcxSTVkTGJKX09EVjloYThXMlNHSHZXTXpIbFRpaTJFYkxEbjRBRWJudW9zQkpBWFJnVnFac2FiN3FYMFNMVXgtZk1QRkRHUFM3MmNSWFB5bFQzaDFDNWt0cjBrSV9kLTdnZHQ3bVRiVUl5Z1VjTjJDNUp2Szhpa1VVSU5mZXdtdnN0bllVNjJfcXRneUpVbGNHMTB4VEFaZm5TNzFwdjlxUXdLZmc?oc=5)
+- 来源：AI Model Releases
+- 发布时间：2026-09-14T07:00:00+00:00
+- 标签：智能体、MCP、模型发布
+- 摘要：这条动态与智能体、MCP、模型发布相关，可能反映相关产品、技术或监管方向的新变化。
 
 ### [Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXpCdFJVQk9lTzZ1WFk5cENzSWRNa3hkYVRfMy1vZXMxekkzQXRja2xKX0E5dzRFQXVRUDgwWDFOSWEwRWJnQU55UjVQUms0b2NuOGl1NlpUT2FqUVFPMm9WWkRqZkhWX3lyQnIxck5vZDU0RE5zdXBUalY0THd1dm5qLS1VSG1FVzh4dWNFYWQ5SFlXM2fSAZsBQVVfeXFMUDRqYXFzVEpSNHM5N24zTDBlYmd6bDRlM0FmUnB2dldBNGRIMlo2cHd3Zm5kZXVaS1k4NVFZb1hUOXhuRnh4cFlabUFmQ0NDdmE2U0F0ZHBfdnJSajBWcXowZnE1a1RhMmsydzZ2YmoyMUpyYTdlRVRBSnBxX3haUkRWOVEzOFY5aDhmVUhYNzZJdDJjdWtaRXpJNUk?oc=5)
 - 来源：AI Model Releases
@@ -32,25 +38,13 @@
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
-### [AWS Credential Daemon: What It Means for AI Agent Secrets - GitGuardian Blog](https://news.google.com/rss/articles/CBMikAFBVV95cUxObEZEckhDVlQzNzBDOGMyUS1sSlpRSDE3VnZwSURvek1kN3VaRGI5SE00N3ZzV1FyR3VHVHZaRE94S2xFUjA5QWhzc3hzY09FTVVZVGVrUG93ODB5WUtZMEZlNFVSaVh6UDlvN05pc2RrREZOWWJ0dEdyMmdYRzktRGk1eVJMUU84U0hwbHZVaU4?oc=5)
+### [Your AI coding agent’s next skill could be a malware delivery system - CSO Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1hpNGR5T1FERDFaZWJjVDZLampYZkEzVDJHcl81SWpWYUEtYVp5OVI1b1ZFN1RtaUtmNlB2UG1RY2VmOXk0QjZBaGs4Ty1DNHdiOGZ3bENYNS1pUDIybmI1RXF5T2JTZkhQQ2xJNmxTU0FuUWkzc253bXU0b2xWc0tkTURXaDI2MUpjbm92VWlRUnpjY3M2U0M2M0hZcXR1SVJvQ05uVVNzT1A2clpaMEgwcE0?oc=5)
 - 来源：AI Coding Tools News
-- 发布时间：2026-12-29T16:09:47+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead - The New Stack](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kd01ERjM0N0lVTEZkdXpJRF9WUGh3X1F1a2NFcUdQbzliZzFydjUzRXJlVGs1bDlwcGFzcGJhYXpoRHVlYW1YbUdIc0lnVHdrOElXRXVYeWViQQ?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-25T20:11:22+00:00
+- 发布时间：2026-12-22T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
 
 ### [Google monitored 30 million AI coding agent actions — here’s what it caught - The New Stack](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBELUFiWDB4djlzRmk5NEdrQkFZRFdsM2syVFh6VGVwaV9CRHp3RnBob1N3WjR5U1NDSTgyOFhMajRYSnM3Mzdrd25CTzdvSTZzbXQwbXJ0blFnOUM2b1RiaTFoVUUzd3NN?oc=5)
-- 来源：AI Coding Tools News
-- 发布时间：2026-12-22T18:36:08+00:00
-- 标签：智能体、AI 编程
-- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
-
-### [Your AI coding agent’s next skill could be a malware delivery system - CSO Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1hpNGR5T1FERDFaZWJjVDZLampYZkEzVDJHcl81SWpWYUEtYVp5OVI1b1ZFN1RtaUtmNlB2UG1RY2VmOXk0QjZBaGs4Ty1DNHdiOGZ3bENYNS1pUDIybmI1RXF5T2JTZkhQQ2xJNmxTU0FuUWkzc253bXU0b2xWc0tkTURXaDI2MUpjbm92VWlRUnpjY3M2U0M2M0hZcXR1SVJvQ05uVVNzT1A2clpaMEgwcE0?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-22T08:00:00+00:00
 - 标签：智能体、AI 编程
@@ -59,5 +53,11 @@
 ### [Cognition brings its AI coding agent Devin to iPhone and iPad - TechCrunch](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVlucGVRb0FFWHc2d2tNNXdqdEtHSFJDLThiOW1JcjhWV1BrQ1ZXZEJzVXZJVFlxbUlQdXVlQ1BKRjVFWV81akc3MV90T043eldpbUdCZXI5RVh3LWZRQl9nSEdrZXlyNVF3WkNKbVpmRzBqTktEUG1veGNyVE9rNFoyMzdPWTAwUlhhSDdteHltaFdzVTJRQi1MVDk?oc=5)
 - 来源：AI Coding Tools News
 - 发布时间：2026-12-22T08:00:00+00:00
+- 标签：智能体、AI 编程
+- 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。
+
+### [Cut AI coding agent token costs with code graphs on Spanner - Google Cloud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5)
+- 来源：AI Coding Tools News
+- 发布时间：2026-12-19T08:00:00+00:00
 - 标签：智能体、AI 编程
 - 摘要：这条动态与智能体、AI 编程相关，可能反映相关产品、技术或监管方向的新变化。

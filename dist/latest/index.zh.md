@@ -1,18 +1,18 @@
-# AI Ecosystem Radar - 2027-01-01
+# AI Ecosystem Radar - 2027-01-02
 
 ## 今日摘要
 
 - agents 在 16 条记录中出现，中文主题可理解为：智能体。
-- ai_coding 在 10 条记录中出现，中文主题可理解为：AI 编程。
+- ai_coding 在 9 条记录中出现，中文主题可理解为：AI 编程。
+- mcp 在 9 条记录中出现，中文主题可理解为：MCP。
 - rag 在 9 条记录中出现，中文主题可理解为：RAG。
 - llm 在 8 条记录中出现，中文主题可理解为：大模型。
-- mcp 在 7 条记录中出现，中文主题可理解为：MCP。
 
 ## 分报告
 
-- [AI 岗位趋势](./2027-01-01-jobs-report.zh.md)
-- [AI 新闻动态](./2027-01-01-news-report.zh.md)
-- [GitHub 热门项目](./2027-01-01-github-report.zh.md)
+- [AI 岗位趋势](./2027-01-02-jobs-report.zh.md)
+- [AI 新闻动态](./2027-01-02-news-report.zh.md)
+- [GitHub 热门项目](./2027-01-02-github-report.zh.md)
 
 ## 知识框架与趋势
 
@@ -20,31 +20,31 @@
 - 状态：今日有直接证据
 - 证据数量：24
 - 说明：智能体工作流关注模型如何规划任务、调用工具并完成多步骤工作。
-- 证据：Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC；How to Build an AI Coding Agent (Step-by-Step) - Emergent
+- 证据：Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；Agentic AI Foundation Launches MCPA Certification to Validate MCP Expertise - Linux Foundation；Meta debuts first AI coding agent to take on Anthropic and OpenAI - CNBC
 
 ### AI coding workflows
 - 状态：今日有直接证据
-- 证据数量：14
+- 证据数量：16
 - 说明：AI 编程工作流关注 IDE、CLI、代码审查和自动化开发中的模型协作方式。
 - 证据：Tech Lead Full-Stack Rails Engineer；Web3 Business Development；Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack
 
 ### Retrieval-Augmented Generation
 - 状态：今日有直接证据
-- 证据数量：12
+- 证据数量：13
 - 说明：RAG 关注如何把外部知识检索、向量库和引用证据接入大模型应用。
 - 证据：Tech Lead Full-Stack Rails Engineer；LibreChat-AI/LibreChat；headroomlabs-ai/headroom
 
 ### Model Context Protocol
 - 状态：今日有直接证据
-- 证据数量：7
+- 证据数量：9
 - 说明：MCP 关注 AI 应用如何用标准化方式连接工具、数据源和外部系统。
-- 证据：LibreChat-AI/LibreChat；headroomlabs-ai/headroom；DemonDamon/AgenticX
+- 证据：Agentic AI Foundation Launches MCPA Certification to Validate MCP Expertise - Linux Foundation；LibreChat-AI/LibreChat；headroomlabs-ai/headroom
 
-### LLM evaluation and observability
+### Multimodal AI
 - 状态：今日有直接证据
-- 证据数量：6
-- 说明：评测与可观测性关注如何测试、追踪和监控生产环境中的大模型行为。
-- 证据：Your AI coding agent could cost 5x more depending on the harness, benchmark finds - The New Stack；amitshekhariitbhu/ai-engineering-course；simstudioai/sim
+- 证据数量：8
+- 说明：多模态 AI 关注文本、图像、音频和视频等多种输入输出的统一处理。
+- 证据：LibreChat-AI/LibreChat；xorbitsai/inference；Arroxy/Arroxy
 
 ## 交叉信号
 
